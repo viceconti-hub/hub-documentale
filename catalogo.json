@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-11-29T03:37:32Z",
-  "totale_file": 28940,
+  "generato": "2026-11-29T07:16:17Z",
+  "totale_file": 28946,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8051,
+      "totale_file": 8057,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -2267,7 +2267,7 @@
               "nome": "GRAN SOLE S.r.l. Consegna_241589_20260722_193144 RIF. ATTREZZATURE REPARTI Basato su Offerte di vendita 240802. Ba.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/k1og9ffm9s2tonvspaxck/GRAN-SOLE-S.r.l.-Consegna_241589_20260722_193144-RIF.-ATTREZZATURE-REPARTI-Basato-su-Offerte-di-vendita-240802.-Ba.pdf?rlkey=xbhyo7flnaynytf2o7ek3urv0&dl=0?raw=1",
+              "link": null,
               "dimensione_kb": 78,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRAN SOLE S.r.l. Consegna_241589_20260722_193144 RIF. ATTREZZATURE REPARTI Basato su Offerte di vendita 240802. Ba.pdf"
             },
@@ -19830,6 +19830,62 @@
                 }
               ],
               "_totale_file": 7
+            },
+            {
+              "nome": "2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "A14050600101_Armadio_MASTER_500lt.png",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/8mbia8m97ep543selelav/A14050600101_Armadio_MASTER_500lt.png?rlkey=95cse2ngxa3ax8pqgrgmhgxyf&dl=0?raw=1",
+                  "dimensione_kb": 162,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/A14050600101_Armadio_MASTER_500lt.png"
+                },
+                {
+                  "nome": "A50-1B.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/owcns4ap3zsnhp6zcn4a2/A50-1B.pdf?rlkey=6gl13471z744nig87e17mkqdb&dl=0?raw=1",
+                  "dimensione_kb": 84,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/A50-1B.pdf"
+                },
+                {
+                  "nome": "OFFERTA_260588_LUTIPICO.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/in27fngeknvby4zcftdu2/OFFERTA_260588_LUTIPICO.pdf?rlkey=syattjmt4vsxe3iu6wb3x3fax&dl=0?raw=1",
+                  "dimensione_kb": 453,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/OFFERTA_260588_LUTIPICO.pdf"
+                },
+                {
+                  "nome": "PREVENTIVO.json",
+                  "tipo": "File",
+                  "icona": "📎",
+                  "link": "https://www.dropbox.com/scl/fi/kyvwcc69co1vgl8a10al6/PREVENTIVO.json?rlkey=ab0mdpjovhaucfzi4nu9z3242&dl=0?raw=1",
+                  "dimensione_kb": 3,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/PREVENTIVO.json"
+                },
+                {
+                  "nome": "PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.md",
+                  "tipo": "File",
+                  "icona": "📎",
+                  "link": "https://www.dropbox.com/scl/fi/ftyvc7xas1gj7dthkqnu2/PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.md?rlkey=pytwuz37yosbh564f31rgv54i&dl=0?raw=1",
+                  "dimensione_kb": 3,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.md"
+                },
+                {
+                  "nome": "PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/5hipor0uqsmgb3d5b32fv/PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.pdf?rlkey=qpisiovssr97uplp6at056byk&dl=0?raw=1",
+                  "dimensione_kb": 234,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_11_28 LUTIPICO SRLS ARMADI CONGLATORI COLDLINE MASTER A50 1B RISORSE/PREVENTIVO_OFFERTA_ARMADI_CONGLATORI_COLDLINE_MASTER_A50_1B_2026-11-28_LAYOUT_AMPIO.pdf"
+                }
+              ],
+              "_totale_file": 6
             },
             {
               "nome": "2026_17_10 MACELLERIA COSENTINO GUIDOVIA GIMAR",
@@ -75988,7 +76044,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5947
+          "_totale_file": 5953
         },
         {
           "nome": "ORDINI CLIENTE",
