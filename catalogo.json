@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-11-30T09:41:02Z",
-  "totale_file": 28946,
+  "generato": "2026-11-30T10:48:01Z",
+  "totale_file": 28948,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -252037,7 +252037,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2498,
+      "totale_file": 2500,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -273641,6 +273641,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/DIENI GIUSEPPE Dettaglio bonifico istantaneo DEL 29_07_2026.pdf"
             },
             {
+              "nome": "DINI ARGEO Dettaglio bonifico istantaneo DEL 30_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/8bcgpowrsppofrrciqmr6/DINI-ARGEO-Dettaglio-bonifico-istantaneo-DEL-30_11_2026.pdf?rlkey=h9euudm6ilxa63gzbdmmhd5cj&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/DINI ARGEO Dettaglio bonifico istantaneo DEL 30_11_2026.pdf"
+            },
+            {
               "nome": "De Michele Alejandro s.a.s. Dettaglio bonifico DEL 13_04_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -273919,6 +273927,14 @@
               "link": "https://www.dropbox.com/scl/fi/mp5zpbyd3v1xk3pp5cb0y/KRUPPS-Dettaglio-bonifico-istantaneo-DEL-27_05_2026.pdf?rlkey=i7bf4v31cqre3xdqep31rg99q&dl=0?raw=1",
               "dimensione_kb": 108,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/KRUPPS Dettaglio bonifico istantaneo DEL 27_05_2026.pdf"
+            },
+            {
+              "nome": "LA MITO Dettaglio bonifico istantaneo DEL 30_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/1jt0i93vwy6xxmgex00nr/LA-MITO-Dettaglio-bonifico-istantaneo-DEL-30_11_2026.pdf?rlkey=a71ihfzesu6czk9c44jie9wyq&dl=0?raw=1",
+              "dimensione_kb": 109,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/LA MITO Dettaglio bonifico istantaneo DEL 30_11_2026.pdf"
             },
             {
               "nome": "LA MITO KLIMAIALIA Dettaglio bonifico istantaneo DEL 09_04_2026.pdf",
@@ -274401,7 +274417,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZANUSSI Dettaglio bonifico istantaneo DEL 05_08_2026.pdf"
             }
           ],
-          "_totale_file": 2396
+          "_totale_file": 2398
         }
       ],
       "file": []
