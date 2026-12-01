@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-01T09:50:30Z",
-  "totale_file": 28985,
+  "generato": "2026-12-01T10:59:53Z",
+  "totale_file": 28992,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -252350,7 +252350,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2500,
+      "totale_file": 2507,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -252551,6 +252551,14 @@
           ],
           "file": [
             {
+              "nome": "BELLAVISTA COPIA TITOLI 31_12_2026 31_01_2027.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/y1k40wyr5h10lbozszu1j/BELLAVISTA-COPIA-TITOLI-31_12_2026-31_01_2027.pdf?rlkey=18g7yx10w22jaosy5nrrs0igd&dl=0?raw=1",
+              "dimensione_kb": 847,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN ENTRATA ASSEGNI/BELLAVISTA COPIA TITOLI 31_12_2026 31_01_2027.pdf"
+            },
+            {
               "nome": "CAMPOLEROSE COPIA TITOLI 31_10_2026 06_01_2027 28_02_2027.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -252591,7 +252599,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN ENTRATA ASSEGNI/Saldo contabile - C001320 HAPPY MOMENTS RESTAURANT & SERVICE S.R.L._20260915_203002.pdf"
             }
           ],
-          "_totale_file": 6
+          "_totale_file": 7
         },
         {
           "nome": "PAGAMENTI IN USCITA ASSEGNI",
@@ -252627,12 +252635,28 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARISTARCO COPIA TITOLI MPS SPEDIZIONE DEL 21_05_2026 SCADENZE 07_08_09_2026.pdf"
                 },
                 {
+                  "nome": "ARISTARCO COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/itcublwi8t94tsiyc4kue/ARISTARCO-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=oggurpet0y8bnd6u5uad9meed&dl=0?raw=1",
+                  "dimensione_kb": 790,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARISTARCO COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
+                },
+                {
                   "nome": "ARISTARCO RICEVUTA AR DEL 29_05_2026.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
                   "link": "https://www.dropbox.com/scl/fi/t0w7a1kjsaxm7r2h7u1tt/ARISTARCO-RICEVUTA-AR-DEL-29_05_2026.pdf?rlkey=eq1k61tc12pwpq6ect5hlhfdx&dl=0?raw=1",
                   "dimensione_kb": 1462,
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARISTARCO RICEVUTA AR DEL 29_05_2026.pdf"
+                },
+                {
+                  "nome": "ARISTARCO RICEVUTA RACCOMANDATA DEL 10_11_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/oh09lpfjjr2ga3pc8w87l/ARISTARCO-RICEVUTA-RACCOMANDATA-DEL-10_11_2026.pdf?rlkey=2yl3xc1573qa9kjbdawfcu2t7&dl=0?raw=1",
+                  "dimensione_kb": 579,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARISTARCO RICEVUTA RACCOMANDATA DEL 10_11_2026.pdf"
                 },
                 {
                   "nome": "ARISTARCO TITOLI BPER APRILE_LUGLIO_2026.pdf",
@@ -252643,12 +252667,44 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARISTARCO TITOLI BPER APRILE_LUGLIO_2026.pdf"
                 },
                 {
+                  "nome": "ARTINOX COPIA RICEVUTA RACCOMANDATA 26_11_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/kv4f6zitbr2w6cy6ilecz/ARTINOX-COPIA-RICEVUTA-RACCOMANDATA-26_11_2026.pdf?rlkey=3dlkya6uqz6y6mew3q6cjl6o8&dl=0?raw=1",
+                  "dimensione_kb": 263,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/ARTINOX COPIA RICEVUTA RACCOMANDATA 26_11_2026.pdf"
+                },
+                {
+                  "nome": "BCC LEASE COPIA TITOLO MPS SCADENZA 21_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/72tak7kg8v5fv6v0atqe6/BCC-LEASE-COPIA-TITOLO-MPS-SCADENZA-21_09_2026.pdf?rlkey=wnfw1qiuinxjy4jyy41wvfd9a&dl=0?raw=1",
+                  "dimensione_kb": 234,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/BCC LEASE COPIA TITOLO MPS SCADENZA 21_09_2026.pdf"
+                },
+                {
+                  "nome": "BCC LEASE RICEVUTA RACOOMANDATA SCADENZA 21_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/o39aoe62562bz5sy1gl6m/BCC-LEASE-RICEVUTA-RACOOMANDATA-SCADENZA-21_09_2026.pdf?rlkey=hp7wariklq1f6rq4j3r7f9rnb&dl=0?raw=1",
+                  "dimensione_kb": 291,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/BCC LEASE RICEVUTA RACOOMANDATA SCADENZA 21_09_2026.pdf"
+                },
+                {
                   "nome": "CIMBALI GROUP SPA COPIA TITOLI INTESA 31_08-30_09-31_10_2026.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
                   "link": "https://www.dropbox.com/scl/fi/r4csu0xi827dvz3y46vzc/CIMBALI-GROUP-SPA-COPIA-TITOLI-INTESA-31_08-30_09-31_10_2026.pdf?rlkey=qwyyj7da94iwb264m1pi9ka8s&dl=0?raw=1",
                   "dimensione_kb": 1180,
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/CIMBALI GROUP SPA COPIA TITOLI INTESA 31_08-30_09-31_10_2026.pdf"
+                },
+                {
+                  "nome": "COLD LINE RICEVUTA RACCOMANDATA 11_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/yzo0xg5pq5kcgypjrweag/COLD-LINE-RICEVUTA-RACCOMANDATA-11_09_2026.pdf?rlkey=0tc4plj7l3cyi4hdrfj5w0pft&dl=0?raw=1",
+                  "dimensione_kb": 428,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/COLD LINE RICEVUTA RACCOMANDATA 11_09_2026.pdf"
                 },
                 {
                   "nome": "COLDLINE COPIA TITOLI BPER AR 09_04_2026.jpeg",
@@ -252699,6 +252755,22 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/COLDLINE IMPORTO TITOLI 04_03_2026.xlsx"
                 },
                 {
+                  "nome": "COLDLINE RICEVUTA AR TITOLO BPER SCADENZA 30_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/bi93goovg5kvzxdgg6vvq/COLDLINE-RICEVUTA-AR-TITOLO-BPER-SCADENZA-30_09_2026.pdf?rlkey=n6p1mtpn82gi2g8i58vqojwg6&dl=0?raw=1",
+                  "dimensione_kb": 697,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/COLDLINE RICEVUTA AR TITOLO BPER SCADENZA 30_09_2026.pdf"
+                },
+                {
+                  "nome": "COLDLINE RICEVUTA RACCOMANDATA 26_11_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/so36azpftdv1asvtfnesn/COLDLINE-RICEVUTA-RACCOMANDATA-26_11_2026.pdf?rlkey=q0dkivuwlzih4ib6rl4xqg6xw&dl=0?raw=1",
+                  "dimensione_kb": 277,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/COLDLINE RICEVUTA RACCOMANDATA 26_11_2026.pdf"
+                },
+                {
                   "nome": "DE LUCA COPIA TITOLO INTESA SCADENZA 30_06_2026 FC.jpeg",
                   "tipo": "Immagine",
                   "icona": "🖼️",
@@ -252723,6 +252795,14 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/FAC COPIA TITOLO INTESA SCADENZA 31_12_2025.pdf"
                 },
                 {
+                  "nome": "FIMAR COPIA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/nl1l4y5f3zdlsd5p6h3vb/FIMAR-COPIA-TITOLI-MPS-AGOSTO_SETTEMBRE-2026.pdf?rlkey=qs3k1hx0gz6564hchdjyfbnd0&dl=0?raw=1",
+                  "dimensione_kb": 481,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/FIMAR COPIA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf"
+                },
+                {
                   "nome": "FIMAR COPIA TITOLO BPER SCADENZA 02_03_2026.jpeg",
                   "tipo": "Immagine",
                   "icona": "🖼️",
@@ -252745,6 +252825,14 @@
                   "link": "https://www.dropbox.com/scl/fi/xfrhvt2znlj1yoe73t8f9/FIMAR-COPIA-TITOLO-SCADENZE-DEL-31-LUGLIO-2026.pdf?rlkey=ikx9coo3e7dajc5jtwdlloyc2&dl=0?raw=1",
                   "dimensione_kb": 807,
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/FIMAR COPIA TITOLO SCADENZE DEL 31 LUGLIO 2026.pdf"
+                },
+                {
+                  "nome": "FIMAR RACCOMADATA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ltalvo0z8gmyw1yur5j3k/FIMAR-RACCOMADATA-TITOLI-MPS-AGOSTO_SETTEMBRE-2026.pdf?rlkey=9ldzplxlpfgadsx3ejmvefm2u&dl=0?raw=1",
+                  "dimensione_kb": 290,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/FIMAR RACCOMADATA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf"
                 },
                 {
                   "nome": "FIMAR RACCOMANDATA DEL 06_10_2026.pdf",
@@ -252851,6 +252939,14 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/IFI RICEVUTA AR DEL 15_06_2026.pdf"
                 },
                 {
+                  "nome": "LOTUS COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/boi11k4gbcm6cemb31ccl/LOTUS-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=q19wmkt5wqq8u7qk3g0p3zdq0&dl=0?raw=1",
+                  "dimensione_kb": 720,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/LOTUS COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
+                },
+                {
                   "nome": "LOTUS COPIA TITOLO Scansione 8 giu 2026, 12.56.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -252923,6 +253019,30 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/MODULAR COPIA TITOLO INTESA CO 26_02641 Scansione 28 apr 2026, 08.38 FC.pdf"
                 },
                 {
+                  "nome": "MODULAR COPIA TITOLO MPS 10_11_2026 ORIGINALE.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/i3iszkus5oy69jhqoswoq/MODULAR-COPIA-TITOLO-MPS-10_11_2026-ORIGINALE.pdf?rlkey=orqy71k0c12fa8uijh1i88207&dl=0?raw=1",
+                  "dimensione_kb": 393,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/MODULAR COPIA TITOLO MPS 10_11_2026 ORIGINALE.pdf"
+                },
+                {
+                  "nome": "MODULAR COPIA TITOLO MPS 10_11_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ybilw314b050jq5ptgjxp/MODULAR-COPIA-TITOLO-MPS-10_11_2026.pdf?rlkey=sbo8x2x5oxg9y2em3ftdflrjz&dl=0?raw=1",
+                  "dimensione_kb": 279,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/MODULAR COPIA TITOLO MPS 10_11_2026.pdf"
+                },
+                {
+                  "nome": "MODULAR RICEVUTA RACCOMANDATA 11_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/y79x9twrh6wmi35yau3z2/MODULAR-RICEVUTA-RACCOMANDATA-11_09_2026.pdf?rlkey=p84ilrnctwdxgs3asz4ggnngv&dl=0?raw=1",
+                  "dimensione_kb": 416,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/MODULAR RICEVUTA RACCOMANDATA 11_09_2026.pdf"
+                },
+                {
                   "nome": "MODULAR image002.jpg",
                   "tipo": "Immagine",
                   "icona": "🖼️",
@@ -252971,6 +253091,22 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/REPA RICEVUTA RACCOMANDATA DEL 20_10_2026.pdf"
                 },
                 {
+                  "nome": "SIRMAN COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/6w220mjfyhvk5drimpisy/SIRMAN-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=8rp7uopq2hvdxgoyhsoanj807&dl=0?raw=1",
+                  "dimensione_kb": 623,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/SIRMAN COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
+                },
+                {
+                  "nome": "SIRMAN COPIA TITOLO BPER SCADENZA 30_09_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/knk9kbrai5exbwcopiks0/SIRMAN-COPIA-TITOLO-BPER-SCADENZA-30_09_2026.pdf?rlkey=80ngepprhabjuyuywfzz3u0k1&dl=0?raw=1",
+                  "dimensione_kb": 675,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/SIRMAN COPIA TITOLO BPER SCADENZA 30_09_2026.pdf"
+                },
+                {
                   "nome": "SIRMAN COPIA TITOLO MPS SPEDIZIONE 21_05_2026 SCADENZA 31_07_2026.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -252987,6 +253123,14 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/SIRMAN RACCOMANDATA DEL 6_10_2026.pdf"
                 },
                 {
+                  "nome": "SIRMAN RICEVUTA AR DEL 29_07_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/7r1rjepe3btt05ty9me9q/SIRMAN-RICEVUTA-AR-DEL-29_07_2026.pdf?rlkey=e3n7nfeyso4fcoq1fpkio5k26&dl=0?raw=1",
+                  "dimensione_kb": 685,
+                  "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/SIRMAN RICEVUTA AR DEL 29_07_2026.pdf"
+                },
+                {
                   "nome": "TRASPORTI AMETRANO SRL COPIA TITOLO MPS 30_10_2026 671,00.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -252995,7 +253139,7 @@
                   "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARCHIVIO TITOLI IN USCITA/TRASPORTI AMETRANO SRL COPIA TITOLO MPS 30_10_2026 671,00.pdf"
                 }
               ],
-              "_totale_file": 49
+              "_totale_file": 66
             }
           ],
           "file": [
@@ -253016,22 +253160,6 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARISTARCO COPIA TITOLI INTESA 31_01_2027 28_02_2027.pdf"
             },
             {
-              "nome": "ARISTARCO COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/itcublwi8t94tsiyc4kue/ARISTARCO-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=oggurpet0y8bnd6u5uad9meed&dl=0?raw=1",
-              "dimensione_kb": 790,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARISTARCO COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
-            },
-            {
-              "nome": "ARISTARCO RICEVUTA RACCOMANDATA DEL 10_11_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/oh09lpfjjr2ga3pc8w87l/ARISTARCO-RICEVUTA-RACCOMANDATA-DEL-10_11_2026.pdf?rlkey=2yl3xc1573qa9kjbdawfcu2t7&dl=0?raw=1",
-              "dimensione_kb": 579,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARISTARCO RICEVUTA RACCOMANDATA DEL 10_11_2026.pdf"
-            },
-            {
               "nome": "ARTINOX COPIA TITOLO INTESA 10_12_2026 2210,27.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -253040,28 +253168,12 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ARTINOX COPIA TITOLO INTESA 10_12_2026 2210,27.pdf"
             },
             {
-              "nome": "BCC LEASE COPIA TITOLO MPS SCADENZA 21_09_2026.pdf",
+              "nome": "COLDLINE COPIA TITOLI INTESA 28_02-31_03-30_04_2027.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/72tak7kg8v5fv6v0atqe6/BCC-LEASE-COPIA-TITOLO-MPS-SCADENZA-21_09_2026.pdf?rlkey=wnfw1qiuinxjy4jyy41wvfd9a&dl=0?raw=1",
-              "dimensione_kb": 234,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/BCC LEASE COPIA TITOLO MPS SCADENZA 21_09_2026.pdf"
-            },
-            {
-              "nome": "BCC LEASE RICEVUTA RACOOMANDATA SCADENZA 21_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/o39aoe62562bz5sy1gl6m/BCC-LEASE-RICEVUTA-RACOOMANDATA-SCADENZA-21_09_2026.pdf?rlkey=hp7wariklq1f6rq4j3r7f9rnb&dl=0?raw=1",
-              "dimensione_kb": 291,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/BCC LEASE RICEVUTA RACOOMANDATA SCADENZA 21_09_2026.pdf"
-            },
-            {
-              "nome": "COLD LINE RICEVUTA RACCOMANDATA 11_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/yzo0xg5pq5kcgypjrweag/COLD-LINE-RICEVUTA-RACCOMANDATA-11_09_2026.pdf?rlkey=0tc4plj7l3cyi4hdrfj5w0pft&dl=0?raw=1",
-              "dimensione_kb": 428,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/COLD LINE RICEVUTA RACCOMANDATA 11_09_2026.pdf"
+              "link": "https://www.dropbox.com/scl/fi/7ghwz6t5f27f6t92jwegp/COLDLINE-COPIA-TITOLI-INTESA-28_02-31_03-30_04_2027.pdf?rlkey=n0lb03lmiwdh9v4u9exfhh27m&dl=0?raw=1",
+              "dimensione_kb": 906,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/COLDLINE COPIA TITOLI INTESA 28_02-31_03-30_04_2027.pdf"
             },
             {
               "nome": "COLDLINE COPIA TITOLI MPS NOV_DIC_GEN BRT 10_09_2026.pdf",
@@ -253070,14 +253182,6 @@
               "link": "https://www.dropbox.com/scl/fi/55vlx58bc9ogwsu9deyfr/COLDLINE-COPIA-TITOLI-MPS-NOV_DIC_GEN-BRT-10_09_2026.pdf?rlkey=p7zenhhvui4qh8raqc1qujmsg&dl=0?raw=1",
               "dimensione_kb": 1046,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/COLDLINE COPIA TITOLI MPS NOV_DIC_GEN BRT 10_09_2026.pdf"
-            },
-            {
-              "nome": "COLDLINE RICEVUTA AR TITOLO BPER SCADENZA 30_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/bi93goovg5kvzxdgg6vvq/COLDLINE-RICEVUTA-AR-TITOLO-BPER-SCADENZA-30_09_2026.pdf?rlkey=n6p1mtpn82gi2g8i58vqojwg6&dl=0?raw=1",
-              "dimensione_kb": 697,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/COLDLINE RICEVUTA AR TITOLO BPER SCADENZA 30_09_2026.pdf"
             },
             {
               "nome": "COLDLINE_IMPORTO_TITOLI_28_05_2026.xlsx",
@@ -253104,28 +253208,12 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/DE LUCA SRL COPIA TITOLI BPER 31_10_2026 E 30_11_2026 3037,67.pdf"
             },
             {
-              "nome": "FIMAR COPIA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/nl1l4y5f3zdlsd5p6h3vb/FIMAR-COPIA-TITOLI-MPS-AGOSTO_SETTEMBRE-2026.pdf?rlkey=qs3k1hx0gz6564hchdjyfbnd0&dl=0?raw=1",
-              "dimensione_kb": 481,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FIMAR COPIA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf"
-            },
-            {
               "nome": "FIMAR COPIA TITOLO 05_12_2025.pdf",
               "tipo": "PDF",
               "icona": "📄",
               "link": "https://www.dropbox.com/scl/fi/2ksxk8g8asqr6wznc5opj/FIMAR-COPIA-TITOLO-05_12_2025.pdf?rlkey=cuw1lqqox1ly2uk8yhweucy7c&dl=0?raw=1",
               "dimensione_kb": 339,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FIMAR COPIA TITOLO 05_12_2025.pdf"
-            },
-            {
-              "nome": "FIMAR RACCOMADATA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/ltalvo0z8gmyw1yur5j3k/FIMAR-RACCOMADATA-TITOLI-MPS-AGOSTO_SETTEMBRE-2026.pdf?rlkey=9ldzplxlpfgadsx3ejmvefm2u&dl=0?raw=1",
-              "dimensione_kb": 290,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FIMAR RACCOMADATA TITOLI MPS AGOSTO_SETTEMBRE 2026.pdf"
             },
             {
               "nome": "FRIGOMECCANICA SRL COPIA TITOLI MPS 31_12_2026 31_01_2027 28_02_2027.pdf",
@@ -253136,36 +253224,12 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FRIGOMECCANICA SRL COPIA TITOLI MPS 31_12_2026 31_01_2027 28_02_2027.pdf"
             },
             {
-              "nome": "LOTUS COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
+              "nome": "MODULAR COPIA TITOLI INTESA FEB MAR APR 2027.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/boi11k4gbcm6cemb31ccl/LOTUS-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=q19wmkt5wqq8u7qk3g0p3zdq0&dl=0?raw=1",
-              "dimensione_kb": 720,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/LOTUS COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
-            },
-            {
-              "nome": "MODULAR COPIA TITOLO MPS 10_11_2026 ORIGINALE.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/i3iszkus5oy69jhqoswoq/MODULAR-COPIA-TITOLO-MPS-10_11_2026-ORIGINALE.pdf?rlkey=orqy71k0c12fa8uijh1i88207&dl=0?raw=1",
-              "dimensione_kb": 393,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/MODULAR COPIA TITOLO MPS 10_11_2026 ORIGINALE.pdf"
-            },
-            {
-              "nome": "MODULAR COPIA TITOLO MPS 10_11_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/ybilw314b050jq5ptgjxp/MODULAR-COPIA-TITOLO-MPS-10_11_2026.pdf?rlkey=sbo8x2x5oxg9y2em3ftdflrjz&dl=0?raw=1",
-              "dimensione_kb": 279,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/MODULAR COPIA TITOLO MPS 10_11_2026.pdf"
-            },
-            {
-              "nome": "MODULAR RICEVUTA RACCOMANDATA 11_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/y79x9twrh6wmi35yau3z2/MODULAR-RICEVUTA-RACCOMANDATA-11_09_2026.pdf?rlkey=p84ilrnctwdxgs3asz4ggnngv&dl=0?raw=1",
-              "dimensione_kb": 416,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/MODULAR RICEVUTA RACCOMANDATA 11_09_2026.pdf"
+              "link": "https://www.dropbox.com/scl/fi/oyayenbrd4x2bpcw556b8/MODULAR-COPIA-TITOLI-INTESA-FEB-MAR-APR-2027.pdf?rlkey=j72gago11tb2w5q5ljxd075lk&dl=0?raw=1",
+              "dimensione_kb": 258,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/MODULAR COPIA TITOLI INTESA FEB MAR APR 2027.pdf"
             },
             {
               "nome": "MODULAR_IMPORTO_TITOLI_2026.xlsx",
@@ -253182,33 +253246,9 @@
               "link": "https://www.dropbox.com/scl/fi/wkbguk0zlzu4rnofl8kf8/SIRMAN-COPIA-TITOLI-BPER-31_12_2026-31_01_2027-28_02_2027-31_03_2027-3330-82.pdf?rlkey=cvmq6qhyflff12yihlwqgh6gm&dl=0?raw=1",
               "dimensione_kb": 1513,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/SIRMAN COPIA TITOLI BPER 31_12_2026 31_01_2027 28_02_2027 31_03_2027 3330,82.pdf"
-            },
-            {
-              "nome": "SIRMAN COPIA TITOLO BPER SCADENZA 10_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/6w220mjfyhvk5drimpisy/SIRMAN-COPIA-TITOLO-BPER-SCADENZA-10_09_2026.pdf?rlkey=8rp7uopq2hvdxgoyhsoanj807&dl=0?raw=1",
-              "dimensione_kb": 623,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/SIRMAN COPIA TITOLO BPER SCADENZA 10_09_2026.pdf"
-            },
-            {
-              "nome": "SIRMAN COPIA TITOLO BPER SCADENZA 30_09_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/knk9kbrai5exbwcopiks0/SIRMAN-COPIA-TITOLO-BPER-SCADENZA-30_09_2026.pdf?rlkey=80ngepprhabjuyuywfzz3u0k1&dl=0?raw=1",
-              "dimensione_kb": 675,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/SIRMAN COPIA TITOLO BPER SCADENZA 30_09_2026.pdf"
-            },
-            {
-              "nome": "SIRMAN RICEVUTA AR DEL 29_07_2026.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/7r1rjepe3btt05ty9me9q/SIRMAN-RICEVUTA-AR-DEL-29_07_2026.pdf?rlkey=e3n7nfeyso4fcoq1fpkio5k26&dl=0?raw=1",
-              "dimensione_kb": 685,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/SIRMAN RICEVUTA AR DEL 29_07_2026.pdf"
             }
           ],
-          "_totale_file": 75
+          "_totale_file": 79
         },
         {
           "nome": "PAGAMENTI IN USCITA BONIFICI",
@@ -274114,6 +274154,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/GLS RINNOVO ABBONAMENTO.pdf"
             },
             {
+              "nome": "GRENKE dettaglio bonifico del 12_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3d15gq8yydxbra9bhll7m/GRENKE-dettaglio-bonifico-del-12_11_2026.pdf?rlkey=l85vj9m0ducj7mg0sxpwkb1xl&dl=0?raw=1",
+              "dimensione_kb": 48,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/GRENKE dettaglio bonifico del 12_11_2026.pdf"
+            },
+            {
               "nome": "HENDI Dettaglio bonifico istantaneo DEL 12_06_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -274312,6 +274360,14 @@
               "link": "https://www.dropbox.com/scl/fi/n6zwnei3lwtbazvh837ih/MECNOSUD-Dettaglio-bonifico-istantaneo-DEL-28_07_2026.pdf?rlkey=t6f0daqhuwncw8ugfvqznygd8&dl=0?raw=1",
               "dimensione_kb": 108,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/MECNOSUD Dettaglio bonifico istantaneo DEL 28_07_2026.pdf"
+            },
+            {
+              "nome": "MISA dettaglio bonifico del 12_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/xhlhalnl87lqay5ym0zku/MISA-dettaglio-bonifico-del-12_11_2026.pdf?rlkey=cgaestthbofk25s4wul6110l2&dl=0?raw=1",
+              "dimensione_kb": 47,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/MISA dettaglio bonifico del 12_11_2026.pdf"
             },
             {
               "nome": "MODULAR CONFERMA 26.06834 MD_SaleOrdForm_2022 RIF.FA TU_CESTI.pdf",
@@ -274730,7 +274786,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZANUSSI Dettaglio bonifico istantaneo DEL 05_08_2026.pdf"
             }
           ],
-          "_totale_file": 2398
+          "_totale_file": 2400
         }
       ],
       "file": []
