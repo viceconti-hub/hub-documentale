@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-01T01:43:35Z",
-  "totale_file": 28948,
+  "generato": "2026-12-01T03:46:20Z",
+  "totale_file": 28947,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -163223,7 +163223,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4503,
+      "totale_file": 4502,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -197479,20 +197479,12 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/MORINI/MORINI CONDIZIONI Gmail - Viceconti Snc_ nuove condizioni gestioni ordini 10_12_2025.pdf"
             },
             {
-              "nome": "MORINI ESTRAZIONE LISTINO LI0018500 07_11_2026.XLSX",
+              "nome": "MORINI ESTRAZIONE LISTINO LI0018500 28_11_2026.XLSX",
               "tipo": "Excel",
               "icona": "📊",
-              "link": "https://www.dropbox.com/scl/fi/ta9m1sni89wqvj9dhhxl7/MORINI-ESTRAZIONE-LISTINO-LI0018500-07_11_2026.XLSX?rlkey=brp4d1mm95faj5k70bklrmpbh&dl=0?raw=1",
+              "link": "https://www.dropbox.com/scl/fi/1w8cfwzow5rxppidwplvn/MORINI-ESTRAZIONE-LISTINO-LI0018500-28_11_2026.XLSX?rlkey=fv8mrpdekv3jxbuz4l4q82kih&dl=0?raw=1",
               "dimensione_kb": 1185,
-              "path": "/HUB DOCUMENTALE/FORNITORI/MORINI/MORINI ESTRAZIONE LISTINO LI0018500 07_11_2026.XLSX"
-            },
-            {
-              "nome": "MORINI ESTRAZIONE LISTINO LI0018500 14_11_2026.XLSX",
-              "tipo": "Excel",
-              "icona": "📊",
-              "link": "https://www.dropbox.com/scl/fi/nf0tce28tk7bh74fz67b3/MORINI-ESTRAZIONE-LISTINO-LI0018500-14_11_2026.XLSX?rlkey=dgrs945uxg3qrbei9it2sknu7&dl=0?raw=1",
-              "dimensione_kb": 1185,
-              "path": "/HUB DOCUMENTALE/FORNITORI/MORINI/MORINI ESTRAZIONE LISTINO LI0018500 14_11_2026.XLSX"
+              "path": "/HUB DOCUMENTALE/FORNITORI/MORINI/MORINI ESTRAZIONE LISTINO LI0018500 28_11_2026.XLSX"
             },
             {
               "nome": "MORINI LINK PER AREA RISERVATA CIR0706.PDF",
@@ -197503,7 +197495,7 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/MORINI/MORINI LINK PER AREA RISERVATA CIR0706.PDF"
             }
           ],
-          "_totale_file": 65
+          "_totale_file": 64
         },
         {
           "nome": "NARDI TAVOLI E SEDIE",
@@ -202225,7 +202217,7 @@
               "tipo": "PDF",
               "icona": "📄",
               "link": "https://www.dropbox.com/scl/fi/6pshwq50ozwqhzw9pjdgh/VICECONTI-SNC-Modulo_DATIanagrafici.pdf?rlkey=yofts0x850h30fo3gf034vjxc&dl=0?raw=1",
-              "dimensione_kb": 102,
+              "dimensione_kb": 141,
               "path": "/HUB DOCUMENTALE/FORNITORI/SMEG/VICECONTI SNC Modulo_DATIanagrafici.pdf"
             }
           ],
