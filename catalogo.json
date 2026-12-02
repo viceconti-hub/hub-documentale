@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-02T07:40:33Z",
-  "totale_file": 29042,
+  "generato": "2026-12-02T09:58:24Z",
+  "totale_file": 29052,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -207450,7 +207450,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5376,
+      "totale_file": 5386,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -207673,6 +207673,14 @@
               "link": "https://www.dropbox.com/scl/fi/uf4kbd6tej0dzgn8rroh1/ARRIS-CATERING-EQUIPMENT-SRL-Entrata-merci-da-fornitore_260226_20261016_120558-RIF.-RESISTENZA-GRILL-VAPOR-PER-HAPPY-MOMENTS-Basato-su-Ordini-d-acquisto-260005..pdf?rlkey=rtm0cjszbaesb1dirhsg65xbe&dl=0?raw=1",
               "dimensione_kb": 72,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ARRIS CATERING EQUIPMENT SRL Entrata merci da fornitore_260226_20261016_120558 RIF. RESISTENZA GRILL VAPOR PER HAPPY MOMENTS Basato su Ordini d'acquisto 260005..pdf"
+            },
+            {
+              "nome": "ARRIS ENTRATA MERCI 1527.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/nf7fh26sgfnbaokd36dcg/ARRIS-ENTRATA-MERCI-1527.pdf?rlkey=vdaocvdy5bcqt92i3sfjzxl1x&dl=0?raw=1",
+              "dimensione_kb": 403,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ARRIS ENTRATA MERCI 1527.pdf"
             },
             {
               "nome": "BELLADONNA SRL Entrata merci da fornitore_260079_20260524_171945 RIF. Basato su Ordini d'acquisto 260016. 260017..pdf",
@@ -208291,6 +208299,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/FRIGOMECCANICA SRL Entrata merci da fornitore_260249_20261023_190315 RIF. MACELLERIA COSENTINO Basato su Ordini cliente 260448. Basato su Ordini.pdf"
             },
             {
+              "nome": "GIMAR ITALIA S.r.l. Entrata merci da fornitore_260277_20261130_181250 RIF. MACELLERIA COSENTINO GUIDOVIA Basato su Ordini cliente 260511. Basato su Ordini.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/880lk0cyeklqkr6s4w1sd/GIMAR-ITALIA-S.r.l.-Entrata-merci-da-fornitore_260277_20261130_181250-RIF.-MACELLERIA-COSENTINO-GUIDOVIA-Basato-su-Ordini-cliente-260511.-Basato-su-Ordini.pdf?rlkey=1tefrteli07pq3co44y0egu7d&dl=0?raw=1",
+              "dimensione_kb": 57,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/GIMAR ITALIA S.r.l. Entrata merci da fornitore_260277_20261130_181250 RIF. MACELLERIA COSENTINO GUIDOVIA Basato su Ordini cliente 260511. Basato su Ordini.pdf"
+            },
+            {
               "nome": "GO PACK DDT nr  002367 del 11-12-2025.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -208313,6 +208329,14 @@
               "link": "https://www.dropbox.com/scl/fi/9hqoo9yo6udxzez6x2qsv/GO-PACK-S.R.L.-a-socio-unico-Entrata-merci-da-fornitore_260078_20260521_115241-RIF.-Basato-su-Ordini-d-acquisto-260099..pdf?rlkey=feiwjq0t5f777ect19lbfc9nz&dl=0?raw=1",
               "dimensione_kb": 57,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/GO PACK S.R.L. a socio unico Entrata merci da fornitore_260078_20260521_115241 RIF. Basato su Ordini d'acquisto 260099..pdf"
+            },
+            {
+              "nome": "GO PACK S.R.L. a socio unico Entrata merci da fornitore_260273_20261130_174808 RIF. Basato su Ordini d'acquisto 260309..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ij2ivvj54fdoom4bqzxgn/GO-PACK-S.R.L.-a-socio-unico-Entrata-merci-da-fornitore_260273_20261130_174808-RIF.-Basato-su-Ordini-d-acquisto-260309..pdf?rlkey=3aq4ki2w5evgifaiu4x92zvtq&dl=0?raw=1",
+              "dimensione_kb": 57,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/GO PACK S.R.L. a socio unico Entrata merci da fornitore_260273_20261130_174808 RIF. Basato su Ordini d'acquisto 260309..pdf"
             },
             {
               "nome": "HENDI ITALIA SRL Entrata merci da fornitore_260245_20261022_182636 RIF. Basato su Ordini cliente 260118. Basato su Ordini d'acquisto 260089..pdf",
@@ -209067,7 +209091,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 199
+          "_totale_file": 202
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
@@ -249818,12 +249842,12 @@
                   "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/GO PACK S.R.L. a socio unico Ordine dacquisto_260169_20260720_120819.pdf"
                 },
                 {
-                  "nome": "GO PACK S.R.L. a socio unico Ordine dacquisto_260309_20261124_095725.pdf",
+                  "nome": "GO PACK S.R.L. a socio unico Ordine dacquisto_260309_20261124_095725 2.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/c972wnc55kn8q93x34ymc/GO-PACK-S.R.L.-a-socio-unico-Ordine-dacquisto_260309_20261124_095725.pdf?rlkey=6p4bbl4e6i2kzqxqqtvaphgtp&dl=0?raw=1",
+                  "link": "https://www.dropbox.com/scl/fi/c972wnc55kn8q93x34ymc/GO-PACK-S.R.L.-a-socio-unico-Ordine-dacquisto_260309_20261124_095725-2.pdf?rlkey=6p4bbl4e6i2kzqxqqtvaphgtp&dl=0?raw=1",
                   "dimensione_kb": 73,
-                  "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/GO PACK S.R.L. a socio unico Ordine dacquisto_260309_20261124_095725.pdf"
+                  "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/GO PACK S.R.L. a socio unico Ordine dacquisto_260309_20261124_095725 2.pdf"
                 },
                 {
                   "nome": "GOPACK Conferma prenotazione ritiro.pdf",
@@ -252599,6 +252623,30 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ACCIAIO T. & D. SRL Ordine dacquisto_260315_20261130_171443 RIF. ALBANESE Basato su Ordini cliente 260574..pdf"
             },
             {
+              "nome": "ACCIAIO T6D CONFERMA ORDVE-003669-2026 RIF. ALBANESE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/px75htoav75qg2adngrjj/ACCIAIO-T6D-CONFERMA-ORDVE-003669-2026-RIF.-ALBANESE.pdf?rlkey=5vx3pkcks9xgmjovu3a9n1yy1&dl=0?raw=1",
+              "dimensione_kb": 741,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ACCIAIO T6D CONFERMA ORDVE-003669-2026 RIF. ALBANESE.pdf"
+            },
+            {
+              "nome": "ARISTARCO CONFERMA ORV_2615462_2026_1_12658_1122026 RIF. DETEERSIVI PRIMO ORDINE.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pn28i0jr7d2pvnk8lghu2/ARISTARCO-CONFERMA-ORV_2615462_2026_1_12658_1122026-RIF.-DETEERSIVI-PRIMO-ORDINE.PDF?rlkey=33gbgol85spe1y8j2achtvx47&dl=0?raw=1",
+              "dimensione_kb": 77,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARISTARCO CONFERMA ORV_2615462_2026_1_12658_1122026 RIF. DETEERSIVI PRIMO ORDINE.PDF"
+            },
+            {
+              "nome": "ARISTARCO S.P.A. Ordine dacquisto_260320_20261201_125302 RIF. DETERGENTE E BRILLANTANTE ACQUE DURE PRIMO ORDINE PER PROVA SU CLIENTI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/w34h05jxuc7e184kwdmho/ARISTARCO-S.P.A.-Ordine-dacquisto_260320_20261201_125302-RIF.-DETERGENTE-E-BRILLANTANTE-ACQUE-DURE-PRIMO-ORDINE-PER-PROVA-SU-CLIENTI.pdf?rlkey=dnxb6ncbogj2wsg6nruwbua7z&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARISTARCO S.P.A. Ordine dacquisto_260320_20261201_125302 RIF. DETERGENTE E BRILLANTANTE ACQUE DURE PRIMO ORDINE PER PROVA SU CLIENTI.pdf"
+            },
+            {
               "nome": "ARRIS CONFERMA VICECONTI 2601648 RIF. CAMPOLEROSE.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -252671,12 +252719,28 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE_IMPORTO_TITOLI_28_05_2026.xlsx - collegamento.lnk"
             },
             {
+              "nome": "DINI ARGEO CONFERMA ORDINE 31892 DEL 30_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gsn8u85n0xcrui7t88wnt/DINI-ARGEO-CONFERMA-ORDINE-31892-DEL-30_11_2026.pdf?rlkey=9sdr7qvq8nrgzbilre3z931kj&dl=0?raw=1",
+              "dimensione_kb": 104,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/DINI ARGEO CONFERMA ORDINE 31892 DEL 30_11_2026.pdf"
+            },
+            {
               "nome": "DINI ARGEO CONFERMA_ORDINE_31892 RIF. ERBORA.pdf",
               "tipo": "PDF",
               "icona": "📄",
               "link": "https://www.dropbox.com/scl/fi/rvxnc3neqtaxf6scejx52/DINI-ARGEO-CONFERMA_ORDINE_31892-RIF.-ERBORA.pdf?rlkey=mdnkjzy0qy34v0no4wfqtxsb9&dl=0?raw=1",
               "dimensione_kb": 115,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/DINI ARGEO CONFERMA_ORDINE_31892 RIF. ERBORA.pdf"
+            },
+            {
+              "nome": "FIMAR CONFERMA ORDINE 9986W DEL 30_11_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pc152uz51ibcer8znpn63/FIMAR-CONFERMA-ORDINE-9986W-DEL-30_11_2026.pdf?rlkey=xajvsyxt090pusv6sp3mjmshz&dl=0?raw=1",
+              "dimensione_kb": 132,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/FIMAR CONFERMA ORDINE 9986W DEL 30_11_2026.pdf"
             },
             {
               "nome": "FIMAR RICEVUTA RACCOMANDATA DEL 18_11_2026.pdf",
@@ -252693,6 +252757,14 @@
               "link": "https://www.dropbox.com/scl/fi/hq8axif09s7014gnsyc5c/GO-PACK-S.R.L.-a-socio-unico-Ordine-dacquisto_260309_20261124_095725.pdf?rlkey=3p1hal2h81bmocue2fh2z41qd&dl=0?raw=1",
               "dimensione_kb": 73,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/GO PACK S.R.L. a socio unico Ordine dacquisto_260309_20261124_095725.pdf"
+            },
+            {
+              "nome": "IDEA CONFERMA_NR0000000121_2026 RIF. DE LUCA.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/xvmfe5t4ez1ogewkpzbpe/IDEA-CONFERMA_NR0000000121_2026-RIF.-DE-LUCA.pdf?rlkey=5w7wtncl4tipwm2064b1a2w81&dl=0?raw=1",
+              "dimensione_kb": 37,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IDEA CONFERMA_NR0000000121_2026 RIF. DE LUCA.pdf"
             },
             {
               "nome": "IDEA S.R.L. Ordine dacquisto_260316_20261130_173821 RIF. Basato su Ordini cliente 260558..pdf",
@@ -252767,6 +252839,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/SLAYER CONFERMA ORDINE 26RC13449 DEL 27_10_2026.pdf"
             },
             {
+              "nome": "SMEG CONFERMA ORDINE CA6462 DEL 01_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/mnrj0xexikucb8vd7fys1/SMEG-CONFERMA-ORDINE-CA6462-DEL-01_12_2026.pdf?rlkey=0w8dkmb491mne9hj279wj1zyu&dl=0?raw=1",
+              "dimensione_kb": 83,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/SMEG CONFERMA ORDINE CA6462 DEL 01_12_2026.pdf"
+            },
+            {
               "nome": "SMEG SPA Ordine dacquisto_260310_20261126_163142 RIF. PASTICCERIA TUZIO Basato su Ordini cliente 250856..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -252783,7 +252863,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/TESTO CONFERMA 13499466 conferma aggiornata RIF.NS.pdf"
             }
           ],
-          "_totale_file": 3912
+          "_totale_file": 3919
         }
       ],
       "file": []
