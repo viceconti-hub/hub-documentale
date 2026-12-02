@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-02T01:54:16Z",
-  "totale_file": 29019,
+  "generato": "2026-12-02T03:57:34Z",
+  "totale_file": 29023,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -163665,7 +163665,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4502,
+      "totale_file": 4506,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -164386,7 +164386,7 @@
               "tipo": "PDF",
               "icona": "📄",
               "link": "https://www.dropbox.com/scl/fi/uutso7q95uh2asnpl9h8n/100.Acciaio-T-D-LISTINO_10-2020.pdf?rlkey=uc0rcck1h234jgm7som7q0fea&dl=0?raw=1",
-              "dimensione_kb": 18913,
+              "dimensione_kb": 19112,
               "path": "/HUB DOCUMENTALE/FORNITORI/ACCIAIO T&D/100.Acciaio T&D LISTINO_10-2020.pdf"
             },
             {
@@ -165385,7 +165385,7 @@
                   "nome": "2022_ED01-2022_PRICE LIST_ARISTARCO_ICE.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/eeiumu6bpkiu6w7kb5r87/2022_ED01-2022_PRICE-LIST_ARISTARCO_ICE.pdf?rlkey=h1l1ii6siy5wdh5kdgpr7njwc&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 9026,
                   "path": "/HUB DOCUMENTALE/FORNITORI/ARISTARCO/ARISTARCO ARCHIVIO/2022_ED01-2022_PRICE LIST_ARISTARCO_ICE.pdf"
                 },
@@ -168266,6 +168266,14 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/BCC Rent&Lease S.p.A/300807_16537_MANDATO-signed.pdf"
             },
             {
+              "nome": "BCC RENT&LEASE Estrattoconto DEL 01_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/if7dw2eeg53smikf0tofx/BCC-RENT-LEASE-Estrattoconto-DEL-01_12_2026.pdf?rlkey=f43smbafkzwkyemp4wds8x6pl&dl=0?raw=1",
+              "dimensione_kb": 118,
+              "path": "/HUB DOCUMENTALE/FORNITORI/BCC Rent&Lease S.p.A/BCC RENT&LEASE Estrattoconto DEL 01_12_2026.pdf"
+            },
+            {
               "nome": "COLDLINE 300807_16525_ANTIRIC-signed.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -168330,6 +168338,14 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/BCC Rent&Lease S.p.A/Lettera di avviso scadenza_330634_255_19112026.PDF"
             },
             {
+              "nome": "Lettera primo avviso mancato pagamento-330634_PEC.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/93mcbi3hjq9miphua0qv6/Lettera-primo-avviso-mancato-pagamento-330634_PEC.pdf?rlkey=87m3fyneg18hbpbl1jcq2ssd5&dl=0?raw=1",
+              "dimensione_kb": 204,
+              "path": "/HUB DOCUMENTALE/FORNITORI/BCC Rent&Lease S.p.A/Lettera primo avviso mancato pagamento-330634_PEC.pdf"
+            },
+            {
               "nome": "MODULAR 300807_16537_ANTIRIC-signed.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -168378,7 +168394,7 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/BCC Rent&Lease S.p.A/PianoFinanziario.pdf"
             }
           ],
-          "_totale_file": 16
+          "_totale_file": 18
         },
         {
           "nome": "BECKERS",
@@ -169291,6 +169307,14 @@
               "cartelle": [],
               "file": [
                 {
+                  "nome": "BRITA LISTINO 2024.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/uclds0b4gim3jba2fa010/BRITA-LISTINO-2024.pdf?rlkey=2ocne4hky5s1jkuntfqomy2qb&dl=0?raw=1",
+                  "dimensione_kb": 10164,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/BRITA/ARCHIVIO/BRITA LISTINO 2024.pdf"
+                },
+                {
                   "nome": "BRITA_LISTINO PREZZI ITALIA VALIDO Mar 2020.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -169323,7 +169347,7 @@
                   "path": "/HUB DOCUMENTALE/FORNITORI/BRITA/ARCHIVIO/Listino Professional_2022_Agosto clienti.pdf"
                 }
               ],
-              "_totale_file": 4
+              "_totale_file": 5
             }
           ],
           "file": [
@@ -169342,14 +169366,6 @@
               "link": "https://www.dropbox.com/scl/fi/scmra8pkct1a3mb512jwt/100.BRITA-Listino-prezzi-PROFESSIONAL-2026.pdf?rlkey=uushmapccpxzaisqvg0bjnpwy&dl=0?raw=1",
               "dimensione_kb": 4458,
               "path": "/HUB DOCUMENTALE/FORNITORI/BRITA/100.BRITA Listino prezzi PROFESSIONAL 2026.pdf"
-            },
-            {
-              "nome": "BRITA LISTINO 2024.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/uclds0b4gim3jba2fa010/BRITA-LISTINO-2024.pdf?rlkey=2ocne4hky5s1jkuntfqomy2qb&dl=0?raw=1",
-              "dimensione_kb": 10164,
-              "path": "/HUB DOCUMENTALE/FORNITORI/BRITA/BRITA LISTINO 2024.pdf"
             }
           ],
           "_totale_file": 7
@@ -183448,7 +183464,7 @@
                   "nome": "FRIULCO Listino pubblico 2021.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/gu1hve5bt9ern2egb0eg7/FRIULCO-Listino-pubblico-2021.pdf?rlkey=bspc8iv7wrm8w3p289u5n6xzw&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 213,
                   "path": "/HUB DOCUMENTALE/FORNITORI/FRIULCO/Archivio/FRIULCO Listino pubblico 2021.pdf"
                 },
@@ -195239,26 +195255,43 @@
         {
           "nome": "LONATINI",
           "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI",
-          "cartelle": [],
-          "file": [
+          "cartelle": [
             {
-              "nome": "Gmail - LISTINO 2022 VER.2.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/ldzkm8rgds4aqwaqiesd8/Gmail-LISTINO-2022-VER.2.pdf?rlkey=2zldizulm6l9cwox1ouaswy4p&dl=0?raw=1",
-              "dimensione_kb": 102,
-              "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/Gmail - LISTINO 2022 VER.2.pdf"
-            },
-            {
-              "nome": "LISTINO PREZZI 2022 ver_2.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/bjgh0l66q7pfvs7vdfsnq/LISTINO-PREZZI-2022-ver_2.pdf?rlkey=sdw6aknp7713gfaoav5cwtypw&dl=0?raw=1",
-              "dimensione_kb": 624,
-              "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/LISTINO PREZZI 2022 ver_2.pdf"
+              "nome": "ARCHIVIO",
+              "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/ARCHIVIO",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "Gmail - LISTINO 2022 VER.2.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ldzkm8rgds4aqwaqiesd8/Gmail-LISTINO-2022-VER.2.pdf?rlkey=2zldizulm6l9cwox1ouaswy4p&dl=0?raw=1",
+                  "dimensione_kb": 102,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/ARCHIVIO/Gmail - LISTINO 2022 VER.2.pdf"
+                },
+                {
+                  "nome": "LISTINO PREZZI 2022 ver_2.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/bjgh0l66q7pfvs7vdfsnq/LISTINO-PREZZI-2022-ver_2.pdf?rlkey=sdw6aknp7713gfaoav5cwtypw&dl=0?raw=1",
+                  "dimensione_kb": 624,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/ARCHIVIO/LISTINO PREZZI 2022 ver_2.pdf"
+                }
+              ],
+              "_totale_file": 2
             }
           ],
-          "_totale_file": 2
+          "file": [
+            {
+              "nome": "100.LONATINI LISTINO PREZZI 2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/tcsy8tl54toc01vswmbaz/100.LONATINI-LISTINO-PREZZI-2026.pdf?rlkey=kxi6q4dl9bmef5ohxsjivg1az&dl=0?raw=1",
+              "dimensione_kb": 292,
+              "path": "/HUB DOCUMENTALE/FORNITORI/LONATINI/100.LONATINI LISTINO PREZZI 2026.pdf"
+            }
+          ],
+          "_totale_file": 3
         },
         {
           "nome": "LONGONI",
@@ -204281,6 +204314,22 @@
               "cartelle": [],
               "file": [
                 {
+                  "nome": "CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ns233wm235s8lldm0dqhg/CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf?rlkey=7oy13ir5zee1w4brw28d70n50&dl=0?raw=1",
+                  "dimensione_kb": 7185,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/ARCHIVIO/CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf"
+                },
+                {
+                  "nome": "CATALISTINO_MILLENNIAL_LUG_24.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/zhabmqqb3dq1jveu4mhdt/CATALISTINO_MILLENNIAL_LUG_24.pdf?rlkey=8t6ddm6o8jgfy0tidlmn1o5z8&dl=0?raw=1",
+                  "dimensione_kb": 150498,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/ARCHIVIO/CATALISTINO_MILLENNIAL_LUG_24.pdf"
+                },
+                {
                   "nome": "Lettera aumento listino prezzi 2022_IT_rev. 1.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -204329,6 +204378,14 @@
                   "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/ARCHIVIO/TEKOEKA_EVOLUTION_catalistino_2018 rev.2019.pdf"
                 },
                 {
+                  "nome": "catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/71z8yplrue364xgw2guvm/catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf?rlkey=bgrq69n7x48oaq74nds5nx5cz&dl=0?raw=1",
+                  "dimensione_kb": 29932,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/ARCHIVIO/catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf"
+                },
+                {
                   "nome": "catalistino_MILLENNIAL_it-en_2022_rev.0.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -204353,7 +204410,7 @@
                   "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/ARCHIVIO/catalistino_millennial_it-en_2021_rev3_low_dig.pdf"
                 }
               ],
-              "_totale_file": 9
+              "_totale_file": 12
             },
             {
               "nome": "SCHEDE TECNICHE",
@@ -204382,31 +204439,15 @@
           ],
           "file": [
             {
-              "nome": "CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf",
+              "nome": "100.TECNOEKA catalistino_MILLENNIAL_EVOLUTION_it-en_2027_rev.0.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/ns233wm235s8lldm0dqhg/CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf?rlkey=7oy13ir5zee1w4brw28d70n50&dl=0?raw=1",
-              "dimensione_kb": 7185,
-              "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/CATALISTINO_MILLENNIAL_FEBBRAIO_23.pdf"
-            },
-            {
-              "nome": "CATALISTINO_MILLENNIAL_LUG_24.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/zhabmqqb3dq1jveu4mhdt/CATALISTINO_MILLENNIAL_LUG_24.pdf?rlkey=8t6ddm6o8jgfy0tidlmn1o5z8&dl=0?raw=1",
-              "dimensione_kb": 150498,
-              "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/CATALISTINO_MILLENNIAL_LUG_24.pdf"
-            },
-            {
-              "nome": "catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/71z8yplrue364xgw2guvm/catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf?rlkey=bgrq69n7x48oaq74nds5nx5cz&dl=0?raw=1",
-              "dimensione_kb": 29932,
-              "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/catalistino_MILLENNIAL_EVOLUTION_it-en_2025_rev.0.pdf"
+              "link": "https://www.dropbox.com/scl/fi/c44jootosdhk6sp4ztj3y/100.TECNOEKA-catalistino_MILLENNIAL_EVOLUTION_it-en_2027_rev.0.pdf?rlkey=s64ntbbhhpibsazclb2oxtkco&dl=0?raw=1",
+              "dimensione_kb": 10947,
+              "path": "/HUB DOCUMENTALE/FORNITORI/TECNOEKA/100.TECNOEKA catalistino_MILLENNIAL_EVOLUTION_it-en_2027_rev.0.pdf"
             }
           ],
-          "_totale_file": 14
+          "_totale_file": 15
         },
         {
           "nome": "TECNOFRIGO",
