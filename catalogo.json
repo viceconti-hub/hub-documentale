@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-01T11:17:39Z",
-  "totale_file": 28992,
+  "generato": "2026-12-02T01:54:16Z",
+  "totale_file": 29019,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -84329,7 +84329,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 7978,
+      "totale_file": 8005,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -93634,7 +93634,80 @@
         {
           "nome": "DA SPECIFICARE",
           "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE",
-          "cartelle": [],
+          "cartelle": [
+            {
+              "nome": "LA CORTE",
+              "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "LA CORTE PREVENTIVO 260535 VICECONTI SNC CON INTESTAZIONE.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/wg8jj7qv2rn8jho4slaju/LA-CORTE-PREVENTIVO-260535-VICECONTI-SNC-CON-INTESTAZIONE.pdf?rlkey=zg8k3n3b4jg7sry3xfy5sil28&dl=0?raw=1",
+                  "dimensione_kb": 1561,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/LA CORTE PREVENTIVO 260535 VICECONTI SNC CON INTESTAZIONE.pdf"
+                },
+                {
+                  "nome": "LA CORTE PREVENTIVO 260535 VICECONTI SNC.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/nx2qc1w5olrnq1hulx0nh/LA-CORTE-PREVENTIVO-260535-VICECONTI-SNC.pdf?rlkey=m9no939j93cfswdv5s36rljyj&dl=0?raw=1",
+                  "dimensione_kb": 878,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/LA CORTE PREVENTIVO 260535 VICECONTI SNC.pdf"
+                },
+                {
+                  "nome": "scan0003.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/esu02233ftuji33cseegz/scan0003.pdf?rlkey=b9i7zya5da2o45qnnefp89yc5&dl=0?raw=1",
+                  "dimensione_kb": 148,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0003.pdf"
+                },
+                {
+                  "nome": "scan0004.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/3nw4xafxesuhhr313wztw/scan0004.pdf?rlkey=5r7m2xrmb5o831us33pabju6n&dl=0?raw=1",
+                  "dimensione_kb": 119,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0004.pdf"
+                },
+                {
+                  "nome": "scan0005.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/vcerfjzt5psqzb6jpp8kq/scan0005.pdf?rlkey=wsxmub2nxy7nawi0hnhv5u7xv&dl=0?raw=1",
+                  "dimensione_kb": 150,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0005.pdf"
+                },
+                {
+                  "nome": "scan0006.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/5mif7cq2v3i2kqamg9o52/scan0006.pdf?rlkey=cl7uw7vy7rswehh2iq8z95dq9&dl=0?raw=1",
+                  "dimensione_kb": 163,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0006.pdf"
+                },
+                {
+                  "nome": "scan0007.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/m4viktwng25t2zub26xq6/scan0007.pdf?rlkey=ilj6xa8ta8fmny4uh3nq9xbid&dl=0?raw=1",
+                  "dimensione_kb": 216,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0007.pdf"
+                },
+                {
+                  "nome": "scan0008.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/871hvz7zqd6j1e94fvs52/scan0008.pdf?rlkey=972h96zwwc05ondxmevfjyl2s&dl=0?raw=1",
+                  "dimensione_kb": 84,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/LA CORTE/scan0008.pdf"
+                }
+              ],
+              "_totale_file": 8
+            }
+          ],
           "file": [
             {
               "nome": "Doccia prelavaggio monocomando monoforo a leva lunga, cartuccia a dischi ceramici, canna erogazione ø 20x300 mm.pdf",
@@ -93669,7 +93742,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/DA SPECIFICARE/T&D LAVELLI.pdf"
             }
           ],
-          "_totale_file": 4
+          "_totale_file": 12
         },
         {
           "nome": "DIAMANTE",
@@ -101025,15 +101098,71 @@
               "cartelle": [],
               "file": [
                 {
+                  "nome": "100.Acciaio T&D LISTINO_10-2020 CAPPA.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/722aqgwbvyprueroqq9rq/100.Acciaio-T-D-LISTINO_10-2020-CAPPA.pdf?rlkey=38o267jz3awsf689vm4el9jep&dl=0?raw=1",
+                  "dimensione_kb": 158,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/100.Acciaio T&D LISTINO_10-2020 CAPPA.pdf"
+                },
+                {
+                  "nome": "100.Acciaio T&D LISTINO_10-2020 LAVELLO .pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/qxe86b6cfsi8srjtr030w/100.Acciaio-T-D-LISTINO_10-2020-LAVELLO.pdf?rlkey=azb4j9yc4pv74dqz7mvvysfyq&dl=0?raw=1",
+                  "dimensione_kb": 138,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/100.Acciaio T&D LISTINO_10-2020 LAVELLO .pdf"
+                },
+                {
                   "nome": "2026_11_27 ALBANESE DOMENICO DISPOSIZIONE ATTREZZATURE.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
                   "link": "https://www.dropbox.com/scl/fi/c2a2yh3boa1kwl90una83/2026_11_27-ALBANESE-DOMENICO-DISPOSIZIONE-ATTREZZATURE.pdf?rlkey=fuyw1wm97x7h11ngdx62iku81&dl=0?raw=1",
-                  "dimensione_kb": 332,
+                  "dimensione_kb": 157,
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/2026_11_27 ALBANESE DOMENICO DISPOSIZIONE ATTREZZATURE.pdf"
+                },
+                {
+                  "nome": "ALBANESE DOMENICO Ordine cliente_260574_20261201_191139 RIF. Basato su Offerte di vendita 260585..pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/u4bb1zcbfghxmdwrd7bmm/ALBANESE-DOMENICO-Ordine-cliente_260574_20261201_191139-RIF.-Basato-su-Offerte-di-vendita-260585..pdf?rlkey=b3wlshws2rwwk8p63lgozsk7d&dl=0?raw=1",
+                  "dimensione_kb": 59,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/ALBANESE DOMENICO Ordine cliente_260574_20261201_191139 RIF. Basato su Offerte di vendita 260585..pdf"
+                },
+                {
+                  "nome": "SALADETTE REFRIGERATA STATICA -12-18°C G-SS45BT.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/e40hntb8l08tptg7ajstq/SALADETTE-REFRIGERATA-STATICA-12-18-C-G-SS45BT.pdf?rlkey=o0vd5qjad7rb3y1p471w91nbh&dl=0?raw=1",
+                  "dimensione_kb": 156,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/SALADETTE REFRIGERATA STATICA -12-18°C G-SS45BT.pdf"
+                },
+                {
+                  "nome": "TA13-1ME-710.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ujk8lzy82ep5av6ft6k8v/TA13-1ME-710.pdf?rlkey=se5cs0ydc156py5rbzxtnqfl2&dl=0?raw=1",
+                  "dimensione_kb": 108,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/TA13-1ME-710.pdf"
+                },
+                {
+                  "nome": "doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300-mm-.jpg",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/clyye7xf4w54iwo2soyjm/doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300-mm.jpg?rlkey=wcemx3p8lm73uh4jbmmezep14&dl=0?raw=1",
+                  "dimensione_kb": 30,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300-mm-.jpg"
+                },
+                {
+                  "nome": "doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300.jpg",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/daj4cuhz06peytheu36jn/doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300.jpg?rlkey=rfagtiwai1nz18xndki47dmnb&dl=0?raw=1",
+                  "dimensione_kb": 17,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/ALBANESE DOMENICO ALBANESE FRANCESCO/doccia-prelavaggio-monocomando-monoforo-a-leva-lunga-cartuccia-a-dischi-ceramici-canna-erogazione-o-20x300.jpg"
                 }
               ],
-              "_totale_file": 1
+              "_totale_file": 8
             },
             {
               "nome": "ALICE SRL",
@@ -105761,6 +105890,54 @@
                   ],
                   "file": [],
                   "_totale_file": 3
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_01",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600431 DEL 2026_08_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/k1ajnhv477l0uctdyv8gt/FATTURA-2600431-DEL-2026_08_30.pdf?rlkey=i42ifbbolstxhgnjwsej67z84&dl=0?raw=1",
+                      "dimensione_kb": 64,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01/FATTURA 2600431 DEL 2026_08_30.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600517 DEL 2026_09_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/1nqbzwoasr4j94bcfih7x/FATTURA-2600517-DEL-2026_09_30.pdf?rlkey=ipk18emjfa9x2f389zv1ptule&dl=0?raw=1",
+                      "dimensione_kb": 63,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01/FATTURA 2600517 DEL 2026_09_30.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600583 DEL 2026_10_31.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/2wsuvx9ox1m0s348s2w34/FATTURA-2600583-DEL-2026_10_31.pdf?rlkey=yq4ep3qkmxm7ex85ibimuv86s&dl=0?raw=1",
+                      "dimensione_kb": 62,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01/FATTURA 2600583 DEL 2026_10_31.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600597 DEL 2026_11_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/5gsp2vr713op9gkrny79m/FATTURA-2600597-DEL-2026_11_30.pdf?rlkey=sngur2rmxlizk9rcngcfw9jl1&dl=0?raw=1",
+                      "dimensione_kb": 65,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01/FATTURA 2600597 DEL 2026_11_30.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C001350.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/n41ozwbn46yr04x85xx9h/SITUAZIONE-CONTABILE-C001350.pdf?rlkey=6xtpmspb6lfvkf3205e60ppb9&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/SITUAZIONE CONTABILE AL 2026_12_01/SITUAZIONE CONTABILE C001350.pdf"
+                    }
+                  ],
+                  "_totale_file": 5
                 }
               ],
               "file": [
@@ -105933,7 +106110,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY CAFE'/_CLIENTE C001350 HAPPY CAFE'.txt"
                 }
               ],
-              "_totale_file": 24
+              "_totale_file": 29
             },
             {
               "nome": "HAPPY MOMENTS",
@@ -114771,7 +114948,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1389
+          "_totale_file": 1401
         },
         {
           "nome": "LAVELLO",
@@ -136581,10 +136758,58 @@
                         }
                       ],
                       "_totale_file": 6
+                    },
+                    {
+                      "nome": "2°PREVENTIVO",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "PAMELA 2°PREVENTIVO.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/dssa765wqqjqctoilu7s1/PAMELA-2-PREVENTIVO.pdf?rlkey=mcqexnfnmthp4ct6shnltc178&dl=0?raw=1",
+                          "dimensione_kb": 255,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO/PAMELA 2°PREVENTIVO.pdf"
+                        },
+                        {
+                          "nome": "SCHEDA TECNICA Expressa-Evolution-Technical-sheet.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/0pvgq8l8a7oi3joz4w5ai/SCHEDA-TECNICA-Expressa-Evolution-Technical-sheet.pdf?rlkey=uco8vlpeyvykvk5jiaq7iu6nh&dl=0?raw=1",
+                          "dimensione_kb": 351,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO/SCHEDA TECNICA Expressa-Evolution-Technical-sheet.pdf"
+                        },
+                        {
+                          "nome": "SCHEDA TECNICA_KREAM 2,5E_MONTAPANNA.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/qawtecl22pvqlwb2as05o/SCHEDA-TECNICA_KREAM-2-5E_MONTAPANNA.pdf?rlkey=qqql7fofg2fj8qn674vvysg3r&dl=0?raw=1",
+                          "dimensione_kb": 1375,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO/SCHEDA TECNICA_KREAM 2,5E_MONTAPANNA.pdf"
+                        },
+                        {
+                          "nome": "SCHEDA TENCICA_2024_KING_MONTAPANNA.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/etw0q538wbkix5aji3r6q/SCHEDA-TENCICA_2024_KING_MONTAPANNA.pdf?rlkey=2y0vys19ku53g41cfkvop2p16&dl=0?raw=1",
+                          "dimensione_kb": 1374,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO/SCHEDA TENCICA_2024_KING_MONTAPANNA.pdf"
+                        },
+                        {
+                          "nome": "SCHEDA TOSTIERA VEMA_FO-2069Q-FO2071Q.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/66ooyop8du7ysgrjtet4i/SCHEDA-TOSTIERA-VEMA_FO-2069Q-FO2071Q.pdf?rlkey=9o6sprdhhe82ocijcn86jf0my&dl=0?raw=1",
+                          "dimensione_kb": 533,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/ATTREZZATURE BAR_OFFERTA 17_FEB_25/2°PREVENTIVO/SCHEDA TOSTIERA VEMA_FO-2069Q-FO2071Q.pdf"
+                        }
+                      ],
+                      "_totale_file": 5
                     }
                   ],
                   "file": [],
-                  "_totale_file": 6
+                  "_totale_file": 11
                 },
                 {
                   "nome": "PLAIA SCLAVORUM AREA TECNICA",
@@ -136651,7 +136876,7 @@
                       "nome": "INDICAZIONI IDRAULICO Praia a Mare - Pamela & Laura Bozza Soluzione del 31 10 2024.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/09aswpvmqq1pqs4ou8q1w/INDICAZIONI-IDRAULICO-Praia-a-Mare-Pamela-Laura-Bozza-Soluzione-del-31-10-2024.pdf?rlkey=3js0fivndtf4qf8bksmd2fk6c&dl=0?raw=1",
                       "dimensione_kb": 1620,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/PLAIA SCLAVORUM CANTIERE GENNAIO 2025/INDICAZIONI IDRAULICO Praia a Mare - Pamela & Laura Bozza Soluzione del 31 10 2024.pdf"
                     },
@@ -136667,7 +136892,7 @@
                       "nome": "MICELI PAMELA OFFERTA 250152 CON FIRMA.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/9jh1z9k1h9pl09nb3r9j2/MICELI-PAMELA-OFFERTA-250152-CON-FIRMA.pdf?rlkey=7px3ibs57lbmxqq9bnankgrr3&dl=0?raw=1",
                       "dimensione_kb": 387,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/PLAIA SCLAVORUM CANTIERE GENNAIO 2025/MICELI PAMELA OFFERTA 250152 CON FIRMA.pdf"
                     },
@@ -136747,7 +136972,7 @@
                       "nome": "Praia a Mare - LAURA & PAMELA Bozza Progetto Soluzione del 10 Ottobre 2024.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/i9swrgyi4n9k435hjdmqn/Praia-a-Mare-LAURA-PAMELA-Bozza-Progetto-Soluzione-del-10-Ottobre-2024.pdf?rlkey=t9nczn6h6wssb5zzn0otix68z&dl=0?raw=1",
                       "dimensione_kb": 2303,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/PLAIA SCLAVORUM CANTIERE GENNAIO 2025/Praia a Mare - LAURA & PAMELA Bozza Progetto Soluzione del 10 Ottobre 2024.pdf"
                     },
@@ -136813,7 +137038,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/PLAIA SCLAVORUM/pb-lp.pdf"
                 }
               ],
-              "_totale_file": 32
+              "_totale_file": 37
             },
             {
               "nome": "REGINA ANTHONY",
@@ -136884,7 +137109,7 @@
                       "nome": "FATTURA 2400146 DEL 29_03_2024 DA ANNULLARE.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/cirpafekr7xe5ibsxazrw/FATTURA-2400146-DEL-29_03_2024-DA-ANNULLARE.pdf?rlkey=z93rp84tfze7eiqte0pmdgs65&dl=0?raw=1",
+                      "link": null,
                       "dimensione_kb": 4,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/REGINA ANTHONY/REGINA ANTHONY FATTURE EMESSE AL 14_03_2024/FATTURA 2400146 DEL 29_03_2024 DA ANNULLARE.pdf"
                     },
@@ -136916,7 +137141,7 @@
                       "nome": "IT016417907022024U_01nnE FT 2400059.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/11g6x2zrdumx0dt8gn6fq/IT016417907022024U_01nnE-FT-2400059.pdf?rlkey=8i4evffqxu1qami6cvcwp71k8&dl=0?raw=1",
+                      "link": null,
                       "dimensione_kb": 8,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/REGINA ANTHONY/REGINA ANTHONY FATTURE EMESSE AL 14_03_2024/IT016417907022024U_01nnE FT 2400059.pdf"
                     },
@@ -139492,7 +139717,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 761
+          "_totale_file": 766
         },
         {
           "nome": "RIMINI",
@@ -160465,6 +160690,30 @@
                       "_totale_file": 5
                     },
                     {
+                      "nome": "PLANETARIA KITCHENAID",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/MADI SNC DI DISMA AREA TECNICA/PLANETARIA KITCHENAID",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "PLANETARIA KITCHENAID DATI MACCHINA.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/9g4euwj3aqdoovmrn76ls/PLANETARIA-KITCHENAID-DATI-MACCHINA.jpg?rlkey=30544ldzs2xys95a8vm0bmzj9&dl=0?raw=1",
+                          "dimensione_kb": 178,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/MADI SNC DI DISMA AREA TECNICA/PLANETARIA KITCHENAID/PLANETARIA KITCHENAID DATI MACCHINA.jpg"
+                        },
+                        {
+                          "nome": "PLANETARIA KITCHENAID MOD. 5KSM7990XB ESPLOSO RICAMBI.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/5s574x71dd570hx4fv9ic/PLANETARIA-KITCHENAID-MOD.-5KSM7990XB-ESPLOSO-RICAMBI.pdf?rlkey=5eazhh9prhwalstziui71otqg&dl=0?raw=1",
+                          "dimensione_kb": 948,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/MADI SNC DI DISMA AREA TECNICA/PLANETARIA KITCHENAID/PLANETARIA KITCHENAID MOD. 5KSM7990XB ESPLOSO RICAMBI.pdf"
+                        }
+                      ],
+                      "_totale_file": 2
+                    },
+                    {
                       "nome": "PRODUTTORE",
                       "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/MADI SNC DI DISMA AREA TECNICA/PRODUTTORE",
                       "cartelle": [],
@@ -160571,7 +160820,7 @@
                       "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/MADI SNC DI DISMA AREA TECNICA/2022 02721VICECONTI SNC DI ANTONIO E PROSPERO_Rep2.PDF"
                     }
                   ],
-                  "_totale_file": 38
+                  "_totale_file": 40
                 }
               ],
               "file": [
@@ -160800,7 +161049,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/MADI DI DISMA/_CLIENTE CO52077 MADI DI DISMA.txt"
                 }
               ],
-              "_totale_file": 88
+              "_totale_file": 90
             },
             {
               "nome": "MAGONETTI SNC DI ANDREA GIORGETTI E CHIARA MAGONARA",
@@ -161377,7 +161626,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/Fattura anticipo cliente_2510012_20250710_103114.pdf"
             }
           ],
-          "_totale_file": 320
+          "_totale_file": 322
         },
         {
           "nome": "TRIESTE",
