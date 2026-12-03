@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-02T11:20:11Z",
-  "totale_file": 29056,
+  "generato": "2026-12-03T01:44:52Z",
+  "totale_file": 29060,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -84481,7 +84481,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8005,
+      "totale_file": 8009,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -122208,6 +122208,46 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI",
               "cartelle": [
                 {
+                  "nome": "2026_12_02 CAPPA RIBASSAMENTO",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/2026_12_02 CAPPA RIBASSAMENTO",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "MARATEA SERVIZI FRONTALE.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/4evm1iuxozxu7ksamtkle/MARATEA-SERVIZI-FRONTALE.pdf?rlkey=us5wbp97rzw2x51v57yyy4bt6&dl=0?raw=1",
+                      "dimensione_kb": 278,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/2026_12_02 CAPPA RIBASSAMENTO/MARATEA SERVIZI FRONTALE.pdf"
+                    },
+                    {
+                      "nome": "MARATEA SERVIZI LATO DX.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/mmw6hq7x1i50o2x0jqlw3/MARATEA-SERVIZI-LATO-DX.pdf?rlkey=mpfnx9i5p9anjoeivtw4k8fuo&dl=0?raw=1",
+                      "dimensione_kb": 152,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/2026_12_02 CAPPA RIBASSAMENTO/MARATEA SERVIZI LATO DX.pdf"
+                    },
+                    {
+                      "nome": "MARATEA SERVIZI LATO SX.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/t0ik0cuopp6y60uo1o0dh/MARATEA-SERVIZI-LATO-SX.pdf?rlkey=ggr17gpanypi1rt4vh0yvostj&dl=0?raw=1",
+                      "dimensione_kb": 229,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/2026_12_02 CAPPA RIBASSAMENTO/MARATEA SERVIZI LATO SX.pdf"
+                    },
+                    {
+                      "nome": "MARATEA SERVIZI PARETE.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/8e43vdnwnvqgyo5hp4nae/MARATEA-SERVIZI-PARETE.pdf?rlkey=h3t0anwztm0kqjplac3su5mjb&dl=0?raw=1",
+                      "dimensione_kb": 201,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/2026_12_02 CAPPA RIBASSAMENTO/MARATEA SERVIZI PARETE.pdf"
+                    }
+                  ],
+                  "_totale_file": 4
+                },
+                {
                   "nome": "AREA TECNICA SOC. COOP MARATEA SERVIZI",
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/AREA TECNICA SOC. COOP MARATEA SERVIZI",
                   "cartelle": [
@@ -122867,7 +122907,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/MARATEA SERVIZI/_CLIENTE C001308 MARATEA SERVIZI.txt"
                 }
               ],
-              "_totale_file": 64
+              "_totale_file": 68
             },
             {
               "nome": "MARATIA",
@@ -125267,7 +125307,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GRAN SOLE - collegamento.lnk"
             }
           ],
-          "_totale_file": 987
+          "_totale_file": 991
         },
         {
           "nome": "MARCELLINA",
@@ -137261,7 +137301,7 @@
                       "nome": "FATTURA 2400146 DEL 29_03_2024 DA ANNULLARE.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/cirpafekr7xe5ibsxazrw/FATTURA-2400146-DEL-29_03_2024-DA-ANNULLARE.pdf?rlkey=z93rp84tfze7eiqte0pmdgs65&dl=0?raw=1",
                       "dimensione_kb": 4,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/REGINA ANTHONY/REGINA ANTHONY FATTURE EMESSE AL 14_03_2024/FATTURA 2400146 DEL 29_03_2024 DA ANNULLARE.pdf"
                     },
@@ -137293,7 +137333,7 @@
                       "nome": "IT016417907022024U_01nnE FT 2400059.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/11g6x2zrdumx0dt8gn6fq/IT016417907022024U_01nnE-FT-2400059.pdf?rlkey=8i4evffqxu1qami6cvcwp71k8&dl=0?raw=1",
                       "dimensione_kb": 8,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/REGINA ANTHONY/REGINA ANTHONY FATTURE EMESSE AL 14_03_2024/IT016417907022024U_01nnE FT 2400059.pdf"
                     },
