@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-03T03:47:30Z",
-  "totale_file": 29060,
+  "generato": "2026-12-03T07:33:36Z",
+  "totale_file": 29080,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8099,
+      "totale_file": 8119,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -6168,6 +6168,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/VE.RO SRLS WHARFY Consegna_261018_20261128_100433 RIF. DETERGENTE PER FORNO Basato su Ordini cliente 260575..pdf"
             },
             {
+              "nome": "VE.RO SRLS WHARFY Consegna_261031_20261202_104217 RIF. ASSISTENZA SU FORNO ELETTRICO NEVO QUBI6 MATRICOLA DA SPECIFICARE SOSTITUZIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/yo4z104wznn30gebcsi5w/VE.RO-SRLS-WHARFY-Consegna_261031_20261202_104217-RIF.-ASSISTENZA-SU-FORNO-ELETTRICO-NEVO-QUBI6-MATRICOLA-DA-SPECIFICARE-SOSTITUZIONE.pdf?rlkey=ff1jfou8716li8984j6ejbykz&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/VE.RO SRLS WHARFY Consegna_261031_20261202_104217 RIF. ASSISTENZA SU FORNO ELETTRICO NEVO QUBI6 MATRICOLA DA SPECIFICARE SOSTITUZIONE.pdf"
+            },
+            {
               "nome": "VELARDI Srl Consegna_260271_20260515_100703 RIF. ARREDO INOX PIAZZA EUROPA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -6296,7 +6304,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 785
+          "_totale_file": 786
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -10616,6 +10624,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/VE.RO SRLS WHARFY Fattura di vendita_2600594_20261128_100444 RIF. DETERGENTE PER FORNO Basato su Ordini cliente 260575. Basato su Consegne 261018..pdf"
             },
             {
+              "nome": "VE.RO SRLS WHARFY Fattura di vendita_2600599_20261202_104435 RIF. ASSISTENZA SU FORNO ELETTRICO NEVO QUBI6 MATRICOLA DA SPECIFICARE SOSTITUZIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/u14d79u8stvvgi5ekbk55/VE.RO-SRLS-WHARFY-Fattura-di-vendita_2600599_20261202_104435-RIF.-ASSISTENZA-SU-FORNO-ELETTRICO-NEVO-QUBI6-MATRICOLA-DA-SPECIFICARE-SOSTITUZIONE.pdf?rlkey=yjanj84riww733dtvcznq7765&dl=0?raw=1",
+              "dimensione_kb": 65,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/VE.RO SRLS WHARFY Fattura di vendita_2600599_20261202_104435 RIF. ASSISTENZA SU FORNO ELETTRICO NEVO QUBI6 MATRICOLA DA SPECIFICARE SOSTITUZIONE.pdf"
+            },
+            {
               "nome": "VELARDI Srl Fattura di vendita_2600101_20260515_172849 RIF. ARREDO INOX PIAZZA EUROPA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10736,7 +10752,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 554
+          "_totale_file": 555
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -11463,6 +11479,14 @@
               "link": "https://www.dropbox.com/scl/fi/p7oawjcgvbnlbms39ipou/COZZI-GIACOMO-Offerta-di-vendita_260317_20260727_122830.pdf?rlkey=ivfu07ugtvykox9uzzn4c2sr0&dl=0?raw=1",
               "dimensione_kb": 75,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/COZZI GIACOMO Offerta di vendita_260317_20260727_122830.pdf"
+            },
+            {
+              "nome": "Campagna Luisina Teresa Offerta di vendita_260593_20261201_231845.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/159mwhff0l8co4ooke3vk/Campagna-Luisina-Teresa-Offerta-di-vendita_260593_20261201_231845.pdf?rlkey=j52sxn14vs934u1g3h24qebxb&dl=0?raw=1",
+              "dimensione_kb": 70,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/Campagna Luisina Teresa Offerta di vendita_260593_20261201_231845.pdf"
             },
             {
               "nome": "DA SPECIFICARE Offerta di vendita_180976_20260725_182512 RIF. OFFERTA SPECIALE CARRELLO REFRIGERATO FORCAR NUOVO.pdf",
@@ -12865,6 +12889,22 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260591_20261130_233603.pdf"
             },
             {
+              "nome": "MS NAPOLEONE SRL Offerta di vendita_260596_20261202_105627.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/c2aqcdychcpuiyl0wa11q/MS-NAPOLEONE-SRL-Offerta-di-vendita_260596_20261202_105627.pdf?rlkey=whe906vz5sl7l9hpphchi26on&dl=0?raw=1",
+              "dimensione_kb": 83,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260596_20261202_105627.pdf"
+            },
+            {
+              "nome": "MS NAPOLEONE SRL Offerta di vendita_260597_20261202_105843.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/a2456n0w4a2bk8bmyvr99/MS-NAPOLEONE-SRL-Offerta-di-vendita_260597_20261202_105843.pdf?rlkey=95ipakp30lowl7wpqi1xts1iw&dl=0?raw=1",
+              "dimensione_kb": 82,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260597_20261202_105843.pdf"
+            },
+            {
               "nome": "Macelleria di OLIVIERI PIETRO Offerta di vendita_260492_20261029_125542 RIF. COPRICEPPO IN POLIETILENE PER CEPPO CM. 70 X 40 X 2,5.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -13345,6 +13385,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/RISTORANTE CAZZANEDDA G.S. sas di SISINNI ANNA RITA Offerta di vendita_260348_20260811_172444 RIF. COPPETTA IMPILABILE Ø 10 CM H 5 CM COLLEZIONE X-TANBUL BIANC.pdf"
             },
             {
+              "nome": "ROTONDARO ANDREA Offerta di vendita_260594_20261202_100517 RIF. TAVOLI E SGABELLI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pnc1z8vpmrqhmpii3zfub/ROTONDARO-ANDREA-Offerta-di-vendita_260594_20261202_100517-RIF.-TAVOLI-E-SGABELLI.pdf?rlkey=hjbcmexr71pslh5o4krwp807f&dl=0?raw=1",
+              "dimensione_kb": 77,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ROTONDARO ANDREA Offerta di vendita_260594_20261202_100517 RIF. TAVOLI E SGABELLI.pdf"
+            },
+            {
               "nome": "RUGGERINI MAURIZIO Offerta di vendita_260157_20260514_122119 RIF. TAVOLOLO CON VASCA INCASSATA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -13649,7 +13697,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 337
+          "_totale_file": 341
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -20143,6 +20191,78 @@
                 }
               ],
               "_totale_file": 6
+            },
+            {
+              "nome": "2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "1568-QT60_foto_catalogo_pag57.png",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/at79d58pisuihi43r3ngy/1568-QT60_foto_catalogo_pag57.png?rlkey=1jf32qd1ji9pwowlkeon59gcp&dl=0?raw=1",
+                  "dimensione_kb": 36,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/1568-QT60_foto_catalogo_pag57.png"
+                },
+                {
+                  "nome": "1697-VEC1_foto_catalogo_pag57.png",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/90619pr50qw16go6hd6l9/1697-VEC1_foto_catalogo_pag57.png?rlkey=on2bbhwgqbuj6eane8u4j0i77&dl=0?raw=1",
+                  "dimensione_kb": 123,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/1697-VEC1_foto_catalogo_pag57.png"
+                },
+                {
+                  "nome": "Catalogo-Rossanese-edizione24 PAG 57.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/g3sptlvefvhya8j79cxi2/Catalogo-Rossanese-edizione24-PAG-57.pdf?rlkey=qs7uryd1w9dc02kvd44o65hqt&dl=0?raw=1",
+                  "dimensione_kb": 117,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/Catalogo-Rossanese-edizione24 PAG 57.pdf"
+                },
+                {
+                  "nome": "OFFERTA_260594_ROTONDARO_ANDREA.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/7c5lzzl7uqei5trq0drun/OFFERTA_260594_ROTONDARO_ANDREA.pdf?rlkey=sn72cjitynst17e10j6aow46e&dl=0?raw=1",
+                  "dimensione_kb": 647,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/OFFERTA_260594_ROTONDARO_ANDREA.pdf"
+                },
+                {
+                  "nome": "PREVENTIVO.json",
+                  "tipo": "File",
+                  "icona": "📎",
+                  "link": "https://www.dropbox.com/scl/fi/4mfrizbvwhqlu1ywg0rnw/PREVENTIVO.json?rlkey=yo9uw5jk28c8s6ybzsyqsoos6&dl=0?raw=1",
+                  "dimensione_kb": 3,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/PREVENTIVO.json"
+                },
+                {
+                  "nome": "PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.md",
+                  "tipo": "File",
+                  "icona": "📎",
+                  "link": "https://www.dropbox.com/scl/fi/j33egjnqy41hhmp1i6x65/PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.md?rlkey=lsh7y6d22gonmb6t5u1e1o2um&dl=0?raw=1",
+                  "dimensione_kb": 3,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.md"
+                },
+                {
+                  "nome": "PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/7f9c9ialqzqmncpzutxs5/PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.pdf?rlkey=p643p809htvrzk4znngmla1fn&dl=0?raw=1",
+                  "dimensione_kb": 254,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/PREVENTIVO_TAVOLI_E_SGABELLI_2026-12-02_LAYOUT_AMPIO.pdf"
+                },
+                {
+                  "nome": "WhatsApp Image 2026-12-02 at 09.32.41.jpeg",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/9k2don5i4otwve0cejeyz/WhatsApp-Image-2026-12-02-at-09.32.41.jpeg?rlkey=8c3z4zmp2p84gwrtzxcmjcke0&dl=0?raw=1",
+                  "dimensione_kb": 88,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_02 ROTONDARO ANDREA TAVOLI ROSSANESE RISORSE/WhatsApp Image 2026-12-02 at 09.32.41.jpeg"
+                }
+              ],
+              "_totale_file": 8
             },
             {
               "nome": "2026_17_10 MACELLERIA COSENTINO GUIDOVIA GIMAR",
@@ -76301,7 +76421,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5955
+          "_totale_file": 5963
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -77213,6 +77333,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DE NICOLO MARCO Ordine cliente_260270_20260713_174550 RIF. HOTELLERIE.pdf"
             },
             {
+              "nome": "DEL GIUDIGE LUIGI Ordine cliente_260589_20261202_123211.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/g4d0popwmj2lepxgbteds/DEL-GIUDIGE-LUIGI-Ordine-cliente_260589_20261202_123211.pdf?rlkey=cpr9hpgd6pr94pkuajo7w9uht&dl=0?raw=1",
+              "dimensione_kb": 56,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DEL GIUDIGE LUIGI Ordine cliente_260589_20261202_123211.pdf"
+            },
+            {
               "nome": "DELIZIE DEL FORNO di CANTISANI CARMELINA Ordine cliente_260169_20260525_161308 RIF. DETERGENTE LAVASTOVIGLIE.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -77723,6 +77851,14 @@
               "link": "https://www.dropbox.com/scl/fi/m7ydf78y25fjh47kg1c94/GRISOLIA-DOMENICO-Ordine-cliente_260579_20261130_182004-RIF.-CALICE-VINO-ROSSO-COLLEZIONE-VINO-CRISTALLINO-CL-53-Basato-su-Offerte-di.pdf?rlkey=xmfmp37wpqne6zk0cbhd6d1cs&dl=0?raw=1",
               "dimensione_kb": 64,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GRISOLIA DOMENICO Ordine cliente_260579_20261130_182004 RIF. CALICE VINO ROSSO COLLEZIONE VINO CRISTALLINO CL 53 Basato su Offerte di.pdf"
+            },
+            {
+              "nome": "GRISOLIA DOMENICO Ordine cliente_260591_20261202_124554.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/c8nzl0lzd0okx8ijdab95/GRISOLIA-DOMENICO-Ordine-cliente_260591_20261202_124554.pdf?rlkey=p3njfo475r68ipzi643hgu1b7&dl=0?raw=1",
+              "dimensione_kb": 57,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GRISOLIA DOMENICO Ordine cliente_260591_20261202_124554.pdf"
             },
             {
               "nome": "GRUPPO AEMME SRL Ordine cliente_260391_20260813_093205 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004.pdf",
@@ -78421,6 +78557,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/LA TANA GROUP SRL Ordine cliente_260531_20261029_123142 RIF. MACCHINA SOTTOVUOTO E MIXER AD IMMERSIONE Basato su Offerte di vendita 260490..pdf"
             },
             {
+              "nome": "LA.MA. SRLCR Ordine cliente_260588_20261202_122830.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qhlcmhy1pg5dszpf1k87t/LA.MA.-SRLCR-Ordine-cliente_260588_20261202_122830.pdf?rlkey=2bw3h5oe8a9ekkl5stmhdaasp&dl=0?raw=1",
+              "dimensione_kb": 56,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/LA.MA. SRLCR Ordine cliente_260588_20261202_122830.pdf"
+            },
+            {
               "nome": "LACAVA VINCENZO SOCIETA' A RESPONSABILITA' LIMITATA BAR SMILE Ordine cliente_260225_20260622_102510 RIF. DETERGENTE LAVABICCHIERI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78805,6 +78949,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MS NAPOLEONE SRL Ordine cliente_260372_20260807_142348 RIF. CONTENITORI GASTRONORM.pdf"
             },
             {
+              "nome": "MS NAPOLEONE SRL Ordine cliente_260586_20261202_110542 RIF. Basato su Offerte di vendita 260597..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/9u56ethoxsneibt2zg88y/MS-NAPOLEONE-SRL-Ordine-cliente_260586_20261202_110542-RIF.-Basato-su-Offerte-di-vendita-260597..pdf?rlkey=ggstexuge83nx5ns1c4pyatce&dl=0?raw=1",
+              "dimensione_kb": 81,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MS NAPOLEONE SRL Ordine cliente_260586_20261202_110542 RIF. Basato su Offerte di vendita 260597..pdf"
+            },
+            {
               "nome": "Macelleria DA PEPPINO Ordine cliente_260130_20260510_191147 RIF. SPATOLA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78907,6 +79059,14 @@
               "link": "https://www.dropbox.com/scl/fi/bkgmi242muaxm1dpnp433/OLIVIERI-AGOSTINO-Ordine-cliente_260409_20260824_194554-RIF.-TAGLIERE-70X40X2-Basato-su-Offerte-di-vendita-260363..pdf?rlkey=jqe1nlot3wgohpq6xct300ke6&dl=0?raw=1",
               "dimensione_kb": 65,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/OLIVIERI AGOSTINO Ordine cliente_260409_20260824_194554 RIF. TAGLIERE 70X40X2 Basato su Offerte di vendita 260363..pdf"
+            },
+            {
+              "nome": "OLIVIERI EMIDIO Ordine cliente_260587_20261202_121506 RIF. TAGLIERE POLIETILENE 60X40X3 BIANCO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/h2r06ylse6tr800emfxyz/OLIVIERI-EMIDIO-Ordine-cliente_260587_20261202_121506-RIF.-TAGLIERE-POLIETILENE-60X40X3-BIANCO.pdf?rlkey=n94tipfrtlub4k5a0wtz6oaiu&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/OLIVIERI EMIDIO Ordine cliente_260587_20261202_121506 RIF. TAGLIERE POLIETILENE 60X40X3 BIANCO.pdf"
             },
             {
               "nome": "ONY & ROBY PAOLINO SRL Ordine cliente_260578_20261130_181820 RIF. BACINELLE INOX Basato su Offerte di vendita 260576..pdf",
@@ -79219,6 +79379,14 @@
               "link": "https://www.dropbox.com/scl/fi/npkhguxaw1k1tquiexwx3/Panificio-D-IMPERIO-snc-Ordine-cliente_260540_20261103_164209-RIF.-OFFERTA-SPECIALE-TAVOLO-A-GIORNO-PANIFICIO-200X100-CON-RUOTE-NUOVO-Basato-su.pdf?rlkey=d7rke54to1lpti72s6rehhnoc&dl=0?raw=1",
               "dimensione_kb": 76,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/Panificio D'IMPERIO snc Ordine cliente_260540_20261103_164209 RIF. OFFERTA SPECIALE TAVOLO A GIORNO PANIFICIO 200X100 CON RUOTE NUOVO Basato su.pdf"
+            },
+            {
+              "nome": "Panificio D'IMPERIO snc Ordine cliente_260590_20261202_124210 RIF. COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/4vnpt2un1bexw2wqbd3ye/Panificio-D-IMPERIO-snc-Ordine-cliente_260590_20261202_124210-RIF.-COPERCHIO-ALLUMINIO-BIANCO-SERIE-7000-50-CM-BALLARINI.pdf?rlkey=lhugyy9dxh8bgptowrv76ttlw&dl=0?raw=1",
+              "dimensione_kb": 58,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/Panificio D'IMPERIO snc Ordine cliente_260590_20261202_124210 RIF. COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI.pdf"
             },
             {
               "nome": "Panificio FERRARO di SCHETTINI ANGELO A. Ordine cliente_260468_20260921_101059 RIF. OLIERA.pdf",
@@ -79853,7 +80021,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 443
+          "_totale_file": 449
         }
       ],
       "file": [
