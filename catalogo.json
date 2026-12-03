@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-03T07:33:36Z",
-  "totale_file": 29080,
+  "generato": "2026-12-03T09:53:04Z",
+  "totale_file": 29082,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -207658,7 +207658,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5386,
+      "totale_file": 5388,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -252823,6 +252823,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ACCIAIO T&D CONFERMA ORDVE-003496-2026 RIF.AI CARCONI.pdf"
             },
             {
+              "nome": "ACCIAIO T&D DISEGNO TOP MONKEY 02_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/mj2ibeehkr33t6pn01jdk/ACCIAIO-T-D-DISEGNO-TOP-MONKEY-02_12_2026.pdf?rlkey=r2s7xyeqr0ao2fhjbjonav5nf&dl=0?raw=1",
+              "dimensione_kb": 452,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ACCIAIO T&D DISEGNO TOP MONKEY 02_12_2026.pdf"
+            },
+            {
               "nome": "ACCIAIO T. & D. SRL Ordine dacquisto_260315_20261130_171443 RIF. ALBANESE Basato su Ordini cliente 260574..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -252925,6 +252933,14 @@
               "link": "https://www.dropbox.com/scl/fi/p8081atqn862pa6o5z9ay/COLDLINE_IMPORTO_TITOLI_28_05_2026.xlsx-collegamento.lnk?rlkey=f7cq7pmwc6cx1bmtuus3f924s&dl=0?raw=1",
               "dimensione_kb": 2,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE_IMPORTO_TITOLI_28_05_2026.xlsx - collegamento.lnk"
+            },
+            {
+              "nome": "DE LUCA SRL Ordine dacquisto_260322_20261202_125012 RIF. Basato su Ordini cliente 260579. 260580..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/kg76qs8hkav9sjdmzvb1s/DE-LUCA-SRL-Ordine-dacquisto_260322_20261202_125012-RIF.-Basato-su-Ordini-cliente-260579.-260580..pdf?rlkey=n8vj4fili4h9tdqkv0jhhkoq3&dl=0?raw=1",
+              "dimensione_kb": 65,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/DE LUCA SRL Ordine dacquisto_260322_20261202_125012 RIF. Basato su Ordini cliente 260579. 260580..pdf"
             },
             {
               "nome": "DINI ARGEO CONFERMA ORDINE 31892 DEL 30_11_2026.pdf",
@@ -253071,7 +253087,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/TESTO CONFERMA 13499466 conferma aggiornata RIF.NS.pdf"
             }
           ],
-          "_totale_file": 3919
+          "_totale_file": 3921
         }
       ],
       "file": []
