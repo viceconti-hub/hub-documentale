@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-04T09:59:42Z",
-  "totale_file": 29128,
+  "generato": "2026-12-04T11:06:58Z",
+  "totale_file": 29129,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -253471,7 +253471,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2511,
+      "totale_file": 2512,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -263282,7 +263282,7 @@
                               "nome": "COLDLINE BONIFICO DEL 07_08_2023.pdf",
                               "tipo": "PDF",
                               "icona": "📄",
-                              "link": null,
+                              "link": "https://www.dropbox.com/scl/fi/p4dqa6n0x76j8r377t7d3/COLDLINE-BONIFICO-DEL-07_08_2023.pdf?rlkey=cgvmqpc73d0af2c8wuftilpmb&dl=0?raw=1",
                               "dimensione_kb": 46,
                               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ARCHIVIO BONIFICI IN USCITA/ARCHIVIO DEL 15_05_2026/COLDLINE PAGAMENTI/ARCHIVIO COLDLINE PAGAMENTI/COLDLINE BONIFICO DEL 07_08_2023.pdf"
                             },
@@ -274843,6 +274843,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ARTINOX Dettaglio bonifico istantaneo DEL 20_04_2026.pdf"
             },
             {
+              "nome": "ATA Dettaglio bonifico istantaneo DEL 03_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/113k9qsda9u6ms75bhu8b/ATA-Dettaglio-bonifico-istantaneo-DEL-03_12_2026.pdf?rlkey=8e4o0nqp7r92ut5nf0kam2iao&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ATA Dettaglio bonifico istantaneo DEL 03_12_2026.pdf"
+            },
+            {
               "nome": "ATA Dettaglio bonifico istantaneo DEL 13_10_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -275939,7 +275947,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZANUSSI Dettaglio bonifico istantaneo DEL 05_08_2026.pdf"
             }
           ],
-          "_totale_file": 2403
+          "_totale_file": 2404
         }
       ],
       "file": []
