@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-06T01:38:14Z",
-  "totale_file": 29130,
+  "generato": "2026-12-06T03:39:00Z",
+  "totale_file": 29132,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -164265,7 +164265,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4506,
+      "totale_file": 4508,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -182092,6 +182092,14 @@
               "cartelle": [],
               "file": [
                 {
+                  "nome": "LISTINO A PREZZI NETTI APRILE 2023 L 40 LINEA STANDARD -  DOM PROF.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/jjun2z07nbd61eaa2peku/LISTINO-A-PREZZI-NETTI-APRILE-2023-L-40-LINEA-STANDARD-DOM-PROF.pdf?rlkey=xm6ivfrxme2f87vakf7hno8pe&dl=0?raw=1",
+                  "dimensione_kb": 326,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/FAC/ARCHIVIO/LISTINO A PREZZI NETTI APRILE 2023 L 40 LINEA STANDARD -  DOM PROF.pdf"
+                },
+                {
                   "nome": "LISTINO RAPPRESENTANTI - GENNAIO 2018.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -182100,7 +182108,7 @@
                   "path": "/HUB DOCUMENTALE/FORNITORI/FAC/ARCHIVIO/LISTINO RAPPRESENTANTI - GENNAIO 2018.pdf"
                 }
               ],
-              "_totale_file": 1
+              "_totale_file": 2
             },
             {
               "nome": "FAC ANAGRAFICA FORNITORE",
@@ -182133,9 +182141,57 @@
                 }
               ],
               "_totale_file": 1
+            },
+            {
+              "nome": "FAC SCHEDE TECNICHE ARTICOLI",
+              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC SCHEDE TECNICHE ARTICOLI",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "FAC SCHEDA F 300 CL.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/xmbhkpmv6mj2p1siol80w/FAC-SCHEDA-F-300-CL.pdf?rlkey=7nrc82wmuxch1negerkkejn5w&dl=0?raw=1",
+                  "dimensione_kb": 347,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC SCHEDE TECNICHE ARTICOLI/FAC SCHEDA F 300 CL.pdf"
+                },
+                {
+                  "nome": "FAC SCHEDA F 350 I.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/bdgpsqi7aungm4fwokkvv/FAC-SCHEDA-F-350-I.pdf?rlkey=dx2uk2ommv46d8yivie35r3op&dl=0?raw=1",
+                  "dimensione_kb": 347,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC SCHEDE TECNICHE ARTICOLI/FAC SCHEDA F 350 I.pdf"
+                }
+              ],
+              "_totale_file": 2
             }
           ],
           "file": [
+            {
+              "nome": "100.FAC LISTINO GENNAIO 2027 L40 PREZZI NETTI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/a3mwtn5s4lv33xg2b1dyt/100.FAC-LISTINO-GENNAIO-2027-L40-PREZZI-NETTI.pdf?rlkey=obvxz19p16ks7e0zzpjbz7k24&dl=0?raw=1",
+              "dimensione_kb": 2925,
+              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/100.FAC LISTINO GENNAIO 2027 L40 PREZZI NETTI.pdf"
+            },
+            {
+              "nome": "100.FAC LISTINO GENNAIO 2027 L40 RIEPILOGATIVO PUBBLICO-NETTO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qh80gpf6p20zydk2ziira/100.FAC-LISTINO-GENNAIO-2027-L40-RIEPILOGATIVO-PUBBLICO-NETTO.pdf?rlkey=lejcodybqhmdpmxkb5wz0w1os&dl=0?raw=1",
+              "dimensione_kb": 270,
+              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/100.FAC LISTINO GENNAIO 2027 L40 RIEPILOGATIVO PUBBLICO-NETTO.pdf"
+            },
+            {
+              "nome": "100.FAC LISTINO GENNAIO 2027 PREZZI AL PUBBLICO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/hvkmmcadsjau21chh50if/100.FAC-LISTINO-GENNAIO-2027-PREZZI-AL-PUBBLICO.pdf?rlkey=6mr901fsx5oapkj3m0dzjmcxj&dl=0?raw=1",
+              "dimensione_kb": 3071,
+              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/100.FAC LISTINO GENNAIO 2027 PREZZI AL PUBBLICO.pdf"
+            },
             {
               "nome": "FAC CATALOGO GENNAIO 2025.pdf",
               "tipo": "PDF",
@@ -182159,41 +182215,9 @@
               "link": "https://www.dropbox.com/scl/fi/ieko9w34pjmgcugx6648h/FAC-EMAIL-NUOVO-AGENTE-GEN_2022.pdf?rlkey=eww5rmfmd0f320p5lewu1rur9&dl=0?raw=1",
               "dimensione_kb": 260,
               "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC EMAIL NUOVO AGENTE GEN_2022.pdf"
-            },
-            {
-              "nome": "FAC SCHEDA F 300 CL.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/xmbhkpmv6mj2p1siol80w/FAC-SCHEDA-F-300-CL.pdf?rlkey=7nrc82wmuxch1negerkkejn5w&dl=0?raw=1",
-              "dimensione_kb": 347,
-              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC SCHEDA F 300 CL.pdf"
-            },
-            {
-              "nome": "FAC SCHEDA F 350 I.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/bdgpsqi7aungm4fwokkvv/FAC-SCHEDA-F-350-I.pdf?rlkey=dx2uk2ommv46d8yivie35r3op&dl=0?raw=1",
-              "dimensione_kb": 347,
-              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/FAC SCHEDA F 350 I.pdf"
-            },
-            {
-              "nome": "LISTINO A PREZZI NETTI APRILE 2023 L 40 LINEA STANDARD -  DOM PROF.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/jjun2z07nbd61eaa2peku/LISTINO-A-PREZZI-NETTI-APRILE-2023-L-40-LINEA-STANDARD-DOM-PROF.pdf?rlkey=xm6ivfrxme2f87vakf7hno8pe&dl=0?raw=1",
-              "dimensione_kb": 326,
-              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/LISTINO A PREZZI NETTI APRILE 2023 L 40 LINEA STANDARD -  DOM PROF.pdf"
-            },
-            {
-              "nome": "Venere_BS.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/usvxwrxz6i2khhd7s7hwe/Venere_BS.pdf?rlkey=83xylhixa4k8ezkv5yspx7u64&dl=0?raw=1",
-              "dimensione_kb": 148,
-              "path": "/HUB DOCUMENTALE/FORNITORI/FAC/Venere_BS.pdf"
             }
           ],
-          "_totale_file": 10
+          "_totale_file": 12
         },
         {
           "nome": "FAGOR",
