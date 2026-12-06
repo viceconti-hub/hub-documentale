@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-06T03:39:00Z",
-  "totale_file": 29132,
+  "generato": "2026-12-06T07:19:56Z",
+  "totale_file": 29144,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8127,
+      "totale_file": 8139,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -1584,6 +1584,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DE NICOLO MARCO Consegna_260559_20260713_174602 RIF. HOTELLERIE Basato su Ordini cliente 260270..pdf"
             },
             {
+              "nome": "DEL GIUDIGE LUIGI Consegna_261036_20261204_094351 RIF. TAGLIERE POLIETILENE 70X40X3 BIANCO Basato su Ordini cliente 260589..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/7gw2f8b1zxzvoyu9ogugc/DEL-GIUDIGE-LUIGI-Consegna_261036_20261204_094351-RIF.-TAGLIERE-POLIETILENE-70X40X3-BIANCO-Basato-su-Ordini-cliente-260589..pdf?rlkey=beavpou7eyt08shhmckfbnc5c&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DEL GIUDIGE LUIGI Consegna_261036_20261204_094351 RIF. TAGLIERE POLIETILENE 70X40X3 BIANCO Basato su Ordini cliente 260589..pdf"
+            },
+            {
               "nome": "DELIZIE DEL FORNO di CANTISANI CARMELINA Consegna_260295_20260525_161329 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260169..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -2470,6 +2478,22 @@
               "link": "https://www.dropbox.com/scl/fi/21nt38uxl5losyfo2hfh5/GRISOLIA-DOMENICO-Consegna_260978_20261106_113014-RIF.-GUARNIZIONE-TAGLIAPATE-E-MOLLA-Basato-su-Ordini-cliente-260545..pdf?rlkey=lyh8iwr1ugl9eenxtwh0j3pt8&dl=0?raw=1",
               "dimensione_kb": 52,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRISOLIA DOMENICO Consegna_260978_20261106_113014 RIF. GUARNIZIONE, TAGLIAPATE E MOLLA Basato su Ordini cliente 260545..pdf"
+            },
+            {
+              "nome": "GRISOLIA DOMENICO Consegna_261037_20261204_121202 RIF. HOTELLERIE Basato su Ordini cliente 260594..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/6a9pi2h80w0mz5d8b5x8e/GRISOLIA-DOMENICO-Consegna_261037_20261204_121202-RIF.-HOTELLERIE-Basato-su-Ordini-cliente-260594..pdf?rlkey=yh71es9s8p72bm0incpmo9hst&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRISOLIA DOMENICO Consegna_261037_20261204_121202 RIF. HOTELLERIE Basato su Ordini cliente 260594..pdf"
+            },
+            {
+              "nome": "GRISOLIA DOMENICO Consegna_261038_20261204_122154 RIF. COPERCHI Basato su Ordini cliente 260591..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gje6enusx0xhunwkgk0gz/GRISOLIA-DOMENICO-Consegna_261038_20261204_122154-RIF.-COPERCHI-Basato-su-Ordini-cliente-260591..pdf?rlkey=x95sshzedeiu0laeoh05lhi5i&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRISOLIA DOMENICO Consegna_261038_20261204_122154 RIF. COPERCHI Basato su Ordini cliente 260591..pdf"
             },
             {
               "nome": "GRUPPO AEMME SRL Consegna_260723_20260813_094429 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004 Basato su Ordini cli.pdf",
@@ -6336,7 +6360,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 790
+          "_totale_file": 793
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -9536,6 +9560,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/NOCERA STREET FOOD DI GIANNI NOCERA Fattura di vendita_2600187_20260607_183946 RIF. CESTELLI PER FRIGGITRICE LOTUS F18-74G MATRICOLA 23120290 Ba.pdf"
             },
             {
+              "nome": "OLIVIERI S.R.L. Fattura di vendita_2600603_20261204_163546 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5 Basato su Offerte di.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pl5lahou0qvjrs6jl3u3k/OLIVIERI-S.R.L.-Fattura-di-vendita_2600603_20261204_163546-RIF.-BILANCIA-DIGITALE-KG-30-SENSIBILITA-GR-1-CM-27X23-5-Basato-su-Offerte-di.pdf?rlkey=x56h8so53tayjl9qy0hhixjv0&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/OLIVIERI S.R.L. Fattura di vendita_2600603_20261204_163546 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5 Basato su Offerte di.pdf"
+            },
+            {
               "nome": "ONY & ROBY PAOLINO SRL Fattura di vendita_2600585_20261113_192518 RIF. ASSISTENZA SU AFFETTATRICE RHENINGHAUS BETA SBR MATRICOLA 4107 REVISIONE.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10808,7 +10840,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 558
+          "_totale_file": 559
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -11095,6 +11127,14 @@
               "link": "https://www.dropbox.com/scl/fi/sxst1a3p5ghs95njkkpem/A.M.-di-Antonella-Mancino-s.a.s.-CABOSSA-Offerta-di-vendita_260422_20260928_160402-RIF.-LAVAOGGETTI-ARISTARCO-HER-PRO-COMPACT-60.40-COMANDI-ELETTRONICI-EPI.pdf?rlkey=9pa2n7vin8o0e5ufqdsv4jkil&dl=0?raw=1",
               "dimensione_kb": 81,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/A.M. di Antonella Mancino s.a.s. CABOSSA Offerta di vendita_260422_20260928_160402 RIF. LAVAOGGETTI ARISTARCO HER PRO COMPACT 60.40 - COMANDI ELETTRONICI EPI.pdf"
+            },
+            {
+              "nome": "ACAL SRL Offerta di vendita_260599_20261204_093634.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/d0vuy6b4cd1zef24do9nl/ACAL-SRL-Offerta-di-vendita_260599_20261204_093634.pdf?rlkey=v5am3nkk1xl9k81r1bccsenoc&dl=0?raw=1",
+              "dimensione_kb": 74,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ACAL SRL Offerta di vendita_260599_20261204_093634.pdf"
             },
             {
               "nome": "AGRITURISMO COCCOVELLO di DA SILVA SOUZA MARIA ALICE Offerta di vendita_260258_20260710_102449 RIF. MACINADOSATORE MD5000, OUTPUT GS 3,CAP.TRAMOGGIA KG1100, Ø M.pdf",
@@ -12961,12 +13001,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260597_20261202_105843.pdf"
             },
             {
-              "nome": "MS NAPOLEONE SRL Offerta di vendita_260598_20261203_115134.pdf",
+              "nome": "MS NAPOLEONE SRL Offerta di vendita_260598_20261204_140757.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/g4pi25vu3pb9triw63goh/MS-NAPOLEONE-SRL-Offerta-di-vendita_260598_20261203_115134.pdf?rlkey=lpaiogzatsvu3i763jt7tn50l&dl=0?raw=1",
-              "dimensione_kb": 78,
-              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260598_20261203_115134.pdf"
+              "link": "https://www.dropbox.com/scl/fi/ktsfzh4gbrrero4qxgmma/MS-NAPOLEONE-SRL-Offerta-di-vendita_260598_20261204_140757.pdf?rlkey=vsncq9kgh7lx11yqtobbhgrk0&dl=0?raw=1",
+              "dimensione_kb": 70,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/MS NAPOLEONE SRL Offerta di vendita_260598_20261204_140757.pdf"
             },
             {
               "nome": "Macelleria di OLIVIERI PIETRO Offerta di vendita_260492_20261029_125542 RIF. COPRICEPPO IN POLIETILENE PER CEPPO CM. 70 X 40 X 2,5.pdf",
@@ -13031,6 +13071,14 @@
               "link": "https://www.dropbox.com/scl/fi/4zdhuyf3xy6tm7sx9gph2/OLIVIERI-AGOSTINO-Offerta-di-vendita_260363_20260824_194542-RIF.-TAGLIERE-70X40X2.pdf?rlkey=ohgkgywr4n1d0un5j5w3hykmr&dl=0?raw=1",
               "dimensione_kb": 72,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/OLIVIERI AGOSTINO Offerta di vendita_260363_20260824_194542 RIF. TAGLIERE 70X40X2.pdf"
+            },
+            {
+              "nome": "OLIVIERI S.R.L. Offerta di vendita_260600_20261204_163453 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/vh9uh6cn9otyvo73a1q5b/OLIVIERI-S.R.L.-Offerta-di-vendita_260600_20261204_163453-RIF.-BILANCIA-DIGITALE-KG-30-SENSIBILITA-GR-1-CM-27X23-5.pdf?rlkey=n15vgu5gobm1c735fane6y091&dl=0?raw=1",
+              "dimensione_kb": 78,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/OLIVIERI S.R.L. Offerta di vendita_260600_20261204_163453 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5.pdf"
             },
             {
               "nome": "ONY & ROBY PAOLINO SRL Offerta di vendita_260175_20260524_103430.pdf",
@@ -13649,6 +13697,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Offerta di vendita_260318_20260727_122857 RIF. TERMOMETRO DIGITALE.pdf"
             },
             {
+              "nome": "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA Offerta di vendita_260601_20261204_174902 RIF. ARMADIO DI STAGIONATURA FRIULINOX AROMA.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/408ewve4fm0arac1knyoi/TRATTORIA-DEL-PELLEGRINO-di-PETTINATO-GIOVANNINA-Offerta-di-vendita_260601_20261204_174902-RIF.-ARMADIO-DI-STAGIONATURA-FRIULINOX-AROMA.pdf?rlkey=gxyrobdu1ltqpiybn4nriux12&dl=0?raw=1",
+              "dimensione_kb": 78,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA Offerta di vendita_260601_20261204_174902 RIF. ARMADIO DI STAGIONATURA FRIULINOX AROMA.pdf"
+            },
+            {
               "nome": "TRATTORIA TICCIABBACA di MAIORANA FRANCESCA Offerta di vendita_260226_20260622_101601 RIF. CUCINA 4 FUOCHI MODULAR.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -13761,7 +13817,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 342
+          "_totale_file": 345
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -20327,6 +20383,38 @@
                 }
               ],
               "_totale_file": 8
+            },
+            {
+              "nome": "2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "0626_Friulinox_Aroma_IT.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/p2kjgcwb10e983tdkkszr/0626_Friulinox_Aroma_IT.pdf?rlkey=oht7n06hm21ag4may0stifnsn&dl=0?raw=1",
+                  "dimensione_kb": 1043,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/0626_Friulinox_Aroma_IT.pdf"
+                },
+                {
+                  "nome": "100.FRIULINOX ListinoPrezziLuglio'26 AROMA.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/rtvqwc4r04zh45luwavw4/100.FRIULINOX-ListinoPrezziLuglio-26-AROMA.pdf?rlkey=j4u9ddlatnohk0duiiyeyesrc&dl=0?raw=1",
+                  "dimensione_kb": 557,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/100.FRIULINOX ListinoPrezziLuglio'26 AROMA.pdf"
+                },
+                {
+                  "nome": "Scheda Tecnica Aroma Stagionatore cod.CSASG1A-R290_it.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/w8ar3yxteocs9qdvoq3ps/Scheda-Tecnica-Aroma-Stagionatore-cod.CSASG1A-R290_it.pdf?rlkey=3qkfj88tt4u4lf6g8goh8h2k5&dl=0?raw=1",
+                  "dimensione_kb": 917,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/Scheda Tecnica Aroma Stagionatore cod.CSASG1A-R290_it.pdf"
+                }
+              ],
+              "_totale_file": 3
             },
             {
               "nome": "2026_17_10 MACELLERIA COSENTINO GUIDOVIA GIMAR",
@@ -76485,7 +76573,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5963
+          "_totale_file": 5966
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -77925,6 +78013,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GRISOLIA DOMENICO Ordine cliente_260591_20261202_124554 RIF. COPERCHI.pdf"
             },
             {
+              "nome": "GRISOLIA DOMENICO Ordine cliente_260594_20261204_121133 RIF. HOTELLERIE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5jplfob3e88sfulxaotcq/GRISOLIA-DOMENICO-Ordine-cliente_260594_20261204_121133-RIF.-HOTELLERIE.pdf?rlkey=xuqh1y7mdn8b41zo1gwvzjxku&dl=0?raw=1",
+              "dimensione_kb": 57,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GRISOLIA DOMENICO Ordine cliente_260594_20261204_121133 RIF. HOTELLERIE.pdf"
+            },
+            {
               "nome": "GRUPPO AEMME SRL Ordine cliente_260391_20260813_093205 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -79133,6 +79229,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/OLIVIERI EMIDIO Ordine cliente_260587_20261202_121506 RIF. TAGLIERE POLIETILENE 60X40X3 BIANCO.pdf"
             },
             {
+              "nome": "OLIVIERI S.R.L. Ordine cliente_260595_20261204_163513 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5 Basato su Offerte di.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5txil5tsrbmrj1bwg0gsv/OLIVIERI-S.R.L.-Ordine-cliente_260595_20261204_163513-RIF.-BILANCIA-DIGITALE-KG-30-SENSIBILITA-GR-1-CM-27X23-5-Basato-su-Offerte-di.pdf?rlkey=6n2o79jfk6yfid1uid2vcs6q5&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/OLIVIERI S.R.L. Ordine cliente_260595_20261204_163513 RIF. BILANCIA DIGITALE KG 30 SENSIBILITA' GR 1 CM 27X23,5 Basato su Offerte di.pdf"
+            },
+            {
               "nome": "ONY & ROBY PAOLINO SRL Ordine cliente_260578_20261130_181820 RIF. BACINELLE INOX Basato su Offerte di vendita 260576..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -80085,7 +80189,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 449
+          "_totale_file": 451
         }
       ],
       "file": [
