@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-06T07:19:56Z",
-  "totale_file": 29144,
+  "generato": "2026-12-06T09:30:57Z",
+  "totale_file": 29156,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -208026,7 +208026,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5409,
+      "totale_file": 5421,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -209371,6 +209371,30 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/PIAZZA EFFEPI srl Entrata merci da fornitore_260133_20260701_084745 RIF. FA TU Basato su Ordini cliente 260226. Basato su Ordini d'ac.pdf"
             },
             {
+              "nome": "REPA ENTRATA MERCI 111660.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/07nckps247fjlmrxqt7t4/REPA-ENTRATA-MERCI-111660.pdf?rlkey=8o2ifnmaba207eqiowlz86ciu&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/REPA ENTRATA MERCI 111660.pdf"
+            },
+            {
+              "nome": "REPA ENTRATA MERCI 112216.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/yngpp6c99qj57k6k1809r/REPA-ENTRATA-MERCI-112216.pdf?rlkey=3e462adnq46zii3y9yadgd9ku&dl=0?raw=1",
+              "dimensione_kb": 71,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/REPA ENTRATA MERCI 112216.pdf"
+            },
+            {
+              "nome": "REPA ENTRATA MERCI 112584.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/87i9woewwo04ytmz5yt13/REPA-ENTRATA-MERCI-112584.pdf?rlkey=5o1e3mv80ej116h4xm3db91ym&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/REPA ENTRATA MERCI 112584.pdf"
+            },
+            {
               "nome": "REPA ITALIA SRL Entrata merci da fornitore_260082_20260526_080644 RIF. CIDO SRL LIDO ILLICINI RICAMBI CUCINE ANGELO PO + DOSATORE M.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -209683,7 +209707,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 204
+          "_totale_file": 207
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
@@ -230247,6 +230271,79 @@
                   "_totale_file": 26
                 },
                 {
+                  "nome": "ATOSA ORDINI D'ACQUISTO",
+                  "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO",
+                  "cartelle": [
+                    {
+                      "nome": "ATOSA ARCHIVIO",
+                      "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ARCHIVIO",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "ATOSA CONFERMA ORD 1027-22 RIF. MORRONE.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/shcwig4nbk67fif85advq/ATOSA-CONFERMA-ORD-1027-22-RIF.-MORRONE.pdf?rlkey=f1e8z5r03u57le2fjkydlupke&dl=0?raw=1",
+                          "dimensione_kb": 121,
+                          "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ARCHIVIO/ATOSA CONFERMA ORD 1027-22 RIF. MORRONE.pdf"
+                        },
+                        {
+                          "nome": "ATOSA CONFERMA ORD 3162-22 FIRMATO RIF. LIMONGI TURISMO_TERMOREGOLATORE.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/0yqd23a3fbn9d57tklvxt/ATOSA-CONFERMA-ORD-3162-22-FIRMATO-RIF.-LIMONGI-TURISMO_TERMOREGOLATORE.pdf?rlkey=yx5qgsnzmkbe5as8g3mse24lk&dl=0?raw=1",
+                          "dimensione_kb": 113,
+                          "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ARCHIVIO/ATOSA CONFERMA ORD 3162-22 FIRMATO RIF. LIMONGI TURISMO_TERMOREGOLATORE.pdf"
+                        },
+                        {
+                          "nome": "ATOSA Ordine dacquisto_220175.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/h8zj8fscyvlexjvrysppb/ATOSA-Ordine-dacquisto_220175.pdf?rlkey=vqhk9n1ehdrewktn07edgf924&dl=0?raw=1",
+                          "dimensione_kb": 163,
+                          "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ARCHIVIO/ATOSA Ordine dacquisto_220175.pdf"
+                        }
+                      ],
+                      "_totale_file": 3
+                    }
+                  ],
+                  "file": [
+                    {
+                      "nome": "ATOSA CONFERMA ORD 2880-24 RIF.SANDOLO.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/mfhxwygptb9687oh4o09v/ATOSA-CONFERMA-ORD-2880-24-RIF.SANDOLO.pdf?rlkey=q1lmv3dsawc42tc4uokfqyxq3&dl=0?raw=1",
+                      "dimensione_kb": 121,
+                      "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA CONFERMA ORD 2880-24 RIF.SANDOLO.pdf"
+                    },
+                    {
+                      "nome": "ATOSA ORD 2554-24 FIRMATO RIF.BAR BIFFI.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/noqtzw5jwr5lxhhirzian/ATOSA-ORD-2554-24-FIRMATO-RIF.BAR-BIFFI.pdf?rlkey=fghta2dbz9cmt2tmmb0n7y3i3&dl=0?raw=1",
+                      "dimensione_kb": 480,
+                      "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ORD 2554-24 FIRMATO RIF.BAR BIFFI.pdf"
+                    },
+                    {
+                      "nome": "ATOSA ORD 2652-24 RIF.PANAINO JOY.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/l1dubovgg8ttry8g4nf0s/ATOSA-ORD-2652-24-RIF.PANAINO-JOY.pdf?rlkey=3cfomrp98dju7icuhhr0u1zys&dl=0?raw=1",
+                      "dimensione_kb": 121,
+                      "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA ORD 2652-24 RIF.PANAINO JOY.pdf"
+                    },
+                    {
+                      "nome": "ATOSA PAGAMENTI - collegamento.lnk",
+                      "tipo": "File",
+                      "icona": "📎",
+                      "link": "https://www.dropbox.com/scl/fi/5trjkn8bs6iemeo2v4e56/ATOSA-PAGAMENTI-collegamento.lnk?rlkey=jrnrlkfpckgdav8mzd6b6kayx&dl=0?raw=1",
+                      "dimensione_kb": 1,
+                      "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATOSA ORDINI D'ACQUISTO/ATOSA PAGAMENTI - collegamento.lnk"
+                    }
+                  ],
+                  "_totale_file": 7
+                },
+                {
                   "nome": "ATREPAN ORDINI D'ACQUISTO",
                   "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATREPAN ORDINI D'ACQUISTO",
                   "cartelle": [],
@@ -230255,7 +230352,7 @@
                       "nome": "31086575GRUPPO_BEU1733501479555179.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/c104lfjjmrcqz2ff3o22c/31086575GRUPPO_BEU1733501479555179.pdf?rlkey=q518pgbj3kb0vi9m25f2zflke&dl=0?raw=1",
                       "dimensione_kb": 46,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ATREPAN ORDINI D'ACQUISTO/31086575GRUPPO_BEU1733501479555179.pdf"
                     },
@@ -246100,7 +246197,7 @@
                       "nome": "SIRMAN CONFERMA ORDINE RIF.OSTERIA DELLA ROCCA.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/14zg9y9u1pc9i982qfmca/SIRMAN-CONFERMA-ORDINE-RIF.OSTERIA-DELLA-ROCCA.pdf?rlkey=f8jd4w1nqm4ymzmvzw9grn5u9&dl=0?raw=1",
+                      "link": null,
                       "dimensione_kb": 89,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/SIRMAN ORDINI D'ACQUISTO/SIRMAN CONFERMA ORDINE RIF.OSTERIA DELLA ROCCA.pdf"
                     },
@@ -253129,7 +253226,7 @@
                   "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/unnamed.png"
                 }
               ],
-              "_totale_file": 3859
+              "_totale_file": 3866
             },
             {
               "nome": "GIMAR PREVENTIVI E CONFERME ORDINE",
@@ -253558,6 +253655,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MORINI s.r.l. Ordine dacquisto_260285_20261021_122227 RIF. Basato su Ordini cliente 260505. 260517..pdf"
             },
             {
+              "nome": "NUOVA RICAMBI CONFERMA ORDINE 26482 DEL 04_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/sa3aqu5cuhooxt9bi7x5d/NUOVA-RICAMBI-CONFERMA-ORDINE-26482-DEL-04_12_2026.pdf?rlkey=fv78sdol0yary4l7fre1mijrq&dl=0?raw=1",
+              "dimensione_kb": 13,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/NUOVA RICAMBI CONFERMA ORDINE 26482 DEL 04_12_2026.pdf"
+            },
+            {
               "nome": "REPA PREV-1010970-123207.PDF",
               "tipo": "PDF",
               "icona": "📄",
@@ -253580,6 +253685,14 @@
               "link": "https://www.dropbox.com/scl/fi/wxut22ph2yxfinrc0kuuw/SLAYER-CONFERMA-ORDINE-26RC13449-DEL-27_10_2026.pdf?rlkey=oi4xx4w8suuokb4f6jx02mfld&dl=0?raw=1",
               "dimensione_kb": 46,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/SLAYER CONFERMA ORDINE 26RC13449 DEL 27_10_2026.pdf"
+            },
+            {
+              "nome": "SLAYER CONFERMA ORDINE 26RC15329 DEL 04_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/8z750yciha6h8wp71zkfd/SLAYER-CONFERMA-ORDINE-26RC15329-DEL-04_12_2026.pdf?rlkey=7m4z71kx84bs091g8pk58k868&dl=0?raw=1",
+              "dimensione_kb": 45,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/SLAYER CONFERMA ORDINE 26RC15329 DEL 04_12_2026.pdf"
             },
             {
               "nome": "SMEG CONFERMA ORDINE CA6462 DEL 01_12_2026.pdf",
@@ -253606,7 +253719,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/TESTO CONFERMA 13499466 conferma aggiornata RIF.NS.pdf"
             }
           ],
-          "_totale_file": 3915
+          "_totale_file": 3924
         }
       ],
       "file": []
