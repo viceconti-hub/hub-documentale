@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-04T11:21:55Z",
-  "totale_file": 29129,
+  "generato": "2026-12-06T01:38:14Z",
+  "totale_file": 29130,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -84713,7 +84713,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8026,
+      "totale_file": 8027,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -106961,6 +106961,22 @@
                       "_totale_file": 2
                     },
                     {
+                      "nome": "FRIGGITRICE ZANUSSI 2 VASCHE DA 70 SALA NORA PIZZERIA",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/FRIGGITRICE ZANUSSI 2 VASCHE DA 70 SALA NORA PIZZERIA",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "FRIGGITRICE ZANUSSI 2 VASCHE DA 70 SALA NORA PIZZERIA ESPLOSO RICAMBI.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/1ifaju2zcnb41pmg45wix/FRIGGITRICE-ZANUSSI-2-VASCHE-DA-70-SALA-NORA-PIZZERIA-ESPLOSO-RICAMBI.pdf?rlkey=996enrr0z2u0gf1g0v7onzuxk&dl=0?raw=1",
+                          "dimensione_kb": 561,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/FRIGGITRICE ZANUSSI 2 VASCHE DA 70 SALA NORA PIZZERIA/FRIGGITRICE ZANUSSI 2 VASCHE DA 70 SALA NORA PIZZERIA ESPLOSO RICAMBI.pdf"
+                        }
+                      ],
+                      "_totale_file": 1
+                    },
+                    {
                       "nome": "FRYTOP ELETTRICO LOTUS FTLT-712ET MATRICOLA 19060479",
                       "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/FRYTOP ELETTRICO LOTUS FTLT-712ET MATRICOLA 19060479",
                       "cartelle": [],
@@ -107250,7 +107266,7 @@
                     }
                   ],
                   "file": [],
-                  "_totale_file": 59
+                  "_totale_file": 60
                 },
                 {
                   "nome": "HAPPY MOMENTS SITUAZIONE CONTABILE",
@@ -107520,7 +107536,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/mbm cesti x pentole_offerta.pdf"
                 }
               ],
-              "_totale_file": 98
+              "_totale_file": 99
             },
             {
               "nome": "HOTEL SAN DOMENICO",
@@ -115332,7 +115348,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1401
+          "_totale_file": 1402
         },
         {
           "nome": "LAVELLO",
@@ -150032,7 +150048,7 @@
                   "nome": "Fattura di vendita_210086_20210325_173149.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/p9zjgo5r40sbyfwn5x8le/Fattura-di-vendita_210086_20210325_173149.pdf?rlkey=4x9zavel7birhfdi3vealewww&dl=0?raw=1",
                   "dimensione_kb": 81,
                   "path": "/HUB DOCUMENTALE/CLIENTI/SAPRI/ALTANA/Fattura di vendita_210086_20210325_173149.pdf"
                 },
