@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-08T11:11:03Z",
-  "totale_file": 29157,
+  "generato": "2026-12-12T01:46:44Z",
+  "totale_file": 29160,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -84817,7 +84817,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8027,
+      "totale_file": 8030,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -85252,6 +85252,38 @@
           ],
           "file": [],
           "_totale_file": 14
+        },
+        {
+          "nome": "AVELLINO",
+          "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO",
+          "cartelle": [
+            {
+              "nome": "G. E. F.LLI FIORETTI SRL",
+              "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "01601090762.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/u0wacsz1m83bgpyhg08qo/01601090762.pdf?rlkey=3t4bb5mfi191b04p4l5a2sjfk&dl=0?raw=1",
+                  "dimensione_kb": 5,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/01601090762.pdf"
+                },
+                {
+                  "nome": "G.E. F.lli Fioretti S.r.l. - solo dati aziendali.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ez2u6wgivx8oov63bfijg/G.E.-F.lli-Fioretti-S.r.l.-solo-dati-aziendali.pdf?rlkey=pg1cda6zba8yz9crbcyioo6yp&dl=0?raw=1",
+                  "dimensione_kb": 334,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/G.E. F.lli Fioretti S.r.l. - solo dati aziendali.pdf"
+                }
+              ],
+              "_totale_file": 2
+            }
+          ],
+          "file": [],
+          "_totale_file": 2
         },
         {
           "nome": "BELVEDERE",
@@ -106873,6 +106905,22 @@
                       "_totale_file": 11
                     },
                     {
+                      "nome": "CUOCIPASTA MBM",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/CUOCIPASTA MBM",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "CUOCIPASTA MBM MOD.GC992VT MATRICOLA 0393411 DATI MACCHINA.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/pmg5h22ohv7v9kbk3gjyh/CUOCIPASTA-MBM-MOD.GC992VT-MATRICOLA-0393411-DATI-MACCHINA.jpg?rlkey=d9287asgpr12ic01t768wkqr8&dl=0?raw=1",
+                          "dimensione_kb": 226,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/CUOCIPASTA MBM/CUOCIPASTA MBM MOD.GC992VT MATRICOLA 0393411 DATI MACCHINA.jpg"
+                        }
+                      ],
+                      "_totale_file": 1
+                    },
+                    {
                       "nome": "DRYAGER",
                       "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/HAPPY MOMENTS AREA TECNICA/DRYAGER",
                       "cartelle": [],
@@ -107370,7 +107418,7 @@
                     }
                   ],
                   "file": [],
-                  "_totale_file": 60
+                  "_totale_file": 61
                 },
                 {
                   "nome": "HAPPY MOMENTS SITUAZIONE CONTABILE",
@@ -107640,7 +107688,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/HAPPY MOMENTS/mbm cesti x pentole_offerta.pdf"
                 }
               ],
-              "_totale_file": 99
+              "_totale_file": 100
             },
             {
               "nome": "HOTEL SAN DOMENICO",
@@ -115452,7 +115500,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1402
+          "_totale_file": 1403
         },
         {
           "nome": "LAVELLO",
@@ -118448,7 +118496,7 @@
                           "nome": "WhatsApp Image 2025-07-16 at 18.50.09.jpeg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/jt73ng2d1tiutj00f14fl/WhatsApp-Image-2025-07-16-at-18.50.09.jpeg?rlkey=7ssjx4s9olm5b3hb2i6iuglgo&dl=0?raw=1",
                           "dimensione_kb": 134,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/DIMAC/AREA TECNICA/ARMADIO PESCE FRIULINOX/WhatsApp Image 2025-07-16 at 18.50.09.jpeg"
                         },
@@ -119102,7 +119150,7 @@
                           "nome": "WhatsApp Image 2024-06-13 at 18.07.04.jpeg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/19jsr3intw2tf2i8witx7/WhatsApp-Image-2024-06-13-at-18.07.04.jpeg?rlkey=fvqwki3733mf7fijdx9leqte5&dl=0?raw=1",
                           "dimensione_kb": 91,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GESTIONI TURISTICHE LA TORRE/GESTIONI TURISTICHE LA TORRE AREA TECNICA/IMPASTATRICE KLEMOR/WhatsApp Image 2024-06-13 at 18.07.04.jpeg"
                         }
@@ -129239,7 +129287,7 @@
                           "nome": "IT-20251502F.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/94f7qhaa5qlj893zxxh6s/IT-20251502F.pdf?rlkey=s7uo3wk487h9ee4k819wnywia&dl=0?raw=1",
                           "dimensione_kb": 828,
                           "path": "/HUB DOCUMENTALE/CLIENTI/NEMOLI/GRAN SOLE/AREA TECNICA GRANSOLE MARATEA/GRATTUGIA SIRMAN/IT-20251502F.pdf"
                         },
@@ -134553,7 +134601,7 @@
                   "nome": "Disposizioni_Ri.Ba._17032025191537.xls",
                   "tipo": "Excel",
                   "icona": "📊",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/itglt730y04nzvmxw9iab/Disposizioni_Ri.Ba._17032025191537.xls?rlkey=wkl2dqlo6ltj4irfhpeeyivel&dl=0?raw=1",
                   "dimensione_kb": 6,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/FOOD EXPERIENCE SRLS/Disposizioni_Ri.Ba._17032025191537.xls"
                 },
@@ -149460,7 +149508,7 @@
                           "nome": "LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005 ESPLOSO RICAMBI.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/3uxy7fq4u0m4zrh3190yj/LAVASTOVIGLIE-A-CAPPOTTA-MACH-MOD.-MS-900-MATRICOLA-01041005-ESPLOSO-RICAMBI.pdf?rlkey=j9ibadl4cakhsidaghddw3sfe&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 2076,
                           "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005/LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005 ESPLOSO RICAMBI.pdf"
                         },
@@ -149565,7 +149613,7 @@
                   "nome": "_CLIENTE CO51719 BELLAVISTA.txt",
                   "tipo": "Testo",
                   "icona": "📃",
-                  "link": "https://www.dropbox.com/scl/fi/tck0da3pe0wea73gztd02/_CLIENTE-CO51719-BELLAVISTA.txt?rlkey=hs3g76fkg86d2ygmsgo0a7h0d&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 0,
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/_CLIENTE CO51719 BELLAVISTA.txt"
                 }
@@ -149972,7 +150020,7 @@
               "nome": "f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg",
               "tipo": "Immagine",
               "icona": "🖼️",
-              "link": "https://www.dropbox.com/scl/fi/jj462n29otadwif26fc03/f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg?rlkey=sm9m2x0ocmbqlfkbocp8ok186&dl=0?raw=1",
+              "link": null,
               "dimensione_kb": 299,
               "path": "/HUB DOCUMENTALE/CLIENTI/SANTA MARIA DEL CEDRO/f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg"
             }
