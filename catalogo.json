@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-12T03:49:35Z",
-  "totale_file": 29160,
+  "generato": "2026-12-12T07:37:22Z",
+  "totale_file": 29162,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8139,
+      "totale_file": 8141,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -11038,9 +11038,17 @@
               "link": "https://www.dropbox.com/scl/fi/iv9q7u71mr9t5y9a2cx20/IT01601090762_0056X.xml?rlkey=lazi3c30yxeob2lvocdyrp7rm&dl=0?raw=1",
               "dimensione_kb": 15,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA XML/IT01601090762_0056X.xml"
+            },
+            {
+              "nome": "IT01601090762_0057G.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/nqbm220vqbulbuku5c3vy/IT01601090762_0057G.xml?rlkey=lsro52ro9nfpe2dzfq583ceno&dl=0?raw=1",
+              "dimensione_kb": 4,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA XML/IT01601090762_0057G.xml"
             }
           ],
-          "_totale_file": 24
+          "_totale_file": 25
         },
         {
           "nome": "OFFERTE DI VENDITA",
@@ -20398,6 +20406,14 @@
                   "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/0626_Friulinox_Aroma_IT.pdf"
                 },
                 {
+                  "nome": "100.FRIULINOX ListinoPrezziLuglio'26 AROMA ACCESSORI.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/a6fqdifls4y9lzax05uid/100.FRIULINOX-ListinoPrezziLuglio-26-AROMA-ACCESSORI.pdf?rlkey=156jipc4vytu7f7gj6ht3nkvb&dl=0?raw=1",
+                  "dimensione_kb": 75,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/100.FRIULINOX ListinoPrezziLuglio'26 AROMA ACCESSORI.pdf"
+                },
+                {
                   "nome": "100.FRIULINOX ListinoPrezziLuglio'26 AROMA.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -20414,7 +20430,7 @@
                   "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/Scheda Tecnica Aroma Stagionatore cod.CSASG1A-R290_it.pdf"
                 }
               ],
-              "_totale_file": 3
+              "_totale_file": 4
             },
             {
               "nome": "2026_17_10 MACELLERIA COSENTINO GUIDOVIA GIMAR",
@@ -76573,7 +76589,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5966
+          "_totale_file": 5967
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -78256,7 +78272,7 @@
               "nome": "HOTEL PISACANE S. R. L. Ordine cliente_260263_20260710_115957 RIF. ECOJETSAN.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": null,
+              "link": "https://www.dropbox.com/scl/fi/pv2sknfwwv04975ngh0f9/HOTEL-PISACANE-S.-R.-L.-Ordine-cliente_260263_20260710_115957-RIF.-ECOJETSAN.pdf?rlkey=w5rhogtgcx2plefilxrgt95sq&dl=0?raw=1",
               "dimensione_kb": 56,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/HOTEL PISACANE S. R. L. Ordine cliente_260263_20260710_115957 RIF. ECOJETSAN.pdf"
             },
