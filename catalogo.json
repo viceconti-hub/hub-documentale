@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-12T09:53:42Z",
-  "totale_file": 29162,
+  "generato": "2026-12-12T11:00:14Z",
+  "totale_file": 29163,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -253792,7 +253792,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2513,
+      "totale_file": 2514,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -254658,12 +254658,12 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/DE LUCA SRL COPIA TITOLI BPER 31_10_2026 E 30_11_2026 3037,67.pdf"
             },
             {
-              "nome": "FIMAR COPIA TITOLO 05_12_2025.pdf",
+              "nome": "FIMAR SPA COPIA TITOLO INTESA 05_12_2026 2427,85.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/2ksxk8g8asqr6wznc5opj/FIMAR-COPIA-TITOLO-05_12_2025.pdf?rlkey=cuw1lqqox1ly2uk8yhweucy7c&dl=0?raw=1",
+              "link": "https://www.dropbox.com/scl/fi/2ksxk8g8asqr6wznc5opj/FIMAR-SPA-COPIA-TITOLO-INTESA-05_12_2026-2427-85.pdf?rlkey=cuw1lqqox1ly2uk8yhweucy7c&dl=0?raw=1",
               "dimensione_kb": 339,
-              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FIMAR COPIA TITOLO 05_12_2025.pdf"
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/FIMAR SPA COPIA TITOLO INTESA 05_12_2026 2427,85.pdf"
             },
             {
               "nome": "FRIGOMECCANICA SRL COPIA TITOLI MPS 31_12_2026 31_01_2027 28_02_2027.pdf",
@@ -254696,9 +254696,17 @@
               "link": "https://www.dropbox.com/scl/fi/wkbguk0zlzu4rnofl8kf8/SIRMAN-COPIA-TITOLI-BPER-31_12_2026-31_01_2027-28_02_2027-31_03_2027-3330-82.pdf?rlkey=cvmq6qhyflff12yihlwqgh6gm&dl=0?raw=1",
               "dimensione_kb": 1513,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/SIRMAN COPIA TITOLI BPER 31_12_2026 31_01_2027 28_02_2027 31_03_2027 3330,82.pdf"
+            },
+            {
+              "nome": "ZINCO GROUP SRL COPIA TITOLO MPS 31_01_2027 927,64.jpeg",
+              "tipo": "Immagine",
+              "icona": "🖼️",
+              "link": "https://www.dropbox.com/scl/fi/54tmc0r3yq0p0dhap5xao/ZINCO-GROUP-SRL-COPIA-TITOLO-MPS-31_01_2027-927-64.jpeg?rlkey=8bth0b068zunvm0terndakr2p&dl=0?raw=1",
+              "dimensione_kb": 231,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA ASSEGNI/ZINCO GROUP SRL COPIA TITOLO MPS 31_01_2027 927,64.jpeg"
             }
           ],
-          "_totale_file": 79
+          "_totale_file": 80
         },
         {
           "nome": "PAGAMENTI IN USCITA BONIFICI",
