@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-13T01:45:11Z",
-  "totale_file": 29164,
+  "generato": "2026-12-13T03:49:51Z",
+  "totale_file": 29165,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -164449,7 +164449,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4508,
+      "totale_file": 4509,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -184403,6 +184403,14 @@
           ],
           "file": [
             {
+              "nome": "100.FRIULINOX ListinoPrezziLuglio'26.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/zrbn7ajb5fksy1f0m5qhe/100.FRIULINOX-ListinoPrezziLuglio-26.pdf?rlkey=xm6ydzzzkutvudbk9otnsuhwy&dl=0?raw=1",
+              "dimensione_kb": 16948,
+              "path": "/HUB DOCUMENTALE/FORNITORI/FRIULINOX/100.FRIULINOX ListinoPrezziLuglio'26.pdf"
+            },
+            {
               "nome": "FRIULINOX ARMADIO STAGIONATORE DEPLIANT.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -184411,7 +184419,7 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/FRIULINOX/FRIULINOX ARMADIO STAGIONATORE DEPLIANT.pdf"
             }
           ],
-          "_totale_file": 10
+          "_totale_file": 11
         },
         {
           "nome": "FRIULMED",
