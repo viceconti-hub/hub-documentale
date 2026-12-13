@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-12T11:15:04Z",
-  "totale_file": 29163,
+  "generato": "2026-12-13T01:45:11Z",
+  "totale_file": 29164,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -84833,7 +84833,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8030,
+      "totale_file": 8031,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -120472,7 +120472,7 @@
                   "nome": "IL LUCANO SRLS FATTURA 200209 DEL 30_06_2020.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/h15glv0i9qpfd91s9ny2t/IL-LUCANO-SRLS-FATTURA-200209-DEL-30_06_2020.pdf?rlkey=gjxjolgxecxmachhkpgw1xu2q&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 82,
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/IL LUCANO SRLS/IL LUCANO SRLS FATTURA 200209 DEL 30_06_2020.pdf"
                 },
@@ -149516,6 +149516,22 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA",
                   "cartelle": [
                     {
+                      "nome": "LAVASTOVIGLIA A CAPPOTTA ARISTARCO MOD. PEG 50.42 DD MATRICOLA 63720271",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIA A CAPPOTTA ARISTARCO MOD. PEG 50.42 DD MATRICOLA 63720271",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "5501-0016_Manuale-tecnico-display-4035-0005-INSTALLATORE-R4.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/w27nrykvgs67nxpqrvxu0/5501-0016_Manuale-tecnico-display-4035-0005-INSTALLATORE-R4.pdf?rlkey=ap6a0w7lpfftp3yakzx4j1b2m&dl=0?raw=1",
+                          "dimensione_kb": 1507,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIA A CAPPOTTA ARISTARCO MOD. PEG 50.42 DD MATRICOLA 63720271/5501-0016_Manuale-tecnico-display-4035-0005-INSTALLATORE-R4.pdf"
+                        }
+                      ],
+                      "_totale_file": 1
+                    },
+                    {
                       "nome": "LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005",
                       "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005",
                       "cartelle": [],
@@ -149524,7 +149540,7 @@
                           "nome": "LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005 ESPLOSO RICAMBI.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/3uxy7fq4u0m4zrh3190yj/LAVASTOVIGLIE-A-CAPPOTTA-MACH-MOD.-MS-900-MATRICOLA-01041005-ESPLOSO-RICAMBI.pdf?rlkey=j9ibadl4cakhsidaghddw3sfe&dl=0?raw=1",
                           "dimensione_kb": 2076,
                           "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005/LAVASTOVIGLIE A CAPPOTTA MACH MOD. MS 900 MATRICOLA 01041005 ESPLOSO RICAMBI.pdf"
                         },
@@ -149557,7 +149573,7 @@
                     }
                   ],
                   "file": [],
-                  "_totale_file": 4
+                  "_totale_file": 5
                 },
                 {
                   "nome": "SITUAZIONE CONTABILE AL 2026_11_12",
@@ -149629,16 +149645,16 @@
                   "nome": "_CLIENTE CO51719 BELLAVISTA.txt",
                   "tipo": "Testo",
                   "icona": "📃",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/tck0da3pe0wea73gztd02/_CLIENTE-CO51719-BELLAVISTA.txt?rlkey=hs3g76fkg86d2ygmsgo0a7h0d&dl=0?raw=1",
                   "dimensione_kb": 0,
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/_CLIENTE CO51719 BELLAVISTA.txt"
                 }
               ],
-              "_totale_file": 12
+              "_totale_file": 13
             }
           ],
           "file": [],
-          "_totale_file": 12
+          "_totale_file": 13
         },
         {
           "nome": "SANTA MARIA DEL CEDRO",
@@ -150036,7 +150052,7 @@
               "nome": "f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg",
               "tipo": "Immagine",
               "icona": "🖼️",
-              "link": null,
+              "link": "https://www.dropbox.com/scl/fi/jj462n29otadwif26fc03/f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg?rlkey=sm9m2x0ocmbqlfkbocp8ok186&dl=0?raw=1",
               "dimensione_kb": 299,
               "path": "/HUB DOCUMENTALE/CLIENTI/SANTA MARIA DEL CEDRO/f6d72099-af0d-4494-8baf-1331c4bb1d85.jpg"
             }
