@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-14T03:53:06Z",
-  "totale_file": 29195,
+  "generato": "2026-12-15T01:47:18Z",
+  "totale_file": 29197,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85089,7 +85089,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8031,
+      "totale_file": 8033,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -123655,6 +123655,22 @@
                       "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/NERA SRL/2026_11_19 SITUAZIONE CONTABILE/Fattura anticipo cliente - Bozza documento_2410008_20240928_184754.pdf"
                     },
                     {
+                      "nome": "Fattura di vendita - Bozza documento_2600620_20261214_104545.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/27q4l5ndujy6fmcm6exyg/Fattura-di-vendita-Bozza-documento_2600620_20261214_104545.pdf?rlkey=g369qx5zq3tcixmeyocl5auab&dl=0?raw=1",
+                      "dimensione_kb": 75,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/NERA SRL/2026_11_19 SITUAZIONE CONTABILE/Fattura di vendita - Bozza documento_2600620_20261214_104545.pdf"
+                    },
+                    {
+                      "nome": "NERA SITUAZIONE CONTABILE AL 14_12_2026.xlsx",
+                      "tipo": "Excel",
+                      "icona": "📊",
+                      "link": "https://www.dropbox.com/scl/fi/sc7kc8677c4n60e6ritkd/NERA-SITUAZIONE-CONTABILE-AL-14_12_2026.xlsx?rlkey=21zcp901pxqwe4jf3zkrxo94e&dl=0?raw=1",
+                      "dimensione_kb": 9,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/NERA SRL/2026_11_19 SITUAZIONE CONTABILE/NERA SITUAZIONE CONTABILE AL 14_12_2026.xlsx"
+                    },
+                    {
                       "nome": "NERA SRL Consegna_261006_20261119_105714 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto Basato su Ordini cliente.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
@@ -123679,7 +123695,7 @@
                       "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/NERA SRL/2026_11_19 SITUAZIONE CONTABILE/Ordine cliente_240899_20240928_184157.pdf"
                     }
                   ],
-                  "_totale_file": 4
+                  "_totale_file": 6
                 },
                 {
                   "nome": "4.0 DOCUMENTAZIONE",
@@ -124887,7 +124903,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/NERA SRL/_CLIENTE C001223 NERA SRL.txt"
                 }
               ],
-              "_totale_file": 136
+              "_totale_file": 138
             },
             {
               "nome": "RISTORANTE 1999",
@@ -125979,7 +125995,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GRAN SOLE - collegamento.lnk"
             }
           ],
-          "_totale_file": 991
+          "_totale_file": 993
         },
         {
           "nome": "MARCELLINA",
