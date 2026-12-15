@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-15T01:47:18Z",
-  "totale_file": 29197,
+  "generato": "2026-12-15T03:52:19Z",
+  "totale_file": 29198,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -164721,7 +164721,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4509,
+      "totale_file": 4510,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -193107,6 +193107,14 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/IFI/100.IFI_ITA_1.1_CELLE_listino prezzi_01.2025.pdf"
             },
             {
+              "nome": "100.IFI_ITA_1.3_RETRO BASI_listino prezzi_01.2025.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/powqwevwpuvk9b3o8klia/100.IFI_ITA_1.3_RETRO-BASI_listino-prezzi_01.2025.pdf?rlkey=m2tglok9frltolx7e7nx1jrdm&dl=0?raw=1",
+              "dimensione_kb": 17705,
+              "path": "/HUB DOCUMENTALE/FORNITORI/IFI/100.IFI_ITA_1.3_RETRO BASI_listino prezzi_01.2025.pdf"
+            },
+            {
               "nome": "Gmail - Area Service_ riferimenti utili e nuovo contatto ricambi Italia.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -193203,7 +193211,7 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/IFI/vetrine disponibili al 21.02.2022.xlsx"
             }
           ],
-          "_totale_file": 44
+          "_totale_file": 45
         },
         {
           "nome": "IGF",
@@ -205710,7 +205718,7 @@
                   "nome": "TECNOINOX SALAMANDRE.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/bbk1s4yulocegvn0895ir/TECNOINOX-SALAMANDRE.pdf?rlkey=52bdafmflzyc2szx6vp5zs9j0&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 747,
                   "path": "/HUB DOCUMENTALE/FORNITORI/TECNOINOX/ARCHIVIO/TECNOINOX SALAMANDRE.pdf"
                 },
