@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-15T07:44:01Z",
-  "totale_file": 29226,
+  "generato": "2026-12-15T10:01:08Z",
+  "totale_file": 29229,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -208626,7 +208626,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5421,
+      "totale_file": 5424,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -218542,7 +218542,7 @@
               "nome": "SLAYER BLADES SRL_25FA007648_2025-08-29.xml",
               "tipo": "File",
               "icona": "📎",
-              "link": null,
+              "link": "https://www.dropbox.com/scl/fi/6tld3ubwn9n0066mown88/SLAYER-BLADES-SRL_25FA007648_2025-08-29.xml?rlkey=i5v2odzfs32pkqqnl9hayq9ee&dl=0?raw=1",
               "dimensione_kb": 12,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SLAYER BLADES SRL_25FA007648_2025-08-29.xml"
             },
@@ -220611,6 +220611,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/BRT Spedizione 154000341191.pdf"
             },
             {
+              "nome": "COLDLINE Conferma prenotazione ritiro ORDINE 26.19959.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/4jfyxxalodwlxi4zhtc4f/COLDLINE-Conferma-prenotazione-ritiro-ORDINE-26.19959.pdf?rlkey=m954l01ffndtsjirigcw2lldr&dl=0?raw=1",
+              "dimensione_kb": 107,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/COLDLINE Conferma prenotazione ritiro ORDINE 26.19959.pdf"
+            },
+            {
               "nome": "COLDLINE Packing list ordine n°26-11538.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -220651,7 +220659,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/UNIVAC Conferma prenotazione ritiro DEL 30_06_2026.pdf"
             }
           ],
-          "_totale_file": 13
+          "_totale_file": 14
         },
         {
           "nome": "ORDINI D'ACQUISTO",
@@ -254215,6 +254223,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IDEA S.R.L. Ordine dacquisto_260316_20261130_173821 RIF. Basato su Ordini cliente 260558..pdf"
             },
             {
+              "nome": "IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. Basato su Ordini cliente 260601..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/403kzg6bqn5mix9b83plb/IFI-Spa-Ordine-dacquisto_260331_20261214_150845-RIF.-Basato-su-Ordini-cliente-260601..pdf?rlkey=tl2d4i0u30svjflgyg6rrzvf0&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. Basato su Ordini cliente 260601..pdf"
+            },
+            {
               "nome": "KAREL CONFERMA D'ORDINE 202626007351I201026 RIF.LFS GROUP SRL.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -254245,6 +254261,14 @@
               "link": "https://www.dropbox.com/scl/fi/f991u9pxczoacrwoqjlfh/MODULAR-CONFERMA-26_09255-RIF.-AI-CARCONI.pdf?rlkey=h6cftw2l3xnxqddp5zmpyhm45&dl=0?raw=1",
               "dimensione_kb": 144,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MODULAR CONFERMA 26_09255 RIF. AI CARCONI.pdf"
+            },
+            {
+              "nome": "MODULAR PROFESSIONAL srl Ordine dacquisto_260330_20261214_112720 RIF. Guarnizione porta forno QUBI6 DL.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/rxzkd7doicv88jhdtjjza/MODULAR-PROFESSIONAL-srl-Ordine-dacquisto_260330_20261214_112720-RIF.-Guarnizione-porta-forno-QUBI6-DL.pdf?rlkey=tmi3h4wymfbjsm2p1q261n0jt&dl=0?raw=1",
+              "dimensione_kb": 68,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MODULAR PROFESSIONAL srl Ordine dacquisto_260330_20261214_112720 RIF. Guarnizione porta forno QUBI6 DL.pdf"
             },
             {
               "nome": "MORINI s.r.l. Ordine dacquisto_260285_20261021_122227 RIF. Basato su Ordini cliente 260505. 260517..pdf",
@@ -254319,7 +254343,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/TESTO CONFERMA 13499466 conferma aggiornata RIF.NS.pdf"
             }
           ],
-          "_totale_file": 3924
+          "_totale_file": 3926
         }
       ],
       "file": []
