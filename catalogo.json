@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-15T03:52:19Z",
-  "totale_file": 29198,
+  "generato": "2026-12-15T07:44:01Z",
+  "totale_file": 29226,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8173,
+      "totale_file": 8201,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -1528,6 +1528,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261048_20261211_181142 RIF. Basato su Offerte di vendita 260608. Basato su Ordini cliente 260602..pdf"
             },
             {
+              "nome": "DA SPECIFICARE Consegna_261052_20261212_195352 RIF. Basato su Offerte di vendita 260581. Basato su Ordini cliente 260605..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/aexrytrryd0ixgy9mtv7m/DA-SPECIFICARE-Consegna_261052_20261212_195352-RIF.-Basato-su-Offerte-di-vendita-260581.-Basato-su-Ordini-cliente-260605..pdf?rlkey=oa0lzuh03zomu0j06dihdibt3&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261052_20261212_195352 RIF. Basato su Offerte di vendita 260581. Basato su Ordini cliente 260605..pdf"
+            },
+            {
               "nome": "DAMA srl Consegna_260299_20260527_091724 RIF. AFFETTATRICE SIRMAN MOD. TIZIANO 370 IN COMODATO.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -2536,6 +2544,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRISOLIA DOMENICO Consegna_261038_20261204_122154 RIF. COPERCHI Basato su Ordini cliente 260591..pdf"
             },
             {
+              "nome": "GRISOLIA DOMENICO Consegna_261055_20261214_133815 RIF. CALICE VINO ROSSO COLLEZIONE VINO CRISTALLINO CL 53 Basato su Offerte di.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/jd5gmgzz1vpegxu1xw3y5/GRISOLIA-DOMENICO-Consegna_261055_20261214_133815-RIF.-CALICE-VINO-ROSSO-COLLEZIONE-VINO-CRISTALLINO-CL-53-Basato-su-Offerte-di.pdf?rlkey=wt3m46gruqbliv0z4r686ujh9&dl=0?raw=1",
+              "dimensione_kb": 51,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/GRISOLIA DOMENICO Consegna_261055_20261214_133815 RIF. CALICE VINO ROSSO COLLEZIONE VINO CRISTALLINO CL 53 Basato su Offerte di.pdf"
+            },
+            {
               "nome": "GRUPPO AEMME SRL Consegna_260723_20260813_094429 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004 Basato su Ordini cli.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -3192,6 +3208,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Consegna_260798_20260831_113515 RIF. FRIGGITRICE FERRO CON CESTELLO ILSA (ANCHE PER INDUZIONE) Ø 32 CM ( SUP..pdf"
             },
             {
+              "nome": "I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Consegna_261053_20261214_133349 RIF. CASSERUOLE Basato su Offerte di vendita 260610. Basato su Ordini cliente 260608..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gppix888e036fgyhoz6qf/I-SAPORI-DI-MARIANNA-TRATTORIA-E-CUCINA-D-ASPORTO-DI-PEZZULLO-MARIANNA-Consegna_261053_20261214_133349-RIF.-CASSERUOLE-Basato-su-Offerte-di-vendita-260610.-Basato-su-Ordini-cliente-260608..pdf?rlkey=k4prp84l3wu20lx6nrlwno2e2&dl=0?raw=1",
+              "dimensione_kb": 53,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Consegna_261053_20261214_133349 RIF. CASSERUOLE Basato su Offerte di vendita 260610. Basato su Ordini cliente 260608..pdf"
+            },
+            {
               "nome": "IELPO NICOLA CANICELLA Consegna_261027_20261201_164706 RIF. TAGLIERE IN POLIETILENE 40x30x2 Basato su Ordini cliente 260564..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -3488,12 +3512,20 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/LA MARINELLA di CLAUDIO CASTALDI Consegna_260648_20260731_163808 RIF. PIATTI e TAPPI PER SPUMANTE Basato su Offerte di vendita 260.pdf"
             },
             {
-              "nome": "LA PASTAFROLLA srl Consegna_261022_20261130_130118 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf",
+              "nome": "LA PASTAFROLLA srl Consegna_261022_20261214_171335 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/kiqq79n1ispdwa2y8xgt7/LA-PASTAFROLLA-srl-Consegna_261022_20261130_130118-RIF.-ATTREZZATURE-Basato-su-Ordini-cliente-260561..pdf?rlkey=kcb9dn6fy8todf84uo3dcgco4&dl=0?raw=1",
+              "link": "https://www.dropbox.com/scl/fi/szgsg5yz5kgshg3417j8q/LA-PASTAFROLLA-srl-Consegna_261022_20261214_171335-RIF.-ATTREZZATURE-Basato-su-Ordini-cliente-260561..pdf?rlkey=nhtkf1uwmcf9t1jsus7tts07b&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/LA PASTAFROLLA srl Consegna_261022_20261214_171335 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf"
+            },
+            {
+              "nome": "LA PASTAFROLLA srl Consegna_261051_20261214_171255 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5qws1irfbzl66nwh7nk20/LA-PASTAFROLLA-srl-Consegna_261051_20261214_171255-RIF.-ATTREZZATURE-Basato-su-Ordini-cliente-260561..pdf?rlkey=7u365qtge7ndav3s96nbz6dai&dl=0?raw=1",
               "dimensione_kb": 54,
-              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/LA PASTAFROLLA srl Consegna_261022_20261130_130118 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf"
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/LA PASTAFROLLA srl Consegna_261051_20261214_171255 RIF. ATTREZZATURE Basato su Ordini cliente 260561..pdf"
             },
             {
               "nome": "LA PERLA DEL TIRRENO SRLS Consegna_260315_20260531_092644 RIF. ASSISTENZA SU FORNO RATIONAL SOSTITUZIONE VENTOLA RAFFREDDAM.pdf",
@@ -4192,6 +4224,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/M&M SRL Consegna_260986_20261109_154714 RIF. HOTELLERIE Basato su Ordini cliente 260548..pdf"
             },
             {
+              "nome": "MACELLERIA CESANO NICOLA Consegna_261054_20261214_133620 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/j6ugkvk70k8fdn5xdtokq/MACELLERIA-CESANO-NICOLA-Consegna_261054_20261214_133620-RIF.-Pastiglia-detergente-Active-Green-per-iCombi-Pro-e-iCombi-Classic-pz-150-CONF..pdf?rlkey=s81rzamlxbjflb1tfko33inj7&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/MACELLERIA CESANO NICOLA Consegna_261054_20261214_133620 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf"
+            },
+            {
               "nome": "MACELLERIA COSENTINO Consegna_260912_20261020_092644 RIF. ATTREZZATURE MACELLERIA Basato su Offerte di vendita 260418 Basato su Ordini.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -4648,12 +4688,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/NERA SRL Consegna_260822_20260915_094454 RIF. DETERGENTE LAVABICCHIERI Basato su Ordini cliente 260453..pdf"
             },
             {
-              "nome": "NERA SRL Consegna_261006_20261119_105714 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto Basato su Ordini cliente.pdf",
+              "nome": "NERA SRL Consegna_261006_20261214_103717 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto Basato su Ordini cliente.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/ecy5fk3l3u2oj8qrv6qvr/NERA-SRL-Consegna_261006_20261119_105714-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto-Basato-su-Ordini-cliente.pdf?rlkey=tc6cljubqwhvss7a2apm6tsvo&dl=0?raw=1",
-              "dimensione_kb": 59,
-              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/NERA SRL Consegna_261006_20261119_105714 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto Basato su Ordini cliente.pdf"
+              "link": "https://www.dropbox.com/scl/fi/5b5caauuopqct3yeta7w6/NERA-SRL-Consegna_261006_20261214_103717-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto-Basato-su-Ordini-cliente.pdf?rlkey=d7anx0ply8vlkvru1vj9kv163&dl=0?raw=1",
+              "dimensione_kb": 78,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/NERA SRL Consegna_261006_20261214_103717 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto Basato su Ordini cliente.pdf"
             },
             {
               "nome": "NEW BAR GRAN CAFFE' srls Consegna_260411_20260615_131236 RIF. AFFETTATRICE IDEA TGL 250 Basato su Ordini cliente 260210..pdf",
@@ -5323,7 +5363,7 @@
               "nome": "RISTORANTE BAR ALIMENTARI DI GAGLIARDI FRANCA Consegna_260802_20260902_115022 RIF. ASSISTENZA SU AFFETTATRICE FIMAR AFK350M23050M MATRICOLA 110901578.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/nwusncq770839i5ddc2qc/RISTORANTE-BAR-ALIMENTARI-DI-GAGLIARDI-FRANCA-Consegna_260802_20260902_115022-RIF.-ASSISTENZA-SU-AFFETTATRICE-FIMAR-AFK350M23050M-MATRICOLA-110901578.pdf?rlkey=62ytfytx4bv69fq9ma1phi3p2&dl=0?raw=1",
+              "link": null,
               "dimensione_kb": 53,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/RISTORANTE BAR ALIMENTARI DI GAGLIARDI FRANCA Consegna_260802_20260902_115022 RIF. ASSISTENZA SU AFFETTATRICE FIMAR AFK350M23050M MATRICOLA 110901578.pdf"
             },
@@ -5411,7 +5451,7 @@
               "nome": "SAFAR SRLS IL RIFUGIO DEL CAVALIERE Consegna_260677_20260806_112108 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260360..pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/5uoxqextjgjceeig48bbe/SAFAR-SRLS-IL-RIFUGIO-DEL-CAVALIERE-Consegna_260677_20260806_112108-RIF.-DETERGENTE-LAVASTOVIGLIE-Basato-su-Ordini-cliente-260360..pdf?rlkey=fdym4dnc2o7s3sue9ipjm1o7d&dl=0?raw=1",
+              "link": null,
               "dimensione_kb": 51,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/SAFAR SRLS IL RIFUGIO DEL CAVALIERE Consegna_260677_20260806_112108 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260360..pdf"
             },
@@ -5467,7 +5507,7 @@
               "nome": "SANGINETO S.a.s. di Sangineto Concetta CRAWFORD PUB Consegna_260805_20260902_173627 RIF. DETERSIVI RATIONAL VERDE + BLU (ordine da messaggio vocale 29082026) Basato.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/jhdjqwc1ytgiekwacs6yv/SANGINETO-S.a.s.-di-Sangineto-Concetta-CRAWFORD-PUB-Consegna_260805_20260902_173627-RIF.-DETERSIVI-RATIONAL-VERDE-BLU-ordine-da-messaggio-vocale-29082026-Basato.pdf?rlkey=fwzemo04xaslx2ja6hggdktge&dl=0?raw=1",
+              "link": null,
               "dimensione_kb": 54,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/SANGINETO S.a.s. di Sangineto Concetta CRAWFORD PUB Consegna_260805_20260902_173627 RIF. DETERSIVI RATIONAL VERDE + BLU (ordine da messaggio vocale 29082026) Basato.pdf"
             },
@@ -6456,7 +6496,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 805
+          "_totale_file": 810
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -7248,6 +7288,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CENTRAL MARKET SNC DI FORESTIERI G. & ZACCAGNINO R. Fattura di vendita_2600560_20261029_185535 RIF. ASSISTENZA SU LAVABICCHIERI COMENDA MATRICOLA AP0074140717 SOSTITUZIONE TUBO.pdf"
             },
             {
+              "nome": "CENTRAL MARKET SNC DI FORESTIERI G. & ZACCAGNINO R. Fattura di vendita_2600619_20261212_195118 RIF. DETERGENTE ROSSO RATIONAL Basato su Ordini cliente 260584..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/cyeunz8pr7tnigkr1rrki/CENTRAL-MARKET-SNC-DI-FORESTIERI-G.-ZACCAGNINO-R.-Fattura-di-vendita_2600619_20261212_195118-RIF.-DETERGENTE-ROSSO-RATIONAL-Basato-su-Ordini-cliente-260584..pdf?rlkey=8gqyhkzhix0z59w9a9t0j7k3z&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CENTRAL MARKET SNC DI FORESTIERI G. & ZACCAGNINO R. Fattura di vendita_2600619_20261212_195118 RIF. DETERGENTE ROSSO RATIONAL Basato su Ordini cliente 260584..pdf"
+            },
+            {
               "nome": "CENTRO BALNEARE YELLOW BOAT SAS Fattura di vendita_2600221_20260622_180154 RIF. ASSISTENZA SU CUCINA REVISIONE FUOCHI E CONTROLLO GENERICO A.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -7534,6 +7582,14 @@
               "link": "https://www.dropbox.com/scl/fi/370cwuiuo3th3ehh5vlog/DELIZIE-DEL-FORNO-di-CANTISANI-CARMELINA-Fattura-di-vendita_2600532_20261014_123243-RIF.-DESAN-KG.-12-DETERGENTE-PER-LAVASTOVIGLIE-ACQUE-DURE-Basato-su-Ordini-cliente.pdf?rlkey=xanxp3t5ng8y0hkfop2dr6txw&dl=0?raw=1",
               "dimensione_kb": 61,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/DELIZIE DEL FORNO di CANTISANI CARMELINA Fattura di vendita_2600532_20261014_123243 RIF. DESAN KG. 12, DETERGENTE PER LAVASTOVIGLIE ACQUE DURE Basato su Ordini cliente.pdf"
+            },
+            {
+              "nome": "DELIZIE DEL FORNO di CANTISANI CARMELINA Fattura di vendita_2600611_20261212_190956 RIF. DETERGENTE RATIONAL ROSSO Basato su Ordini cliente 260554. Basato su Consegne.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ttj98s3i0qi5himii3jjz/DELIZIE-DEL-FORNO-di-CANTISANI-CARMELINA-Fattura-di-vendita_2600611_20261212_190956-RIF.-DETERGENTE-RATIONAL-ROSSO-Basato-su-Ordini-cliente-260554.-Basato-su-Consegne.pdf?rlkey=l8yszchxj3ivqd55qvmdgfpqy&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/DELIZIE DEL FORNO di CANTISANI CARMELINA Fattura di vendita_2600611_20261212_190956 RIF. DETERGENTE RATIONAL ROSSO Basato su Ordini cliente 260554. Basato su Consegne.pdf"
             },
             {
               "nome": "DILETTA LABORANTI Fattura di vendita_2600504_20261008_185616 RIF. CANTINETTA 150 LITRI - 2 ZONE CHIAMARE PRIMA DELLA CONSEGNA PAGAMENTO PAYPAL.pdf",
@@ -8888,6 +8944,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/LA MARINELLA di CLAUDIO CASTALDI Fattura di vendita_2600364_20260801_132315 RIF. PIATTI e TAPPI PER SPUMANTE Basato su Offerte di vendita 260.pdf"
             },
             {
+              "nome": "LA PASTAFROLLA srl Fattura di vendita_2600612_20261212_191822 RIF. Basato su Consegne 261022. 261051..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/zj39r04iozyiwq41clzhc/LA-PASTAFROLLA-srl-Fattura-di-vendita_2600612_20261212_191822-RIF.-Basato-su-Consegne-261022.-261051..pdf?rlkey=zwvq4hz0ersyhlvk6nttdwsya&dl=0?raw=1",
+              "dimensione_kb": 64,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/LA PASTAFROLLA srl Fattura di vendita_2600612_20261212_191822 RIF. Basato su Consegne 261022. 261051..pdf"
+            },
+            {
               "nome": "LA PERLA DEL TIRRENO SRLS Fattura di vendita_2500283_20260603_224554 RIF. DET RATIONAL Basato su Ordini cliente 250384..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -9160,6 +9224,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/LE DELIZIE DEL GRANO S.R.L. Fattura di vendita_2600441_20260901_105537 RIF. ASSISTENZA SU FORNO ELETTRICO RATIONAL SCC 61E MATRICOLA E61SH13042346878.pdf"
             },
             {
+              "nome": "LFS GROUP SRL Fattura di vendita_2600613_20261212_192411 RIF. PIASTRA AD INDUZIONE A 2 ZONE Basato su Ordini cliente 260514. MODALITA' DI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ke707d9fqv3s9ay6k0au0/LFS-GROUP-SRL-Fattura-di-vendita_2600613_20261212_192411-RIF.-PIASTRA-AD-INDUZIONE-A-2-ZONE-Basato-su-Ordini-cliente-260514.-MODALITA-DI.pdf?rlkey=v9o4dri86rvkmnyp3ltxu79kw&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/LFS GROUP SRL Fattura di vendita_2600613_20261212_192411 RIF. PIASTRA AD INDUZIONE A 2 ZONE Basato su Ordini cliente 260514. MODALITA' DI.pdf"
+            },
+            {
               "nome": "LIBERTY HOUSE SRLS Fattura di vendita_2600179_20260607_183026 RIF. BARATTOLI PAGAMENTO PAYPAL Basato su Ordini cliente 260098..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -9424,6 +9496,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MACELLERIA CARNI DEL GOLFO S.R.L.S Fattura di vendita_2600181_20260607_183141 RIF. Basato su Ordini cliente 260009. PAGATO Basato su Consegne 2.pdf"
             },
             {
+              "nome": "MACELLERIA CESANO NICOLA Fattura di vendita_2600620_20261214_133752 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/8quu8mm8iy7izolnpzyf4/MACELLERIA-CESANO-NICOLA-Fattura-di-vendita_2600620_20261214_133752-RIF.-Pastiglia-detergente-Active-Green-per-iCombi-Pro-e-iCombi-Classic-pz-150-CONF..pdf?rlkey=m9gd842d0tolon12plil1xpoj&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MACELLERIA CESANO NICOLA Fattura di vendita_2600620_20261214_133752 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf"
+            },
+            {
               "nome": "MACELLERIA COSENTINO DOMENICO Fattura di vendita_2600304_20260723_135706 RIF. PIASTRA E COLTELLO TRITACARNE 32 E SEGA INOX Basato su Ordin.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -9600,6 +9680,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MILORD S.R.L. Fattura di vendita_2600184_20260607_183523 RIF. ASSISTENZA SU PLANETARIA MINNEAPOLIS RIPARAZIONE MECCANISMO.pdf"
             },
             {
+              "nome": "MOMENTEERIE S.R.L. Fattura di vendita_2600614_20261212_192921 RIF. KIT POMPA DI SCARICO DA INSTALLARE (PER AF 3538404550) Basato su Ordini.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/lnevbagfj3hdbj2y0dwi4/MOMENTEERIE-S.R.L.-Fattura-di-vendita_2600614_20261212_192921-RIF.-KIT-POMPA-DI-SCARICO-DA-INSTALLARE-PER-AF-3538404550-Basato-su-Ordini.pdf?rlkey=iyy1or2s0k0a1bf77s92mcgdv&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MOMENTEERIE S.R.L. Fattura di vendita_2600614_20261212_192921 RIF. KIT POMPA DI SCARICO DA INSTALLARE (PER AF 3538404550) Basato su Ordini.pdf"
+            },
+            {
               "nome": "MS NAPOLEONE SRL Fattura di vendita_2600326_20260728_100217 RIF. ASCIUGA LUCIDA POSATE MOD.STAR EVO MANUALE Basato su Offerte.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -9768,6 +9856,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ORO CAFFE' SRL A SOCIO UNICO Fattura di vendita_2600106_20260527_092222 RIF. BACINELLE POLIPROPILENE Basato su Offerte di vendita 260068. Basato su Ordini.pdf"
             },
             {
+              "nome": "OSTERIA DELLA ROCCA SAS DI CRINOLINI MARCO & C. Fattura di vendita_2600615_20261212_193058 RIF. Basato su Consegne 260864. 261010..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/o0i62xdmohuzzcx9fhgki/OSTERIA-DELLA-ROCCA-SAS-DI-CRINOLINI-MARCO-C.-Fattura-di-vendita_2600615_20261212_193058-RIF.-Basato-su-Consegne-260864.-261010..pdf?rlkey=33u3qqrd9eor8foxsyh37d4pf&dl=0?raw=1",
+              "dimensione_kb": 64,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/OSTERIA DELLA ROCCA SAS DI CRINOLINI MARCO & C. Fattura di vendita_2600615_20261212_193058 RIF. Basato su Consegne 260864. 261010..pdf"
+            },
+            {
               "nome": "OVER DREAM - FI.LA. Sas di Filardi Emidio & C. Fattura di vendita_2600345_20260730_205102 RIF. SPAZZOLA ORIENTABILE SETOLE IN OTTONE 20X6 CM,CRASCHIETTO,MA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -9910,6 +10006,14 @@
               "link": "https://www.dropbox.com/scl/fi/hd8yyczr09x1sj55oecq0/PASTICCERIA-ARTE-DOLCIARIA-TRECCHINESE-di-VICECONTI-NICOLA-BIAGIO-Fattura-di-vendita_2600372_20260805_164215-RIF.-OFFERTA-SPECIALE-PRODUTTORE-DI-GHIACCIO-ARISTARCO-CP-25.6W-U.pdf?rlkey=klggzsiqvdw8n0p0zra22pz1u&dl=0?raw=1",
               "dimensione_kb": 69,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Fattura di vendita_2600372_20260805_164215 RIF. OFFERTA SPECIALE PRODUTTORE DI GHIACCIO ARISTARCO CP 25.6W U.pdf"
+            },
+            {
+              "nome": "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Fattura di vendita_2600616_20261212_193220 RIF. PALA FONDO VASO Basato su Ordini cliente 260519. Basato su Consegne 260919..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/iqgyxpnt3bu5lj3crtk2l/PASTICCERIA-ARTE-DOLCIARIA-TRECCHINESE-di-VICECONTI-NICOLA-BIAGIO-Fattura-di-vendita_2600616_20261212_193220-RIF.-PALA-FONDO-VASO-Basato-su-Ordini-cliente-260519.-Basato-su-Consegne-260919..pdf?rlkey=t7srjznqd4ppestw0nqb37ohm&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Fattura di vendita_2600616_20261212_193220 RIF. PALA FONDO VASO Basato su Ordini cliente 260519. Basato su Consegne 260919..pdf"
             },
             {
               "nome": "PASTICCERIA CALA' ANTONIO Fattura di vendita_2600190_20260607_184120 RIF. MOLLA PORTA FORNO ø 26x155 mm Basato su Offerte di vendita 2.pdf",
@@ -10208,6 +10312,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/S.I.T. di CAPUTO VINCENZO Fattura di vendita_2600351_20260730_215007 RIF. LAVELLO A GIORNO 60X70 Basato su Consegne 251306..pdf"
             },
             {
+              "nome": "SA. BI. SNC SUPERMERCATO CONAD Fattura di vendita_2600617_20261212_193402 RIF. LAMA PER AFF. 350 Ø FORO 57 VITI 4 Ø INT. 280 H 22,5 FF MAT. 100CR6 Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/exn3nvrvrwykoijx0gimb/SA.-BI.-SNC-SUPERMERCATO-CONAD-Fattura-di-vendita_2600617_20261212_193402-RIF.-LAMA-PER-AFF.-350-FORO-57-VITI-4-INT.-280-H-22-5-FF-MAT.-100CR6-Basato-su.pdf?rlkey=8yfw9m8clnvftm4xtnrfxaeel&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/SA. BI. SNC SUPERMERCATO CONAD Fattura di vendita_2600617_20261212_193402 RIF. LAMA PER AFF. 350 Ø FORO 57 VITI 4 Ø INT. 280 H 22,5 FF MAT. 100CR6 Basato su.pdf"
+            },
+            {
               "nome": "SAFAR SRLS IL RIFUGIO DEL CAVALIERE Fattura di vendita_2600453_20260830_232924 RIF. ASSISTENZA SU LAVASTOVIGLIE KRUPPS ISOLAMENTO CABLAGGIO DISPLAY + PULIZIA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10398,6 +10510,14 @@
               "link": "https://www.dropbox.com/scl/fi/rzh11p4xm6fv0g72necgy/SIRTAKI-S.R.L.S-Fattura-di-vendita_2600569_20261105_180917-RIF.-CALICE-FLUTE-CALIPSO-CL10-H15-5-CM-4-5-Basato-su-Consegne-260903.-260958..pdf?rlkey=6z7g20iypl9vxr1rgtado2opq&dl=0?raw=1",
               "dimensione_kb": 61,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/SIRTAKI S.R.L.S Fattura di vendita_2600569_20261105_180917 RIF. CALICE FLUTE CALIPSO CL10 H15,5 Ø CM 4,5 Basato su Consegne 260903. 260958..pdf"
+            },
+            {
+              "nome": "SMOKIN BROTHERS Fattura di vendita_2600618_20261212_194032 RIF. Coppia guide tipo C 605 mm per griglie GN 21 PAGAMENTO PAYPAL Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/y6e8jwkmzbs71folyu4az/SMOKIN-BROTHERS-Fattura-di-vendita_2600618_20261212_194032-RIF.-Coppia-guide-tipo-C-605-mm-per-griglie-GN-21-PAGAMENTO-PAYPAL-Basato-su.pdf?rlkey=28jz4hejfrrupv12nc2r9jugt&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/SMOKIN BROTHERS Fattura di vendita_2600618_20261212_194032 RIF. Coppia guide tipo C 605 mm per griglie GN 21 PAGAMENTO PAYPAL Basato su.pdf"
             },
             {
               "nome": "SOC. COOP. MARATEA SERVIZI A.R.L. Fattura di vendita_2600198_20260708_093707 RIF. ASSISTENZA SU LAVASTOVIGLIE COMENDA REVISIONE GENERALE ELETT.pdf",
@@ -10992,7 +11112,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 566
+          "_totale_file": 576
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -11735,6 +11855,30 @@
               "link": "https://www.dropbox.com/scl/fi/p7oawjcgvbnlbms39ipou/COZZI-GIACOMO-Offerta-di-vendita_260317_20260727_122830.pdf?rlkey=ivfu07ugtvykox9uzzn4c2sr0&dl=0?raw=1",
               "dimensione_kb": 75,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/COZZI GIACOMO Offerta di vendita_260317_20260727_122830.pdf"
+            },
+            {
+              "nome": "CRESCI SALVATORE Offerta di vendita_260611_20261214_130905 RIF. ARREDO E ATTREZZATURE BAR.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/0pd305jkof1173a4v7r2n/CRESCI-SALVATORE-Offerta-di-vendita_260611_20261214_130905-RIF.-ARREDO-E-ATTREZZATURE-BAR.pdf?rlkey=gafmlpilrbzensiy39905niga&dl=0?raw=1",
+              "dimensione_kb": 96,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/CRESCI SALVATORE Offerta di vendita_260611_20261214_130905 RIF. ARREDO E ATTREZZATURE BAR.pdf"
+            },
+            {
+              "nome": "CRESCI SALVATORE Offerta di vendita_260612_20261214_132701.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2vh2w5eobjr16epdpzwky/CRESCI-SALVATORE-Offerta-di-vendita_260612_20261214_132701.pdf?rlkey=9u0od8nptnq64hmzjowltr0kb&dl=0?raw=1",
+              "dimensione_kb": 88,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/CRESCI SALVATORE Offerta di vendita_260612_20261214_132701.pdf"
+            },
+            {
+              "nome": "CRESCI SALVATORE Offerta di vendita_260613_20261214_132716.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/dpmmhdy9nyz0sw7ni0dwd/CRESCI-SALVATORE-Offerta-di-vendita_260613_20261214_132716.pdf?rlkey=d5d112893ceh78bnkui0hmyop&dl=0?raw=1",
+              "dimensione_kb": 90,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/CRESCI SALVATORE Offerta di vendita_260613_20261214_132716.pdf"
             },
             {
               "nome": "Campagna Luisina Teresa Offerta di vendita_260593_20261201_231845.pdf",
@@ -12687,6 +12831,14 @@
               "link": "https://www.dropbox.com/scl/fi/iyq58c75ie5hcfi631s0j/I-SAPORI-DI-MARIANNA-TRATTORIA-E-CUCINA-D-ASPORTO-DI-PEZZULLO-MARIANNA-Offerta-di-vendita_260404_20260831_112925-RIF.-FRIGGITRICE-FERRO-CON-CESTELLO-ILSA-ANCHE-PER-INDUZIONE-32-CM-SUP..pdf?rlkey=fgjboa3jhbo8tex36cpi57ono&dl=0?raw=1",
               "dimensione_kb": 77,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Offerta di vendita_260404_20260831_112925 RIF. FRIGGITRICE FERRO CON CESTELLO ILSA (ANCHE PER INDUZIONE) Ø 32 CM ( SUP..pdf"
+            },
+            {
+              "nome": "I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Offerta di vendita_260610_20261214_123435.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3dvcx5ef5mngf6hj0888d/I-SAPORI-DI-MARIANNA-TRATTORIA-E-CUCINA-D-ASPORTO-DI-PEZZULLO-MARIANNA-Offerta-di-vendita_260610_20261214_123435.pdf?rlkey=1ay4j2ledcw8hn73y7ra5uqce&dl=0?raw=1",
+              "dimensione_kb": 75,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Offerta di vendita_260610_20261214_123435.pdf"
             },
             {
               "nome": "IL BOSCHETTO Srl Offerta di vendita_260193_20260603_182503 RIF. CUCCHIAINI PER DESSERT.pdf",
@@ -14017,7 +14169,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 350
+          "_totale_file": 354
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -20620,6 +20772,46 @@
                   "link": "https://www.dropbox.com/scl/fi/w8ar3yxteocs9qdvoq3ps/Scheda-Tecnica-Aroma-Stagionatore-cod.CSASG1A-R290_it.pdf?rlkey=3qkfj88tt4u4lf6g8goh8h2k5&dl=0?raw=1",
                   "dimensione_kb": 917,
                   "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_04 TRATTORIA DEL PELLEGRINO ARMADIA DI STAGIONATURA FRIULINOX/Scheda Tecnica Aroma Stagionatore cod.CSASG1A-R290_it.pdf"
+                }
+              ],
+              "_totale_file": 4
+            },
+            {
+              "nome": "2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "INTEGRAZIONE AD OFFERTA.txt",
+                  "tipo": "Testo",
+                  "icona": "📃",
+                  "link": "https://www.dropbox.com/scl/fi/lbae9jvo9na7dd76ez89g/INTEGRAZIONE-AD-OFFERTA.txt?rlkey=mdf6hf0mvrz5y5h0klnypz0xz&dl=0?raw=1",
+                  "dimensione_kb": 0,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE/INTEGRAZIONE AD OFFERTA.txt"
+                },
+                {
+                  "nome": "Offerta_IFI_senza_Pannellatura_e_Piani_revisionata.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/tc7dlvjgfs9zye5i0eeg3/Offerta_IFI_senza_Pannellatura_e_Piani_revisionata.pdf?rlkey=k00bhxnn5tjh36hv1o62nsn3d&dl=0?raw=1",
+                  "dimensione_kb": 407,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE/Offerta_IFI_senza_Pannellatura_e_Piani_revisionata.pdf"
+                },
+                {
+                  "nome": "WhatsApp Image 2026-12-14 at 12.25.45.jpeg",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/wrrkf1e66r5ki4yjorurq/WhatsApp-Image-2026-12-14-at-12.25.45.jpeg?rlkey=aoyegmnw8kmrkbp84qsfax1es&dl=0?raw=1",
+                  "dimensione_kb": 233,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE/WhatsApp Image 2026-12-14 at 12.25.45.jpeg"
+                },
+                {
+                  "nome": "WhatsApp Image 2026-12-14 at 12.25.46.jpeg",
+                  "tipo": "Immagine",
+                  "icona": "🖼️",
+                  "link": "https://www.dropbox.com/scl/fi/cknuxopst8fauw783c18l/WhatsApp-Image-2026-12-14-at-12.25.46.jpeg?rlkey=sydraf4js4tpqcyf8fp6r2zfy&dl=0?raw=1",
+                  "dimensione_kb": 252,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_14 CRESCI SALVATORE ARREDO E ATTREZZATURE BAR RISORSE/WhatsApp Image 2026-12-14 at 12.25.46.jpeg"
                 }
               ],
               "_totale_file": 4
@@ -76781,7 +76973,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5967
+          "_totale_file": 5971
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -77677,6 +77869,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260602_20261211_181131 RIF. Basato su Offerte di vendita 260608..pdf"
             },
             {
+              "nome": "DA SPECIFICARE Ordine cliente_260605_20261212_195326 RIF. Basato su Offerte di vendita 260581..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gl3efpi5gbkqcp1kri3t9/DA-SPECIFICARE-Ordine-cliente_260605_20261212_195326-RIF.-Basato-su-Offerte-di-vendita-260581..pdf?rlkey=ounen9sqboqv0pdzvdq31ksf2&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260605_20261212_195326 RIF. Basato su Offerte di vendita 260581..pdf"
+            },
+            {
               "nome": "DE CRISTOFARO FRANCESCO Ordine cliente_260510_20261017_112357.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78125,6 +78325,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GASTRONOMIA GRIGLIERIA TAKE AWAY DE DIEGO DI LUISINA TERESA CAMPAGNA Ordine cliente_260422_20260830_185945 RIF. RAT DETERGENTE VERDE.pdf"
             },
             {
+              "nome": "GASTRONOMIA GRIGLIERIA TAKE AWAY DE DIEGO DI LUISINA TERESA CAMPAGNA Ordine cliente_260606_20261213_235440 RIF. Basato su Offerte di vendita 260582. 260583..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/neeta3b91a1l4pxlcctu2/GASTRONOMIA-GRIGLIERIA-TAKE-AWAY-DE-DIEGO-DI-LUISINA-TERESA-CAMPAGNA-Ordine-cliente_260606_20261213_235440-RIF.-Basato-su-Offerte-di-vendita-260582.-260583..pdf?rlkey=17ottttyqxweiyear13s1oj9m&dl=0?raw=1",
+              "dimensione_kb": 68,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/GASTRONOMIA GRIGLIERIA TAKE AWAY DE DIEGO DI LUISINA TERESA CAMPAGNA Ordine cliente_260606_20261213_235440 RIF. Basato su Offerte di vendita 260582. 260583..pdf"
+            },
+            {
               "nome": "GFI Ordine cliente_260230_20260625_100227 RIF. Basato su Offerte di vendita 260233..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78501,6 +78709,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Ordine cliente_260536_20261031_122204 RIF. APRISCATOLE, ACCIAINO E CALICI FLUTE.pdf"
             },
             {
+              "nome": "HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Ordine cliente_260609_20261214_133241 RIF. BICCHIERE ACQUA E CALICE VINO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/l7na6567j8gigwsho2c25/HAPPY-MOMENTS-RESTAURANT-SERVICE-S.R.L.-Ordine-cliente_260609_20261214_133241-RIF.-BICCHIERE-ACQUA-E-CALICE-VINO.pdf?rlkey=b797xsll3mcesga8s8hlcb3iw&dl=0?raw=1",
+              "dimensione_kb": 59,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Ordine cliente_260609_20261214_133241 RIF. BICCHIERE ACQUA E CALICE VINO.pdf"
+            },
+            {
               "nome": "HOTEL BRUTIUM di CHIAPPETTA OLIVIO Ordine cliente_260378_20260810_142456 RIF. DETERGENTE LAVASTOVIGLIE.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78571,6 +78787,14 @@
               "link": "https://www.dropbox.com/scl/fi/td1vfelkd02j7ym0gmvbh/I-SAPORI-DI-MARIANNA-TRATTORIA-E-CUCINA-D-ASPORTO-DI-PEZZULLO-MARIANNA-Ordine-cliente_260424_20260831_113501-RIF.-FRIGGITRICE-FERRO-CON-CESTELLO-ILSA-ANCHE-PER-INDUZIONE-32-CM-SUP..pdf?rlkey=8bmcumog2welxv6rrkilme8tq&dl=0?raw=1",
               "dimensione_kb": 66,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Ordine cliente_260424_20260831_113501 RIF. FRIGGITRICE FERRO CON CESTELLO ILSA (ANCHE PER INDUZIONE) Ø 32 CM ( SUP..pdf"
+            },
+            {
+              "nome": "I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Ordine cliente_260608_20261214_123512 RIF. CASSERUOLE Basato su Offerte di vendita 260610..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pk4bjbpbl0fb02dd21171/I-SAPORI-DI-MARIANNA-TRATTORIA-E-CUCINA-D-ASPORTO-DI-PEZZULLO-MARIANNA-Ordine-cliente_260608_20261214_123512-RIF.-CASSERUOLE-Basato-su-Offerte-di-vendita-260610..pdf?rlkey=uvo1g4pq0u6jggrv9kf8ww5op&dl=0?raw=1",
+              "dimensione_kb": 59,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/I SAPORI DI MARIANNA TRATTORIA E CUCINA D'ASPORTO DI PEZZULLO MARIANNA Ordine cliente_260608_20261214_123512 RIF. CASSERUOLE Basato su Offerte di vendita 260610..pdf"
             },
             {
               "nome": "IELPO NICOLA CANICELLA Ordine cliente_260564_20261119_170333 RIF. TAGLIERE IN POLIETILENE 40x30x2.pdf",
@@ -79365,12 +79589,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MS NAPOLEONE SRL Ordine cliente_260372_20260807_142348 RIF. CONTENITORI GASTRONORM.pdf"
             },
             {
-              "nome": "MS NAPOLEONE SRL Ordine cliente_260586_20261202_110542 RIF. Basato su Offerte di vendita 260597..pdf",
+              "nome": "MS NAPOLEONE SRL Ordine cliente_260586_20261214_000247 RIF. Basato su Offerte di vendita 260597..pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/9u56ethoxsneibt2zg88y/MS-NAPOLEONE-SRL-Ordine-cliente_260586_20261202_110542-RIF.-Basato-su-Offerte-di-vendita-260597..pdf?rlkey=ggstexuge83nx5ns1c4pyatce&dl=0?raw=1",
-              "dimensione_kb": 81,
-              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MS NAPOLEONE SRL Ordine cliente_260586_20261202_110542 RIF. Basato su Offerte di vendita 260597..pdf"
+              "link": "https://www.dropbox.com/scl/fi/949d2x3w6bjrpl3b0zh4l/MS-NAPOLEONE-SRL-Ordine-cliente_260586_20261214_000247-RIF.-Basato-su-Offerte-di-vendita-260597..pdf?rlkey=zj7uv4h3g81bc1w96mxwaxfid&dl=0?raw=1",
+              "dimensione_kb": 68,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MS NAPOLEONE SRL Ordine cliente_260586_20261214_000247 RIF. Basato su Offerte di vendita 260597..pdf"
             },
             {
               "nome": "Macelleria DA PEPPINO Ordine cliente_260130_20260510_191147 RIF. SPATOLA.pdf",
@@ -79397,12 +79621,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NATALE SALVATORE Ordine cliente_260375_20260810_103613.pdf"
             },
             {
-              "nome": "NERA SRL Ordine cliente_260080_20261103_171911 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf",
+              "nome": "NERA SRL Ordine cliente_260080_20261214_103737 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/g54rtsbu0g1bdvc6mffdt/NERA-SRL-Ordine-cliente_260080_20261103_171911-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto.pdf?rlkey=u7mhn6oekv4g9d0qx9hr9h3rw&dl=0?raw=1",
-              "dimensione_kb": 85,
-              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NERA SRL Ordine cliente_260080_20261103_171911 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf"
+              "link": "https://www.dropbox.com/scl/fi/pq0acmsmod0m0rxytsx35/NERA-SRL-Ordine-cliente_260080_20261214_103737-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto.pdf?rlkey=glsffo8fqvdpruiep4vak0rly&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NERA SRL Ordine cliente_260080_20261214_103737 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf"
             },
             {
               "nome": "NERA SRL Ordine cliente_260163_20260521_174924 RIF. ASSISTENZA SU LAVASTOVIGLIE KRUPPS EL51 MATRICOLA 202360385.pdf",
@@ -80141,6 +80365,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/SUPERMERCATO CRAI di FORTE MARIA Ordine cliente_260604_20261212_100849 RIF. COLTELLI IN VISIONE.pdf"
             },
             {
+              "nome": "SUPERMERCATO CRAI di FORTE MARIA Ordine cliente_260607_20261214_101413 RIF. SIFONI E PILETTE PER LAVELLI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/4yn41jykqyfat1u9exer7/SUPERMERCATO-CRAI-di-FORTE-MARIA-Ordine-cliente_260607_20261214_101413-RIF.-SIFONI-E-PILETTE-PER-LAVELLI.pdf?rlkey=pnquc7o5m6dt97lq1998cjh36&dl=0?raw=1",
+              "dimensione_kb": 56,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/SUPERMERCATO CRAI di FORTE MARIA Ordine cliente_260607_20261214_101413 RIF. SIFONI E PILETTE PER LAVELLI.pdf"
+            },
+            {
               "nome": "SUSHIEXPERIENCE di CISNEROS BARRIOS JESUS ALBERTO Ordine cliente_260298_20260722_121210 RIF. TIMER 120 SEC. 23050Hz CON RISCIACQIP E SCARICO REGOLABILI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -80461,7 +80693,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 459
+          "_totale_file": 464
         }
       ],
       "file": [
