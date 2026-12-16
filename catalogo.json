@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-15T11:24:54Z",
-  "totale_file": 29231,
+  "generato": "2026-12-16T01:55:48Z",
+  "totale_file": 29232,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85321,7 +85321,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8033,
+      "totale_file": 8034,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -106034,6 +106034,46 @@
                     }
                   ],
                   "_totale_file": 1
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_15",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/SITUAZIONE CONTABILE AL 2026_12_15",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600532 DEL 2026_10_14.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/uxojtdhvx4viv08hrs2dh/FATTURA-2600532-DEL-2026_10_14.pdf?rlkey=teicf4osyqlxchf8zjp9ioeoy&dl=0?raw=1",
+                      "dimensione_kb": 61,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/SITUAZIONE CONTABILE AL 2026_12_15/FATTURA 2600532 DEL 2026_10_14.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600611 DEL 2026_11_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/k7ynkzy5729uj2fi9o0ue/FATTURA-2600611-DEL-2026_11_30.pdf?rlkey=4hpjghdx2wkfujaxapu5lauu2&dl=0?raw=1",
+                      "dimensione_kb": 60,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/SITUAZIONE CONTABILE AL 2026_12_15/FATTURA 2600611 DEL 2026_11_30.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600621 DEL 2026_12_15.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/eas5gnwwac71u67ayiukn/FATTURA-2600621-DEL-2026_12_15.pdf?rlkey=a9md8nv28anjf8fzfx1mosef5&dl=0?raw=1",
+                      "dimensione_kb": 61,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/SITUAZIONE CONTABILE AL 2026_12_15/FATTURA 2600621 DEL 2026_12_15.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C000348.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/7m6mdsqtunzimct02anzj/SITUAZIONE-CONTABILE-C000348.pdf?rlkey=e20f4yn7ioz4j1mmdo6qztfmh&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/SITUAZIONE CONTABILE AL 2026_12_15/SITUAZIONE CONTABILE C000348.pdf"
+                    }
+                  ],
+                  "_totale_file": 4
                 }
               ],
               "file": [
@@ -106118,7 +106158,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/DELIZIE DEL FORNO/_CLIENTE C000348 DELIZIE DEL FORNO.txt"
                 }
               ],
-              "_totale_file": 35
+              "_totale_file": 39
             },
             {
               "nome": "DGA SAS SI DOMENICO FITTIPALDI",
@@ -116004,7 +116044,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1403
+          "_totale_file": 1407
         },
         {
           "nome": "LAVELLO",
@@ -125919,7 +125959,7 @@
                           "nome": "GRATTUGIA SILVER DATI MACCHINA.jpg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": "https://www.dropbox.com/scl/fi/0g43uxfat03env45ca939/GRATTUGIA-SILVER-DATI-MACCHINA.jpg?rlkey=2hexii6jxzve7qt4q63ndkmyz&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 118,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI AREA TECNICA/GRATTUGIA SILVER MOD.GV  72 MATRICOLA 51/GRATTUGIA SILVER DATI MACCHINA.jpg"
                         },
@@ -125951,7 +125991,7 @@
                           "nome": "SOTTOVUOTO ORVED DATI MACCHINA.jpg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": "https://www.dropbox.com/scl/fi/fvhfbm6zx9tzdv2tbx38d/SOTTOVUOTO-ORVED-DATI-MACCHINA.jpg?rlkey=962b942q1pvwh9xnui6h9e1et&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 1837,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI AREA TECNICA/MACCHINA SOTTOVUOTO ORVED VM 98/SOTTOVUOTO ORVED DATI MACCHINA.jpg"
                         },
@@ -126034,38 +126074,6 @@
                     }
                   ],
                   "_totale_file": 29
-                },
-                {
-                  "nome": "VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026",
-                  "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026",
-                  "cartelle": [],
-                  "file": [
-                    {
-                      "nome": "VELARDI ELENCO ATTREZZATURE FORNITURA MAGGIO 2026.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/5wbqvvfyifl2tznby0191/VELARDI-ELENCO-ATTREZZATURE-FORNITURA-MAGGIO-2026.pdf?rlkey=0g1x22e8c7cm8cj4e17vj1ogb&dl=0?raw=1",
-                      "dimensione_kb": 56,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI ELENCO ATTREZZATURE FORNITURA MAGGIO 2026.pdf"
-                    },
-                    {
-                      "nome": "VELARDI PIAZZA EUROPA PRIMA SOLUZIONE DEL CLIENTE Tavoli in acciaio Viceconti.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/34o9057599lvyf8mpk0jr/VELARDI-PIAZZA-EUROPA-PRIMA-SOLUZIONE-DEL-CLIENTE-Tavoli-in-acciaio-Viceconti.pdf?rlkey=4qe3yh8w9nrvmeabiu05jvcou&dl=0?raw=1",
-                      "dimensione_kb": 175,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI PIAZZA EUROPA PRIMA SOLUZIONE DEL CLIENTE Tavoli in acciaio Viceconti.pdf"
-                    },
-                    {
-                      "nome": "VELARDI PIAZZA EUROPA SOLUZIONE DEFINITIVA POSIZIONE LAVELLO.jpeg",
-                      "tipo": "Immagine",
-                      "icona": "🖼️",
-                      "link": "https://www.dropbox.com/scl/fi/dox6506o9c4z1oe63w108/VELARDI-PIAZZA-EUROPA-SOLUZIONE-DEFINITIVA-POSIZIONE-LAVELLO.jpeg?rlkey=lxi68i0yj73wb9tdi805ha8m7&dl=0?raw=1",
-                      "dimensione_kb": 53,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI PIAZZA EUROPA SOLUZIONE DEFINITIVA POSIZIONE LAVELLO.jpeg"
-                    }
-                  ],
-                  "_totale_file": 3
                 },
                 {
                   "nome": "VELARDI SRL SITUAZIONE CONTABILE AL 2026_10_23",
@@ -126214,7 +126222,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/_CLIENTE C001093 VELARDI SRL.txt"
                 }
               ],
-              "_totale_file": 54
+              "_totale_file": 51
             }
           ],
           "file": [
@@ -126227,7 +126235,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GRAN SOLE - collegamento.lnk"
             }
           ],
-          "_totale_file": 993
+          "_totale_file": 990
         },
         {
           "nome": "MARCELLINA",
@@ -126669,7 +126677,7 @@
                   "nome": "Fattura di vendita_2500291_20250610_184029 TUBAZIONE.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/9gd1taeia33eicah3vv84/Fattura-di-vendita_2500291_20250610_184029-TUBAZIONE.pdf?rlkey=xvnte7jdqkkpj8jdfh20yhgb5&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 74,
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARCELLINA/CORRADO MICHELA BINARIO 1/Fattura di vendita_2500291_20250610_184029 TUBAZIONE.pdf"
                 },
