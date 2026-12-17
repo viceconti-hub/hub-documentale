@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-16T11:30:26Z",
-  "totale_file": 29248,
+  "generato": "2026-12-17T01:49:33Z",
+  "totale_file": 29265,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85425,7 +85425,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8034,
+      "totale_file": 8051,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -85868,7 +85868,120 @@
             {
               "nome": "G. E. F.LLI FIORETTI SRL",
               "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL",
-              "cartelle": [],
+              "cartelle": [
+                {
+                  "nome": "ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "ARI.3770-010018 LAVASTOVIGLIE ORI 50.35 ED06_2026.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/s7o33v5v68ij7me0t92fg/ARI.3770-010018-LAVASTOVIGLIE-ORI-50.35-ED06_2026.pdf?rlkey=3pjftyz8796770i6042k3wdgs&dl=0?raw=1",
+                      "dimensione_kb": 391,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/ARI.3770-010018 LAVASTOVIGLIE ORI 50.35 ED06_2026.pdf"
+                    },
+                    {
+                      "nome": "COLD.A12140200201 ARMADIO FRIGO SMART A140-2ME.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/dmc1kemavxplvl4gr2lb5/COLD.A12140200201-ARMADIO-FRIGO-SMART-A140-2ME.pdf?rlkey=32zb7onpbn74a1rofdcti5s11&dl=0?raw=1",
+                      "dimensione_kb": 97,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/COLD.A12140200201 ARMADIO FRIGO SMART A140-2ME.pdf"
+                    },
+                    {
+                      "nome": "COLD.A12140600201 ARMADIO CONGELATORE SMART A140-2BE.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/z2lxbyqfzsahrpo1cy5ob/COLD.A12140600201-ARMADIO-CONGELATORE-SMART-A140-2BE.pdf?rlkey=nyyydj310d7hl4ui63wc9qiu1&dl=0?raw=1",
+                      "dimensione_kb": 100,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/COLD.A12140600201 ARMADIO CONGELATORE SMART A140-2BE.pdf"
+                    },
+                    {
+                      "nome": "COLD.T11302000201 TAVOLO REFRIGERATO SMART TA17-1ME-710.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/s9vyqijojg1ku49dp426k/COLD.T11302000201-TAVOLO-REFRIGERATO-SMART-TA17-1ME-710.pdf?rlkey=ikoeaneroz15226ienlyhck54&dl=0?raw=1",
+                      "dimensione_kb": 115,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/COLD.T11302000201 TAVOLO REFRIGERATO SMART TA17-1ME-710.pdf"
+                    },
+                    {
+                      "nome": "COLD.W11033010021 ABBATTITORE SMART W5XG.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/osfwckcl1farnymrfrwts/COLD.W11033010021-ABBATTITORE-SMART-W5XG.pdf?rlkey=t983nt7861vode3messn0ghsn&dl=0?raw=1",
+                      "dimensione_kb": 142,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/COLD.W11033010021 ABBATTITORE SMART W5XG.pdf"
+                    },
+                    {
+                      "nome": "FIM.MX2523M MIXER A IMMERSIONE MX25.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/e0qa6jqikxxa6l0qa0esx/FIM.MX2523M-MIXER-A-IMMERSIONE-MX25.pdf?rlkey=vtogeku4pan0swp2qqaq4fzyo&dl=0?raw=1",
+                      "dimensione_kb": 88,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/FIM.MX2523M MIXER A IMMERSIONE MX25.pdf"
+                    },
+                    {
+                      "nome": "G.E. F.LLI FIORETTI SRL Ordine cliente_260597_20261216 ELENCO ATTREZZATURE.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/gsb10qxwlbgqburepj94q/G.E.-F.LLI-FIORETTI-SRL-Ordine-cliente_260597_20261216-ELENCO-ATTREZZATURE.pdf?rlkey=4r197g6kt7d3i6erv0lc8928y&dl=0?raw=1",
+                      "dimensione_kb": 68,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/G.E. F.LLI FIORETTI SRL Ordine cliente_260597_20261216 ELENCO ATTREZZATURE.pdf"
+                    },
+                    {
+                      "nome": "MODU.MP01014124002 PIANO COTTURA 2 PIASTRE R90.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/asnbyve6pevqp2z1dwbgk/MODU.MP01014124002-PIANO-COTTURA-2-PIASTRE-R90.pdf?rlkey=zfzcnnw7r45hvs3d88mvsvwit&dl=0?raw=1",
+                      "dimensione_kb": 100,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/MODU.MP01014124002 PIANO COTTURA 2 PIASTRE R90.pdf"
+                    },
+                    {
+                      "nome": "MODU.MP01014124005 PIANO COTTURA 4 PIASTRE R90.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/1wygwc5gosh0easmz2k3p/MODU.MP01014124005-PIANO-COTTURA-4-PIASTRE-R90.pdf?rlkey=ylb7jldkoob5c94a1f63tjtq6&dl=0?raw=1",
+                      "dimensione_kb": 152,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/MODU.MP01014124005 PIANO COTTURA 4 PIASTRE R90.pdf"
+                    },
+                    {
+                      "nome": "MODU.MP01214124001 CUOCIPASTA ELETTRICO R90-40CPE.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/0a2yaln0ulhoebrcj1mpn/MODU.MP01214124001-CUOCIPASTA-ELETTRICO-R90-40CPE.pdf?rlkey=113a42c3cd1uv9vskiy3xfxo4&dl=0?raw=1",
+                      "dimensione_kb": 94,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/MODU.MP01214124001 CUOCIPASTA ELETTRICO R90-40CPE.pdf"
+                    },
+                    {
+                      "nome": "MODU.MP01374124027 FRY TOP ELETTRICO R90.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/x0kjcpra9w1riynch6oi2/MODU.MP01374124027-FRY-TOP-ELETTRICO-R90.pdf?rlkey=l6hwmcleplfes8e8vtlieivjs&dl=0?raw=1",
+                      "dimensione_kb": 51,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/MODU.MP01374124027 FRY TOP ELETTRICO R90.pdf"
+                    },
+                    {
+                      "nome": "MODU.MP01734144002 ELEMENTO NEUTRO R90-40PLN-A.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/m4sv21nsyttvn22m1zvae/MODU.MP01734144002-ELEMENTO-NEUTRO-R90-40PLN-A.pdf?rlkey=m71877iae525auv7jt6oljusg&dl=0?raw=1",
+                      "dimensione_kb": 47,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/MODU.MP01734144002 ELEMENTO NEUTRO R90-40PLN-A.pdf"
+                    },
+                    {
+                      "nome": "NEVO.NP01064021001 FORNO QUBI6.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/u3lxr473z67pvnwj5i9k9/NEVO.NP01064021001-FORNO-QUBI6.pdf?rlkey=6xz7jvrd7nud5u4nkpzc61k7t&dl=0?raw=1",
+                      "dimensione_kb": 92,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/ORDINE 260597 SCHEDE TECNICHE CANTIERE RSA LAURIA/NEVO.NP01064021001 FORNO QUBI6.pdf"
+                    }
+                  ],
+                  "_totale_file": 13
+                }
+              ],
               "file": [
                 {
                   "nome": "01601090762.pdf",
@@ -85887,11 +86000,11 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/AVELLINO/G. E. F.LLI FIORETTI SRL/G.E. F.lli Fioretti S.r.l. - solo dati aziendali.pdf"
                 }
               ],
-              "_totale_file": 2
+              "_totale_file": 15
             }
           ],
           "file": [],
-          "_totale_file": 2
+          "_totale_file": 15
         },
         {
           "nome": "BELVEDERE",
@@ -97524,12 +97637,12 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL",
               "cartelle": [
                 {
-                  "nome": "AREA TECNICA CAOS SRL",
-                  "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA CAOS SRL",
+                  "nome": "AREA TECNICA LANIFICIO MANGO SRLS EX CAOS SRL",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA LANIFICIO MANGO SRLS EX CAOS SRL",
                   "cartelle": [
                     {
                       "nome": "LAVABAR ATA",
-                      "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA CAOS SRL/LAVABAR ATA",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA LANIFICIO MANGO SRLS EX CAOS SRL/LAVABAR ATA",
                       "cartelle": [],
                       "file": [
                         {
@@ -97538,7 +97651,7 @@
                           "icona": "🖼️",
                           "link": "https://www.dropbox.com/scl/fi/av6arz8ijfzcpyqofupge/LAVABAR-ATA-AL402-DATI-MACCHINA.jpeg?rlkey=5nb05i3txe0ctdmhe7zg0vbzq&dl=0?raw=1",
                           "dimensione_kb": 86,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA CAOS SRL/LAVABAR ATA/LAVABAR ATA AL402 DATI MACCHINA.jpeg"
+                          "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/AREA TECNICA LANIFICIO MANGO SRLS EX CAOS SRL/LAVABAR ATA/LAVABAR ATA AL402 DATI MACCHINA.jpeg"
                         }
                       ],
                       "_totale_file": 1
@@ -111163,6 +111276,14 @@
                           "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PANIFICIO FERRARO/PANIFICIO FERRARO AREA TECNICA/BILANCIA CUSTOM ICONA 11_2024/BILANCIA CUSTOM ICONA PANIFICIO FERRARO DATI MACCHINA.jpeg"
                         },
                         {
+                          "nome": "ICONA - ETICHETTE  - SET FOTOLETTORE.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/2lpzqcwtkgrtpp6wiz45f/ICONA-ETICHETTE-SET-FOTOLETTORE.pdf?rlkey=p3z38ghu9cbfjlfe4c3c19j6e&dl=0?raw=1",
+                          "dimensione_kb": 149,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PANIFICIO FERRARO/PANIFICIO FERRARO AREA TECNICA/BILANCIA CUSTOM ICONA 11_2024/ICONA - ETICHETTE  - SET FOTOLETTORE.pdf"
+                        },
+                        {
                           "nome": "ICONA C  CUSTOM MANUALE TECNICO 0575100M000115_1.00 FERRARO.PDF",
                           "tipo": "PDF",
                           "icona": "📄",
@@ -111171,7 +111292,7 @@
                           "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PANIFICIO FERRARO/PANIFICIO FERRARO AREA TECNICA/BILANCIA CUSTOM ICONA 11_2024/ICONA C  CUSTOM MANUALE TECNICO 0575100M000115_1.00 FERRARO.PDF"
                         }
                       ],
-                      "_totale_file": 4
+                      "_totale_file": 5
                     },
                     {
                       "nome": "CONFEZIONATRICE BREVETTI GASPARIN 50 PETIT MATRICOLA 515",
@@ -111247,7 +111368,7 @@
                     }
                   ],
                   "file": [],
-                  "_totale_file": 11
+                  "_totale_file": 12
                 }
               ],
               "file": [
@@ -111308,7 +111429,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PANIFICIO FERRARO/_CLIENTE C001233 PANIFICIO FERRARO.txt"
                 }
               ],
-              "_totale_file": 20
+              "_totale_file": 21
             },
             {
               "nome": "PECCATI DI GOLA",
@@ -116148,7 +116269,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1407
+          "_totale_file": 1408
         },
         {
           "nome": "LAVELLO",
@@ -126063,7 +126184,7 @@
                           "nome": "GRATTUGIA SILVER DATI MACCHINA.jpg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/0g43uxfat03env45ca939/GRATTUGIA-SILVER-DATI-MACCHINA.jpg?rlkey=2hexii6jxzve7qt4q63ndkmyz&dl=0?raw=1",
                           "dimensione_kb": 118,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI AREA TECNICA/GRATTUGIA SILVER MOD.GV  72 MATRICOLA 51/GRATTUGIA SILVER DATI MACCHINA.jpg"
                         },
@@ -126095,7 +126216,7 @@
                           "nome": "SOTTOVUOTO ORVED DATI MACCHINA.jpg",
                           "tipo": "Immagine",
                           "icona": "🖼️",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/fvhfbm6zx9tzdv2tbx38d/SOTTOVUOTO-ORVED-DATI-MACCHINA.jpg?rlkey=962b942q1pvwh9xnui6h9e1et&dl=0?raw=1",
                           "dimensione_kb": 1837,
                           "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI AREA TECNICA/MACCHINA SOTTOVUOTO ORVED VM 98/SOTTOVUOTO ORVED DATI MACCHINA.jpg"
                         },
@@ -126178,6 +126299,38 @@
                     }
                   ],
                   "_totale_file": 29
+                },
+                {
+                  "nome": "VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "VELARDI ELENCO ATTREZZATURE FORNITURA MAGGIO 2026.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/5wbqvvfyifl2tznby0191/VELARDI-ELENCO-ATTREZZATURE-FORNITURA-MAGGIO-2026.pdf?rlkey=0g1x22e8c7cm8cj4e17vj1ogb&dl=0?raw=1",
+                      "dimensione_kb": 56,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI ELENCO ATTREZZATURE FORNITURA MAGGIO 2026.pdf"
+                    },
+                    {
+                      "nome": "VELARDI PIAZZA EUROPA PRIMA SOLUZIONE DEL CLIENTE Tavoli in acciaio Viceconti.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/34o9057599lvyf8mpk0jr/VELARDI-PIAZZA-EUROPA-PRIMA-SOLUZIONE-DEL-CLIENTE-Tavoli-in-acciaio-Viceconti.pdf?rlkey=4qe3yh8w9nrvmeabiu05jvcou&dl=0?raw=1",
+                      "dimensione_kb": 175,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI PIAZZA EUROPA PRIMA SOLUZIONE DEL CLIENTE Tavoli in acciaio Viceconti.pdf"
+                    },
+                    {
+                      "nome": "VELARDI PIAZZA EUROPA SOLUZIONE DEFINITIVA POSIZIONE LAVELLO.jpeg",
+                      "tipo": "Immagine",
+                      "icona": "🖼️",
+                      "link": "https://www.dropbox.com/scl/fi/dox6506o9c4z1oe63w108/VELARDI-PIAZZA-EUROPA-SOLUZIONE-DEFINITIVA-POSIZIONE-LAVELLO.jpeg?rlkey=lxi68i0yj73wb9tdi805ha8m7&dl=0?raw=1",
+                      "dimensione_kb": 53,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/VELARDI PIAZZA EUROPA FORNITURA ARREDO INOX MAGGIO 2026/VELARDI PIAZZA EUROPA SOLUZIONE DEFINITIVA POSIZIONE LAVELLO.jpeg"
+                    }
+                  ],
+                  "_totale_file": 3
                 },
                 {
                   "nome": "VELARDI SRL SITUAZIONE CONTABILE AL 2026_10_23",
@@ -126326,7 +126479,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/VELARDI SRL/_CLIENTE C001093 VELARDI SRL.txt"
                 }
               ],
-              "_totale_file": 51
+              "_totale_file": 54
             }
           ],
           "file": [
@@ -126339,7 +126492,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GRAN SOLE - collegamento.lnk"
             }
           ],
-          "_totale_file": 990
+          "_totale_file": 993
         },
         {
           "nome": "MARCELLINA",
@@ -126781,7 +126934,7 @@
                   "nome": "Fattura di vendita_2500291_20250610_184029 TUBAZIONE.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/9gd1taeia33eicah3vv84/Fattura-di-vendita_2500291_20250610_184029-TUBAZIONE.pdf?rlkey=xvnte7jdqkkpj8jdfh20yhgb5&dl=0?raw=1",
                   "dimensione_kb": 74,
                   "path": "/HUB DOCUMENTALE/CLIENTI/MARCELLINA/CORRADO MICHELA BINARIO 1/Fattura di vendita_2500291_20250610_184029 TUBAZIONE.pdf"
                 },
