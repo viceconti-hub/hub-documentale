@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-17T07:42:29Z",
-  "totale_file": 29277,
+  "generato": "2026-12-17T10:01:41Z",
+  "totale_file": 29291,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -208995,7 +208995,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5427,
+      "totale_file": 5441,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -209450,6 +209450,22 @@
               "link": "https://www.dropbox.com/scl/fi/mqzpyvh5wo5ak5q79u4ly/COLD-LINE-srl-Entrata-merci-da-fornitore_260267_20261123_160341-RIF.-RICAMBI-Basato-su-Ordini-cliente-260459.-Rif-W5UG-SN-022102314-RIF.-MAMA-MIA.pdf?rlkey=47k75zhfcuvt6g8xcbdibid19&dl=0?raw=1",
               "dimensione_kb": 56,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLD LINE srl Entrata merci da fornitore_260267_20261123_160341 RIF. RICAMBI Basato su Ordini cliente 260459. Rif W5UG SN 022102314 RIF. MAMA MIA.pdf"
+            },
+            {
+              "nome": "COLDLINE DDT 017147 DEL 01_12_2026 RIF. PO 260306.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/s2os21hme54yxae02p5i3/COLDLINE-DDT-017147-DEL-01_12_2026-RIF.-PO-260306.pdf?rlkey=bcos8yox9uvhf2wistin9f4d6&dl=0?raw=1",
+              "dimensione_kb": 106,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE DDT 017147 DEL 01_12_2026 RIF. PO 260306.pdf"
+            },
+            {
+              "nome": "COLDLINE DDT 017439 DEL 04_12_2026 RIF. LA PASTAFROLLA PO 260302.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/45t5akputf50r8wow4qi3/COLDLINE-DDT-017439-DEL-04_12_2026-RIF.-LA-PASTAFROLLA-PO-260302.pdf?rlkey=jypeabjm1c1kkyixorpk99urc&dl=0?raw=1",
+              "dimensione_kb": 107,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE DDT 017439 DEL 04_12_2026 RIF. LA PASTAFROLLA PO 260302.pdf"
             },
             {
               "nome": "COLDLINE DDT RIF.M&M.pdf",
@@ -210684,7 +210700,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 208
+          "_totale_file": 210
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
@@ -221012,6 +221028,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/Conferma prenotazione ritiro REMIGO BASCHIROTTO.pdf"
             },
             {
+              "nome": "MODULAR PROFESSIONAL srl Ordine dacquisto_260298_20261216_133551 RIF. AI CARCONI Basato su Ordini cliente 260541..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/vxu6gq6fk9vfamjtve373/MODULAR-PROFESSIONAL-srl-Ordine-dacquisto_260298_20261216_133551-RIF.-AI-CARCONI-Basato-su-Ordini-cliente-260541..pdf?rlkey=aotal4ml5of29b32iwkefaw5b&dl=0?raw=1",
+              "dimensione_kb": 74,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/MODULAR PROFESSIONAL srl Ordine dacquisto_260298_20261216_133551 RIF. AI CARCONI Basato su Ordini cliente 260541..pdf"
+            },
+            {
               "nome": "Ritiro SMOKIN&#8217;BR.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -221036,7 +221060,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/LOGISTICA/UNIVAC Conferma prenotazione ritiro DEL 30_06_2026.pdf"
             }
           ],
-          "_totale_file": 14
+          "_totale_file": 15
         },
         {
           "nome": "ORDINI D'ACQUISTO",
@@ -229116,7 +229140,7 @@
                       "nome": "ZANUSSI ORDINE DEL 20_01_2020 RIF. SILVER.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/j59sf6cf4xp05l4imjlqr/ZANUSSI-ORDINE-DEL-20_01_2020-RIF.-SILVER.pdf?rlkey=aimwk7ph6ss5cahbv39xmp030&dl=0?raw=1",
                       "dimensione_kb": 814,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ZANUSSI ORDINE DEL 20_01_2020 RIF. SILVER.pdf"
                     },
@@ -229148,7 +229172,7 @@
                       "nome": "ZANUSSI ORDINE RICAMBI RIF. LAINO CRISTIAN.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/5pa6vvbumzo1zzu2jrzeh/ZANUSSI-ORDINE-RICAMBI-RIF.-LAINO-CRISTIAN.pdf?rlkey=1z7xmdgnfff22qcljfsgmf0ke&dl=0?raw=1",
                       "dimensione_kb": 40,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ZANUSSI ORDINE RICAMBI RIF. LAINO CRISTIAN.pdf"
                     },
@@ -229252,7 +229276,7 @@
                       "nome": "ZINCO GROUP CONFERMA ORDINE DEL 1 AGOSTO 2019.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/payqptiuv4ys7j862eyee/ZINCO-GROUP-CONFERMA-ORDINE-DEL-1-AGOSTO-2019.pdf?rlkey=bmgyy12x9ao7vd41xizws8d3a&dl=0?raw=1",
                       "dimensione_kb": 268,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ZINCO GROUP CONFERMA ORDINE DEL 1 AGOSTO 2019.pdf"
                     },
@@ -229300,7 +229324,7 @@
                       "nome": "ZINCO GROUP Convogliatore_Viceconti.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/4labrupu47e75xzs90o1b/ZINCO-GROUP-Convogliatore_Viceconti.pdf?rlkey=i77uy61azj2yo5i2dvgk4wfeq&dl=0?raw=1",
                       "dimensione_kb": 145,
                       "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ARCHIVIO ORDINI D'ACQUISTO/ZINCO GROUP Convogliatore_Viceconti.pdf"
                     },
@@ -254408,6 +254432,14 @@
           ],
           "file": [
             {
+              "nome": "ACCIAIO T&D CONFERMA ORDINE 3794 DEL 14_12_2026 RIF. RSA LAURIA.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/bjx7aq4w4eo6dp4y6r75d/ACCIAIO-T-D-CONFERMA-ORDINE-3794-DEL-14_12_2026-RIF.-RSA-LAURIA.PDF?rlkey=72xhzv0b2ddvqbqzo5kzxlt4g&dl=0?raw=1",
+              "dimensione_kb": 758,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ACCIAIO T&D CONFERMA ORDINE 3794 DEL 14_12_2026 RIF. RSA LAURIA.PDF"
+            },
+            {
               "nome": "ACCIAIO T&D CONFERMA ORDVE-003496-2026 RIF.AI CARCONI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -254448,6 +254480,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARISTARCO CONFERMA ORV_2615462_2026_1_12658_1122026 RIF. DETEERSIVI PRIMO ORDINE.PDF"
             },
             {
+              "nome": "ARISTARCO CONFERMA ORV_2621924_2026_1_13183_16122026_1 RIF. DETERGENTE.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/knzumv5ueven7m8k31q2q/ARISTARCO-CONFERMA-ORV_2621924_2026_1_13183_16122026_1-RIF.-DETERGENTE.PDF?rlkey=fbscxgk8mfdr3wd0imdpio14m&dl=0?raw=1",
+              "dimensione_kb": 68,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ARISTARCO CONFERMA ORV_2621924_2026_1_13183_16122026_1 RIF. DETERGENTE.PDF"
+            },
+            {
               "nome": "ARISTARCO S.P.A. Ordine dacquisto_260320_20261201_125302 RIF. DETERGENTE E BRILLANTANTE ACQUE DURE PRIMO ORDINE PER PROVA SU CLIENTI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -254480,6 +254520,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ATA CONFERMA ODV_2026_0003076I_Rev000 RIF.SIRTAKI_RICAMBI CUOCIPASTA.pdf"
             },
             {
+              "nome": "ATA CONFERMA ORDINE 0003150-I DEL 14_12_2026 RIF. RICAMBI LAVASTOVIGLIE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/yui8hy5p8xvwvz1q6jxr2/ATA-CONFERMA-ORDINE-0003150-I-DEL-14_12_2026-RIF.-RICAMBI-LAVASTOVIGLIE.pdf?rlkey=0ru0r88mmh9xk9u553w48g79k&dl=0?raw=1",
+              "dimensione_kb": 255,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ATA CONFERMA ORDINE 0003150-I DEL 14_12_2026 RIF. RICAMBI LAVASTOVIGLIE.pdf"
+            },
+            {
               "nome": "CIMBALI GROUP Conferma Ordine 20023839 del 12_10_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -254494,6 +254542,22 @@
               "link": "https://www.dropbox.com/scl/fi/xm704ju6ex2pgg234vuc2/COLD-LINE-srl-Ordine-dacquisto_260306_20261123_101308-RIF.-COPPIA-GUIDE-E-GRIGLIE-PER-TAVOLI-COLDLINE.pdf?rlkey=6oi6c8hwz9jihk0y4rsmqop0x&dl=0?raw=1",
               "dimensione_kb": 65,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLD LINE srl Ordine dacquisto_260306_20261123_101308 RIF. COPPIA GUIDE E GRIGLIE PER TAVOLI COLDLINE.pdf"
+            },
+            {
+              "nome": "COLDLINE CONFERMA ORDINE 26-21827 RIF. ARTE DOLCIARIA - VENTOLE IN GARANZIA.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/9y3x1j2jjysvkfektkr7n/COLDLINE-CONFERMA-ORDINE-26-21827-RIF.-ARTE-DOLCIARIA-VENTOLE-IN-GARANZIA.PDF?rlkey=jhim5jkmkd5ilxf8cugwh2fcc&dl=0?raw=1",
+              "dimensione_kb": 95,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE CONFERMA ORDINE 26-21827 RIF. ARTE DOLCIARIA - VENTOLE IN GARANZIA.PDF"
+            },
+            {
+              "nome": "COLDLINE CONFERMA ORDINE 26-21961 RIF. G.E. F.LLI FIORETTI - RSA LAURIA.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qx3sassa5oe4e5sp15a83/COLDLINE-CONFERMA-ORDINE-26-21961-RIF.-G.E.-F.LLI-FIORETTI-RSA-LAURIA.PDF?rlkey=b2mjbryummpozpsp5x248x7sf&dl=0?raw=1",
+              "dimensione_kb": 100,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE CONFERMA ORDINE 26-21961 RIF. G.E. F.LLI FIORETTI - RSA LAURIA.PDF"
             },
             {
               "nome": "COLDLINE Conferma ordine n°26-19959 RIF. AI CARCONI.pdf",
@@ -254544,6 +254608,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE_IMPORTO_TITOLI_28_05_2026.xlsx - collegamento.lnk"
             },
             {
+              "nome": "CUPPONE CONFERMA ORDINE 1757 DEL 15_12_2026 RIF. CORRADO MICHELA.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/182dbslptgwynbu5kesnc/CUPPONE-CONFERMA-ORDINE-1757-DEL-15_12_2026-RIF.-CORRADO-MICHELA.PDF?rlkey=4hjxrywp9aml8y1qcztl9oe8p&dl=0?raw=1",
+              "dimensione_kb": 81,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/CUPPONE CONFERMA ORDINE 1757 DEL 15_12_2026 RIF. CORRADO MICHELA.PDF"
+            },
+            {
               "nome": "DE LUCA SRL Ordine dacquisto_260322_20261202_125012 RIF. Basato su Ordini cliente 260579. 260580..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -254566,6 +254638,14 @@
               "link": "https://www.dropbox.com/scl/fi/rvxnc3neqtaxf6scejx52/DINI-ARGEO-CONFERMA_ORDINE_31892-RIF.-ERBORA.pdf?rlkey=mdnkjzy0qy34v0no4wfqtxsb9&dl=0?raw=1",
               "dimensione_kb": 115,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/DINI ARGEO CONFERMA_ORDINE_31892 RIF. ERBORA.pdf"
+            },
+            {
+              "nome": "FAMA 021133_OFF_CLI_2026-OFC-0002699 RIF.MADI_RICAMBIO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/htaumggpwztxj1r8ciy57/FAMA-021133_OFF_CLI_2026-OFC-0002699-RIF.MADI_RICAMBIO.pdf?rlkey=skf6v8lcqhf8999haprgpe9uw&dl=0?raw=1",
+              "dimensione_kb": 288,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/FAMA 021133_OFF_CLI_2026-OFC-0002699 RIF.MADI_RICAMBIO.pdf"
             },
             {
               "nome": "FIMAR CONFERMA ORDINE 9986W DEL 30_11_2026.pdf",
@@ -254608,12 +254688,20 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IDEA S.R.L. Ordine dacquisto_260316_20261130_173821 RIF. Basato su Ordini cliente 260558..pdf"
             },
             {
-              "nome": "IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. Basato su Ordini cliente 260601..pdf",
+              "nome": "IFI CONFERMA ORDINE 26009458 REV 001 RIF. BELLAVISTA - VETRINA MIX.PDF",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/403kzg6bqn5mix9b83plb/IFI-Spa-Ordine-dacquisto_260331_20261214_150845-RIF.-Basato-su-Ordini-cliente-260601..pdf?rlkey=tl2d4i0u30svjflgyg6rrzvf0&dl=0?raw=1",
+              "link": "https://www.dropbox.com/scl/fi/gpdh61oroaqzlqquph8mf/IFI-CONFERMA-ORDINE-26009458-REV-001-RIF.-BELLAVISTA-VETRINA-MIX.PDF?rlkey=dq720cxq6uojub99lpkaezar5&dl=0?raw=1",
+              "dimensione_kb": 2645,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IFI CONFERMA ORDINE 26009458 REV 001 RIF. BELLAVISTA - VETRINA MIX.PDF"
+            },
+            {
+              "nome": "IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. PINZA REGGIVETRO INOX - CONFERMA IFI 26009458REV 001 RIF. BELLAVISTA Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qplvhqsc5mggj5izc3up7/IFI-Spa-Ordine-dacquisto_260331_20261214_150845-RIF.-PINZA-REGGIVETRO-INOX-CONFERMA-IFI-26009458REV-001-RIF.-BELLAVISTA-Basato-su.pdf?rlkey=nlf7aqe6vj1t065a7rg61pf1l&dl=0?raw=1",
               "dimensione_kb": 69,
-              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. Basato su Ordini cliente 260601..pdf"
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IFI Spa Ordine dacquisto_260331_20261214_150845 RIF. PINZA REGGIVETRO INOX - CONFERMA IFI 26009458REV 001 RIF. BELLAVISTA Basato su.pdf"
             },
             {
               "nome": "KAREL CONFERMA D'ORDINE 202626007351I201026 RIF.LFS GROUP SRL.pdf",
@@ -254648,12 +254736,28 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MODULAR CONFERMA 26_09255 RIF. AI CARCONI.pdf"
             },
             {
+              "nome": "MODULAR PROFESSIONAL srl Ordine dacquisto_260298_20261216_133551 RIF. AI CARCONI Basato su Ordini cliente 260541..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/z6vsdbef2k80uq2hhzrxp/MODULAR-PROFESSIONAL-srl-Ordine-dacquisto_260298_20261216_133551-RIF.-AI-CARCONI-Basato-su-Ordini-cliente-260541..pdf?rlkey=4vljlpbdatetz947pruwj0x0w&dl=0?raw=1",
+              "dimensione_kb": 74,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MODULAR PROFESSIONAL srl Ordine dacquisto_260298_20261216_133551 RIF. AI CARCONI Basato su Ordini cliente 260541..pdf"
+            },
+            {
               "nome": "MODULAR PROFESSIONAL srl Ordine dacquisto_260330_20261214_112720 RIF. Guarnizione porta forno QUBI6 DL.pdf",
               "tipo": "PDF",
               "icona": "📄",
               "link": "https://www.dropbox.com/scl/fi/rxzkd7doicv88jhdtjjza/MODULAR-PROFESSIONAL-srl-Ordine-dacquisto_260330_20261214_112720-RIF.-Guarnizione-porta-forno-QUBI6-DL.pdf?rlkey=tmi3h4wymfbjsm2p1q261n0jt&dl=0?raw=1",
               "dimensione_kb": 68,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MODULAR PROFESSIONAL srl Ordine dacquisto_260330_20261214_112720 RIF. Guarnizione porta forno QUBI6 DL.pdf"
+            },
+            {
+              "nome": "MORINI CONFERMA ORDINE 2170415 RIF. SAPORI DI MARIANNA - HAPPY MOMENTS - GRISOLIA.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/4unrv8we8xsm3z9j56m0i/MORINI-CONFERMA-ORDINE-2170415-RIF.-SAPORI-DI-MARIANNA-HAPPY-MOMENTS-GRISOLIA.PDF?rlkey=8ms449c6c5zz3e6x9z2n4dbfo&dl=0?raw=1",
+              "dimensione_kb": 74,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/MORINI CONFERMA ORDINE 2170415 RIF. SAPORI DI MARIANNA - HAPPY MOMENTS - GRISOLIA.PDF"
             },
             {
               "nome": "MORINI s.r.l. Ordine dacquisto_260285_20261021_122227 RIF. Basato su Ordini cliente 260505. 260517..pdf",
@@ -254734,9 +254838,17 @@
               "link": "https://www.dropbox.com/scl/fi/we8srzoblk279r31v3dsh/TESTO-CONFERMA-13499466-conferma-aggiornata-RIF.NS.pdf?rlkey=0oewu7pvq55fyjmks6bhc3n0i&dl=0?raw=1",
               "dimensione_kb": 40,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/TESTO CONFERMA 13499466 conferma aggiornata RIF.NS.pdf"
+            },
+            {
+              "nome": "ZINCO CONFERMA ORDINE 188 DEL 16_12_2026 RIF. CAMPOLEROSE.PDF",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5odt2awbwak7d8r5052z6/ZINCO-CONFERMA-ORDINE-188-DEL-16_12_2026-RIF.-CAMPOLEROSE.PDF?rlkey=mswmyups5pq7v1o3s0q0ea542&dl=0?raw=1",
+              "dimensione_kb": 618,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ZINCO CONFERMA ORDINE 188 DEL 16_12_2026 RIF. CAMPOLEROSE.PDF"
             }
           ],
-          "_totale_file": 3928
+          "_totale_file": 3939
         }
       ],
       "file": []
