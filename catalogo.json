@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-17T03:53:21Z",
-  "totale_file": 29265,
+  "generato": "2026-12-17T07:42:29Z",
+  "totale_file": 29277,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8214,
+      "totale_file": 8226,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -5344,6 +5344,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Consegna_260778_20260827_231945 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf"
             },
             {
+              "nome": "Pasticceria Gelateria Tuzio di TUZIO ANDREA Consegna_261062_20261216_094100 RIF. OFFERTA SPECIALE SCONTO 40% DAL PREZZO DI LISTINO RICAMBIO PER MESCOLATRICE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/fyau48nf1yts44t6c04em/Pasticceria-Gelateria-Tuzio-di-TUZIO-ANDREA-Consegna_261062_20261216_094100-RIF.-OFFERTA-SPECIALE-SCONTO-40-DAL-PREZZO-DI-LISTINO-RICAMBIO-PER-MESCOLATRICE.pdf?rlkey=wgge6c75orj1s55tuhhj5tawy&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Pasticceria Gelateria Tuzio di TUZIO ANDREA Consegna_261062_20261216_094100 RIF. OFFERTA SPECIALE SCONTO 40% DAL PREZZO DI LISTINO RICAMBIO PER MESCOLATRICE.pdf"
+            },
+            {
               "nome": "RAIMONDO PORTE SRL Consegna_261005_20261118_123324 RIF. TERMOSTATO REGOLABILE RANGE 50-280° FASE 1 Ø BULBO mm 3 BULBO mm 170.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -6128,6 +6136,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Consegna_260996_20261113_160137 RIF. TAGLIERE 40X30 Basato su Ordini cliente 260317..pdf"
             },
             {
+              "nome": "TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Consegna_261061_20261216_090854 RIF. DETERGENTE Basato su Ordini cliente 260614..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pnsd6nhgxw0g12nl3p6n0/TAVERNA-DEL-BUONGUSTAIO-DI-LIMONGI-EGIDIO-Consegna_261061_20261216_090854-RIF.-DETERGENTE-Basato-su-Ordini-cliente-260614..pdf?rlkey=mvoa1c5gny7qdbq2rt4h8om29&dl=0?raw=1",
+              "dimensione_kb": 53,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Consegna_261061_20261216_090854 RIF. DETERGENTE Basato su Ordini cliente 260614..pdf"
+            },
+            {
               "nome": "TAVERNA ROVITA di GAMBARDELLA MARIASTELLA & C. SNC Consegna_260585_20260722_120515 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260292..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -6294,6 +6310,14 @@
               "link": "https://www.dropbox.com/scl/fi/m43tgzmy01k10vzpq00c5/ULV-SRL-Consegna_260541_20260705_212936-RIF.-ASSISTENZA-SU-FORNO-BECKERS-FORS2-MATRICOLA-12017220249-ELIM.pdf?rlkey=r8z0gp1ybcl8yexeirpnq6ai6&dl=0?raw=1",
               "dimensione_kb": 51,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ULV SRL Consegna_260541_20260705_212936 RIF. ASSISTENZA SU FORNO BECKERS FORS2 MATRICOLA 12017220249 ELIM.pdf"
+            },
+            {
+              "nome": "VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Consegna_261064_20261216_172043 RIF. ASSISTENZA SU FORNO A GAS RATIONAL SCC WE 61G MATRICOLA G61SI17122633258.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3826ksnwhz71utb117s9f/VALLE-MERCURE-CARNI-di-FORASTIERO-GIUSEPPE-Consegna_261064_20261216_172043-RIF.-ASSISTENZA-SU-FORNO-A-GAS-RATIONAL-SCC-WE-61G-MATRICOLA-G61SI17122633258.pdf?rlkey=1r7lhguh2j187ihwexmrczfus&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Consegna_261064_20261216_172043 RIF. ASSISTENZA SU FORNO A GAS RATIONAL SCC WE 61G MATRICOLA G61SI17122633258.pdf"
             },
             {
               "nome": "VANITY COFFEE BAR di OLIVA NICOLINA Consegna_260865_20261007_094218 RIF. DETERGENTE LAVABICCHIERI Basato su Ordini cliente 260493..pdf",
@@ -6496,6 +6520,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZACCAGNINO RISTORAZIONE SRL A S.U Consegna_261009_20261120_111544 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260565..pdf"
             },
             {
+              "nome": "ZACCAGNINO RISTORAZIONE SRL A S.U Consegna_261063_20261216_105707 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260566..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/698jbha4y160c9o3rw5fb/ZACCAGNINO-RISTORAZIONE-SRL-A-S.U-Consegna_261063_20261216_105707-RIF.-DETERGENTE-COFFEE-CLEAN-900-gr-Basato-su-Ordini-cliente-260566..pdf?rlkey=5bjnumk4xtcmjqil2qefloxq0&dl=0?raw=1",
+              "dimensione_kb": 51,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZACCAGNINO RISTORAZIONE SRL A S.U Consegna_261063_20261216_105707 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260566..pdf"
+            },
+            {
               "nome": "ZANI STEFANO Consegna_260551_20260708_110711 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 26026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -6536,7 +6568,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 815
+          "_totale_file": 819
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -7814,6 +7846,14 @@
               "link": "https://www.dropbox.com/scl/fi/bfqzhunzhbzvjk8d466m4/ESCOPOCO-S.R.L.-Fattura-di-vendita_2600513_20261012_232435-RIF.-ASSISTENZA-SU-FORNO-ELETTRICO-NEVO-QUBI6-MATRICOLA-DA-SPECIFICARE-SOSTITUZIONE.pdf?rlkey=8qx1zct1e70bxdqwy76pn7jpj&dl=0?raw=1",
               "dimensione_kb": 63,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ESCOPOCO S.R.L. Fattura di vendita_2600513_20261012_232435 RIF. ASSISTENZA SU FORNO ELETTRICO NEVO QUBI6 MATRICOLA DA SPECIFICARE SOSTITUZIONE.pdf"
+            },
+            {
+              "nome": "EUROPAPOLICE SRL Fattura di vendita_2600625_20261216_111901 RIF. SANIFICATORE DA PAVIMENTO ALL'OZONO MOD. O3 TOWER 28, PRODUZIONE O3 GH 28, IN.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/1davu0ztafyuul8yk38ir/EUROPAPOLICE-SRL-Fattura-di-vendita_2600625_20261216_111901-RIF.-SANIFICATORE-DA-PAVIMENTO-ALL-OZONO-MOD.-O3-TOWER-28-PRODUZIONE-O3-GH-28-IN.pdf?rlkey=lz2t2sxw6kawwmn99p9mjylit&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/EUROPAPOLICE SRL Fattura di vendita_2600625_20261216_111901 RIF. SANIFICATORE DA PAVIMENTO ALL'OZONO MOD. O3 TOWER 28, PRODUZIONE O3 GH 28, IN.pdf"
             },
             {
               "nome": "EVRA S.R.L. SOCIETA' BENEFIT Fattura di vendita_2600488_20260929_095643 RIF. MACINA SPEZIE Basato su Offerte di vendita 260429. Basato su Ordini cliente.pdf",
@@ -9824,6 +9864,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/NERA SRL Fattura di vendita_2600476_20260926_210913 RIF. DETERGENTE LAVABICCHIERI Basato su Ordini cliente 260453. Basato su Consegne.pdf"
             },
             {
+              "nome": "NERA SRL Fattura di vendita_2600622_20261215_174536 RIF. Basato su Ordini cliente 260080. Basato su Consegne 261006..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/o1a11nac1lz2xy1xsiuib/NERA-SRL-Fattura-di-vendita_2600622_20261215_174536-RIF.-Basato-su-Ordini-cliente-260080.-Basato-su-Consegne-261006..pdf?rlkey=s1x9ttisp0jra0lnq8ry7a7vh&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/NERA SRL Fattura di vendita_2600622_20261215_174536 RIF. Basato su Ordini cliente 260080. Basato su Consegne 261006..pdf"
+            },
+            {
               "nome": "NEW SCALZIPENNA S.A.S. Fattura di vendita_2600394_20260811_171643 RIF. MIXER A IMMERSIONE MX25 INOX CON MESCOLATORE 30cm (MAX IMMER.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10246,6 +10294,14 @@
               "link": "https://www.dropbox.com/scl/fi/4636psc9c5ya5gg2uaqhk/Panificio-MAGIE-DI-GRANO-DI-LATRONICO-PIETRO-E-DI-LASCIO-ANTONIO-SNC-Fattura-di-vendita_2600409_20260828_120529-RIF.-ASSISTENZA-SU-BILANCIA-ITALIANA-MACCHI-MACH3000E-MATRICOLA-6-062373.pdf?rlkey=1ldfav62vp9xvlrlrgi4b7uch&dl=0?raw=1",
               "dimensione_kb": 69,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Fattura di vendita_2600409_20260828_120529 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf"
+            },
+            {
+              "nome": "Pasticceria Gelateria Tuzio di TUZIO ANDREA Fattura di vendita_2600628_20261216_173012 RIF. OFFERTA SPECIALE SCONTO 40% DAL PREZZO DI LISTINO RICAMBIO PER MESCOLATRICE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/0hz6p0on9rfuyyupj7r1l/Pasticceria-Gelateria-Tuzio-di-TUZIO-ANDREA-Fattura-di-vendita_2600628_20261216_173012-RIF.-OFFERTA-SPECIALE-SCONTO-40-DAL-PREZZO-DI-LISTINO-RICAMBIO-PER-MESCOLATRICE.pdf?rlkey=c91s1h4shaxw6ob7nkz1rchpu&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/Pasticceria Gelateria Tuzio di TUZIO ANDREA Fattura di vendita_2600628_20261216_173012 RIF. OFFERTA SPECIALE SCONTO 40% DAL PREZZO DI LISTINO RICAMBIO PER MESCOLATRICE.pdf"
             },
             {
               "nome": "RAIMONDO PORTE SRL Fattura di vendita_2600590_20261118_123338 RIF. TERMOSTATO REGOLABILE RANGE 50-280° FASE 1 Ø BULBO mm 3 BULBO mm 170.pdf",
@@ -10784,6 +10840,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Fattura di vendita_2600555_20261029_105841 RIF. DETERGENTE E PLEXIGLASS Basato su Consegne 260942..pdf"
             },
             {
+              "nome": "TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Fattura di vendita_2600623_20261216_091234 RIF. Basato su Consegne 260996. 261061..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gtzu9naf3feey2thylmgs/TAVERNA-DEL-BUONGUSTAIO-DI-LIMONGI-EGIDIO-Fattura-di-vendita_2600623_20261216_091234-RIF.-Basato-su-Consegne-260996.-261061..pdf?rlkey=j8betc70bksvoq0nl5qk59t61&dl=0?raw=1",
+              "dimensione_kb": 63,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/TAVERNA DEL BUONGUSTAIO DI LIMONGI EGIDIO Fattura di vendita_2600623_20261216_091234 RIF. Basato su Consegne 260996. 261061..pdf"
+            },
+            {
               "nome": "TAVERNA ROVITA di GAMBARDELLA MARIASTELLA & C. SNC Fattura di vendita_2600300_20260722_120533 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260292. Ba.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10936,6 +11000,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ULV SRL Fattura di vendita_2600271_20260705_212952 RIF. ASSISTENZA SU FORNO BECKERS FORS2 MATRICOLA 12017220249 ELIM.pdf"
             },
             {
+              "nome": "VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Fattura di vendita_2600627_20261216_172145 RIF. ASSISTENZA SU FORNO A GAS RATIONAL SCC WE 61G MATRICOLA G61SI17122633258.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gecrntmcuadwiit1n2wu0/VALLE-MERCURE-CARNI-di-FORASTIERO-GIUSEPPE-Fattura-di-vendita_2600627_20261216_172145-RIF.-ASSISTENZA-SU-FORNO-A-GAS-RATIONAL-SCC-WE-61G-MATRICOLA-G61SI17122633258.pdf?rlkey=1lceswveer65hvqd8fc9anj6c&dl=0?raw=1",
+              "dimensione_kb": 65,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Fattura di vendita_2600627_20261216_172145 RIF. ASSISTENZA SU FORNO A GAS RATIONAL SCC WE 61G MATRICOLA G61SI17122633258.pdf"
+            },
+            {
               "nome": "VANITY COFFEE BAR di OLIVA NICOLINA Fattura di vendita_2600166_20260605_110412 RIF. DETERGENTE LAVABAR Basato su Ordini cliente 260187..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10966,6 +11038,14 @@
               "link": "https://www.dropbox.com/scl/fi/tuq2ijy262sbnyczwjipg/VDP-GROUP-S.R.L.-Fattura-di-vendita_2600481_20260919_122112-RIF.-GUARNIZIONE-PORTA-SCC-CM-61-DAL-042004-Basato-su-Ordini-cliente-260465..pdf?rlkey=j07csfcxbu5at1zkzpvmx4jno&dl=0?raw=1",
               "dimensione_kb": 60,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/VDP GROUP S.R.L. Fattura di vendita_2600481_20260919_122112 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004 Basato su Ordini cliente 260465..pdf"
+            },
+            {
+              "nome": "VDP GROUP S.R.L. Fattura di vendita_2600626_20261216_133957 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/81wbga2x12mgf9bm1hqp1/VDP-GROUP-S.R.L.-Fattura-di-vendita_2600626_20261216_133957-RIF.-Pastiglia-detergente-Active-Green-per-iCombi-Pro-e-iCombi-Classic-pz-150-CONF..pdf?rlkey=0c1w1tm4knfc8zyb50yyvrq0h&dl=0?raw=1",
+              "dimensione_kb": 60,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/VDP GROUP S.R.L. Fattura di vendita_2600626_20261216_133957 RIF. Pastiglia detergente Active Green per iCombi Pro e iCombi Classic pz 150 (CONF..pdf"
             },
             {
               "nome": "VE.RO SRLS Fattura di vendita_2600202_20261026_085140 RIF. DETERGENTE PER FORNO MODULAR Basato su Consegne 260040..pdf",
@@ -11144,6 +11224,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZACCAGNINO RISTORAZIONE SRL A S.U Fattura di vendita_2600591_20261120_111557 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260565. Basato su.pdf"
             },
             {
+              "nome": "ZACCAGNINO RISTORAZIONE SRL A S.U Fattura di vendita_2600624_20261216_105719 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260566. Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2cevplu5ztbylwwt1p9kb/ZACCAGNINO-RISTORAZIONE-SRL-A-S.U-Fattura-di-vendita_2600624_20261216_105719-RIF.-DETERGENTE-COFFEE-CLEAN-900-gr-Basato-su-Ordini-cliente-260566.-Basato-su.pdf?rlkey=krmigc2bqm0y2sukoxrunq7nz&dl=0?raw=1",
+              "dimensione_kb": 59,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZACCAGNINO RISTORAZIONE SRL A S.U Fattura di vendita_2600624_20261216_105719 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260566. Basato su.pdf"
+            },
+            {
               "nome": "ZANI STEFANO Fattura di vendita_2600463_20260831_203815 RIF. GUIDE E GRIGLIA PER ARMADIO COLDLINE Basato su Ordini cliente 260288. Basato su.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -11160,7 +11248,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 577
+          "_totale_file": 584
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -14153,6 +14241,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Offerta di vendita_260550_20261114_095028.pdf"
             },
             {
+              "nome": "VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Offerta di vendita_260615_20261215_180629.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/vg0p1hse6sdqtmpsozvpd/VALLE-MERCURE-CARNI-di-FORASTIERO-GIUSEPPE-Offerta-di-vendita_260615_20261215_180629.pdf?rlkey=688tvoj6s76k1ti211kwmq4dq&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/VALLE MERCURE CARNI di FORASTIERO GIUSEPPE Offerta di vendita_260615_20261215_180629.pdf"
+            },
+            {
               "nome": "VAPOUR INTERNATIONAL D.O.O Offerta di vendita_260573_20261119_172444 RIF. ABBATTITORE MODI ACTIVE MOD.W3AG,CAP.3TEGLIE GN 23.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -14225,7 +14321,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 355
+          "_totale_file": 356
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -20871,6 +20967,22 @@
                 }
               ],
               "_totale_file": 4
+            },
+            {
+              "nome": "2026_12_16 MONKEY SRLS TOP INOX SU MISURA ACCIAIO T&D RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_16 MONKEY SRLS TOP INOX SU MISURA ACCIAIO T&D RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "ACCIAIO T&D OFFERTA 4875 DEL 03_12_2026.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/t41r39o7pobetytukj3bt/ACCIAIO-T-D-OFFERTA-4875-DEL-03_12_2026.pdf?rlkey=q645l6b38l6rkfhs7e9atywiq&dl=0?raw=1",
+                  "dimensione_kb": 676,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_16 MONKEY SRLS TOP INOX SU MISURA ACCIAIO T&D RISORSE/ACCIAIO T&D OFFERTA 4875 DEL 03_12_2026.pdf"
+                }
+              ],
+              "_totale_file": 1
             },
             {
               "nome": "2026_17_10 MACELLERIA COSENTINO GUIDOVIA GIMAR",
@@ -39191,7 +39303,7 @@
                           "nome": "tritacarne-32TN.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/whw06aqpd3cwgu27tyd9h/tritacarne-32TN.pdf?rlkey=9qfgxtbl88z9w6s77qzj2hfid&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 231,
                           "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/Fino al 2025_12_31 ARCHIVIO OFFERTE/ARCHIVIO OFFERTE CLIENTI AL 2021/MICELI LUIGI/tritacarne-32TN.pdf"
                         }
@@ -66856,7 +66968,7 @@
                       "nome": "EVO900 CUCINA 6 FUOCHI Top_392033_Italian.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/44weutkzuye517md71p0o/EVO900-CUCINA-6-FUOCHI-Top_392033_Italian.pdf?rlkey=dqblh4djldrpkqyxdltzcmzim&dl=0?raw=1",
                       "dimensione_kb": 231,
                       "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/Fino al 2025_12_31 ARCHIVIO OFFERTE/ORIENTE COTTURA + LAVASTOVIGLIE/EVO900 CUCINA 6 FUOCHI Top_392033_Italian.pdf"
                     },
@@ -77029,7 +77141,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5971
+          "_totale_file": 5972
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -78339,14 +78451,6 @@
               "link": "https://www.dropbox.com/scl/fi/vxwvkix9g3ql97ayijv6g/G.E.-F.LLI-FIORETTI-SRL-Ordine-cliente_260596_20261207_113337-RIF.-Basato-su-Offerte-di-vendita-260603..pdf?rlkey=9ujho1ne6ffd5rwf9g86fj9a3&dl=0?raw=1",
               "dimensione_kb": 90,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/G.E. F.LLI FIORETTI SRL Ordine cliente_260596_20261207_113337 RIF. Basato su Offerte di vendita 260603..pdf"
-            },
-            {
-              "nome": "G.E. F.LLI FIORETTI SRL Ordine cliente_260597_20261210_093839 RIF. Basato su Offerte di vendita 260602..pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/v0m1593debtjr4quszmu2/G.E.-F.LLI-FIORETTI-SRL-Ordine-cliente_260597_20261210_093839-RIF.-Basato-su-Offerte-di-vendita-260602..pdf?rlkey=vlx2go4g5ibmqm3d14ffw2euv&dl=0?raw=1",
-              "dimensione_kb": 78,
-              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/G.E. F.LLI FIORETTI SRL Ordine cliente_260597_20261210_093839 RIF. Basato su Offerte di vendita 260602..pdf"
             },
             {
               "nome": "GALLO LUIGI Ordine cliente_260581_20261201_130530 RIF. PERGEL.pdf",
@@ -79709,12 +79813,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NATALE SALVATORE Ordine cliente_260375_20260810_103613.pdf"
             },
             {
-              "nome": "NERA SRL Ordine cliente_260080_20261214_103737 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf",
+              "nome": "NERA SRL Ordine cliente_260080_20261215_174032 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/pq0acmsmod0m0rxytsx35/NERA-SRL-Ordine-cliente_260080_20261214_103737-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto.pdf?rlkey=glsffo8fqvdpruiep4vak0rly&dl=0?raw=1",
+              "link": "https://www.dropbox.com/scl/fi/tona8fs1vt26es84qvn4p/NERA-SRL-Ordine-cliente_260080_20261215_174032-RIF.-ATTREZZATURE-PROFESSIONALI-Riferimento-Bozza-Progetto.pdf?rlkey=3bcm1z00q5yr88er43tj16gm5&dl=0?raw=1",
               "dimensione_kb": 69,
-              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NERA SRL Ordine cliente_260080_20261214_103737 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf"
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/NERA SRL Ordine cliente_260080_20261215_174032 RIF. ATTREZZATURE PROFESSIONALI Riferimento Bozza Progetto.pdf"
             },
             {
               "nome": "NERA SRL Ordine cliente_260163_20260521_174924 RIF. ASSISTENZA SU LAVASTOVIGLIE KRUPPS EL51 MATRICOLA 202360385.pdf",
@@ -80797,7 +80901,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 470
+          "_totale_file": 469
         }
       ],
       "file": [
