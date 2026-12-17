@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-17T10:01:41Z",
-  "totale_file": 29291,
+  "generato": "2026-12-17T11:10:01Z",
+  "totale_file": 29296,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -254857,7 +254857,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2514,
+      "totale_file": 2519,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -276173,6 +276173,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ARISTARCO Dettaglio bonifico istantaneo DEL 16_04_2026.pdf"
             },
             {
+              "nome": "ARISTARCO Dettaglio bonifico istantaneo DEL 16_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/w6c5ifvketna05lmcxstl/ARISTARCO-Dettaglio-bonifico-istantaneo-DEL-16_12_2026.pdf?rlkey=fsjiltj9w0a4i54kpupog2cs5&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ARISTARCO Dettaglio bonifico istantaneo DEL 16_12_2026.pdf"
+            },
+            {
               "nome": "ARISTARCO Dettaglio bonifico istantaneo DEL 17_07_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -276251,6 +276259,14 @@
               "link": "https://www.dropbox.com/scl/fi/fd0kuy7sb5dt28871uf7q/ATA-Dettaglio-bonifico-istantaneo-DEL-13_10_2026.pdf?rlkey=rc6y4dbrls1ub7sw7sjl9w0b8&dl=0?raw=1",
               "dimensione_kb": 108,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ATA Dettaglio bonifico istantaneo DEL 13_10_2026.pdf"
+            },
+            {
+              "nome": "ATA Dettaglio bonifico istantaneo DEL 14_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ivot7aa90dvqezmhbbm90/ATA-Dettaglio-bonifico-istantaneo-DEL-14_12_2026.pdf?rlkey=2lt6e4gvcdfn52t15cl0jdaxf&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ATA Dettaglio bonifico istantaneo DEL 14_12_2026.pdf"
             },
             {
               "nome": "AUTOTRASPORTI GANGALE disposizioni-online DEL 09_09_2026.pdf",
@@ -276517,6 +276533,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/COSENTINO ANTONELLA Dettaglio bonifico istantaneo DEL 8_01_2026.pdf"
             },
             {
+              "nome": "CUPPONE Dettaglio bonifico istantaneo DEL 14_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/uzsn96jw3xkm0dk8okvgz/CUPPONE-Dettaglio-bonifico-istantaneo-DEL-14_12_2026.pdf?rlkey=s8po0h46ufmi15nuwijn1mkdm&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/CUPPONE Dettaglio bonifico istantaneo DEL 14_12_2026.pdf"
+            },
+            {
               "nome": "CUPPONE Dettaglio bonifico istantaneo DEL 20_04_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -276619,6 +276643,14 @@
               "link": "https://www.dropbox.com/scl/fi/5pp0vaj12d6i87lv9o82r/FAC-Dettaglio-bonifico-istantaneo-DEL-8_07_2026.pdf?rlkey=2r93svlkbang7fu9xccrlsddn&dl=0?raw=1",
               "dimensione_kb": 108,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/FAC Dettaglio bonifico istantaneo DEL 8_07_2026.pdf"
+            },
+            {
+              "nome": "FAMA Dettaglio bonifico istantaneo DEL 14_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/7593m3h6ii08olc00rqwk/FAMA-Dettaglio-bonifico-istantaneo-DEL-14_12_2026.pdf?rlkey=3m4kjyrqeca9aftsl7rx5lhoq&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/FAMA Dettaglio bonifico istantaneo DEL 14_12_2026.pdf"
             },
             {
               "nome": "FAMA INDUSTRIE SRL Dettaglio bonifico istantaneo DEL 04_05_2026.pdf",
@@ -277347,9 +277379,17 @@
               "link": "https://www.dropbox.com/scl/fi/maq6xhcnjsfhqt00cwb4o/ZANUSSI-Dettaglio-bonifico-istantaneo-DEL-05_08_2026.pdf?rlkey=sib1aw8zz5vf4iqi1qrp2n4cs&dl=0?raw=1",
               "dimensione_kb": 108,
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZANUSSI Dettaglio bonifico istantaneo DEL 05_08_2026.pdf"
+            },
+            {
+              "nome": "ZINCO GROUP Dettaglio bonifico istantaneo DEL 15_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/90k5jml0soztjvkd37y10/ZINCO-GROUP-Dettaglio-bonifico-istantaneo-DEL-15_12_2026.pdf?rlkey=2gny5wyivzzcpn2hss316k2md&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZINCO GROUP Dettaglio bonifico istantaneo DEL 15_12_2026.pdf"
             }
           ],
-          "_totale_file": 2405
+          "_totale_file": 2410
         }
       ],
       "file": []
