@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-17T11:25:39Z",
-  "totale_file": 29296,
+  "generato": "2026-12-18T01:47:01Z",
+  "totale_file": 29310,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85529,7 +85529,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8051,
+      "totale_file": 8065,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -97955,6 +97955,38 @@
                     }
                   ],
                   "_totale_file": 2
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_17",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/SITUAZIONE CONTABILE AL 2026_12_17",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2500730 DEL 2025_10_24 (COPIA DI CORTESIA).pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/g6us0v8199arhqi52oeh7/FATTURA-2500730-DEL-2025_10_24-COPIA-DI-CORTESIA.pdf?rlkey=bfa9s6yczwg64f9l1byzrj2lh&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/SITUAZIONE CONTABILE AL 2026_12_17/FATTURA 2500730 DEL 2025_10_24 (COPIA DI CORTESIA).pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600630 DEL 2026_12_17.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/0z8wavq3pnknc0kc47j06/FATTURA-2600630-DEL-2026_12_17.pdf?rlkey=jrkgvthga7dbeop75fcco40mb&dl=0?raw=1",
+                      "dimensione_kb": 63,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/SITUAZIONE CONTABILE AL 2026_12_17/FATTURA 2600630 DEL 2026_12_17.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE CO52481.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/y97tmqliozb4tl137wllp/SITUAZIONE-CONTABILE-CO52481.pdf?rlkey=hxoa9kqw5h6fdipzyv3wn3m2h&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/SITUAZIONE CONTABILE AL 2026_12_17/SITUAZIONE CONTABILE CO52481.pdf"
+                    }
+                  ],
+                  "_totale_file": 3
                 }
               ],
               "file": [
@@ -98085,9 +98117,17 @@
                   "link": "https://www.dropbox.com/scl/fi/538um6ltqknfwug4vsux8/Fattura-di-vendita_2400892_20250114_153839.pdf?rlkey=wfel9y2xq51j1xrlghisjzs90&dl=0?raw=1",
                   "dimensione_kb": 66,
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/Fattura di vendita_2400892_20250114_153839.pdf"
+                },
+                {
+                  "nome": "_CLIENTE CO52481 LANIFICIO MANGO CAOS SRL.txt",
+                  "tipo": "Testo",
+                  "icona": "📃",
+                  "link": "https://www.dropbox.com/scl/fi/v401ovr2zpqkbftwrwrkn/_CLIENTE-CO52481-LANIFICIO-MANGO-CAOS-SRL.txt?rlkey=k77e1vfmidvhs7mhc28gy5unx&dl=0?raw=1",
+                  "dimensione_kb": 0,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAGONEGRO/LANIFICIO MANGO CAOS SRL/_CLIENTE CO52481 LANIFICIO MANGO CAOS SRL.txt"
                 }
               ],
-              "_totale_file": 39
+              "_totale_file": 43
             },
             {
               "nome": "MIDIHOTEL",
@@ -98719,7 +98759,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 234
+          "_totale_file": 238
         },
         {
           "nome": "LAINO",
@@ -110213,9 +110253,17 @@
                           "link": "https://www.dropbox.com/scl/fi/i58f5ip0v6dblv5j8fdmi/FORNO-A-CONVEZIONE-FEDL10NEMIDVH20-MATRICOLA-201931804G-DATI-MACCHINA.jpg?rlkey=mn9k9wwcukf3rsjbop9l2n0ov&dl=0?raw=1",
                           "dimensione_kb": 126,
                           "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/MARIZIOSA PASTICCERIA LISTA/MARIZIOSA AREA TECNICA/FORNO A CONVEZIONE FEDL10NEMIDVH20 MATRICOLA 201931804G/FORNO A CONVEZIONE FEDL10NEMIDVH20 MATRICOLA 201931804G DATI MACCHINA.jpg"
+                        },
+                        {
+                          "nome": "FORNO A CONVEZIONE FEDL10NEMIDVH20 MATRICOLA 201931804G FOTO GANCIO.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/44q9xjblsbb57nlptyo7c/FORNO-A-CONVEZIONE-FEDL10NEMIDVH20-MATRICOLA-201931804G-FOTO-GANCIO.jpg?rlkey=ca0e1zf3h7ntz8djmzzchtotl&dl=0?raw=1",
+                          "dimensione_kb": 105,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/MARIZIOSA PASTICCERIA LISTA/MARIZIOSA AREA TECNICA/FORNO A CONVEZIONE FEDL10NEMIDVH20 MATRICOLA 201931804G/FORNO A CONVEZIONE FEDL10NEMIDVH20 MATRICOLA 201931804G FOTO GANCIO.jpg"
                         }
                       ],
-                      "_totale_file": 1
+                      "_totale_file": 2
                     },
                     {
                       "nome": "LAVASTOVIGLIE KUPPS MARIZIOSA",
@@ -110243,7 +110291,7 @@
                     }
                   ],
                   "file": [],
-                  "_totale_file": 3
+                  "_totale_file": 4
                 }
               ],
               "file": [
@@ -110400,7 +110448,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/MARIZIOSA PASTICCERIA LISTA/PASTICCERIA LISTA Ordine cliente_220148_20220322_175844.pdf"
                 }
               ],
-              "_totale_file": 22
+              "_totale_file": 23
             },
             {
               "nome": "MARUCA",
@@ -116373,7 +116421,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1408
+          "_totale_file": 1409
         },
         {
           "nome": "LAVELLO",
@@ -150389,6 +150437,62 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA",
                   "cartelle": [
                     {
+                      "nome": "FORNO TECNODOM MODELLO FEM04NEGNV",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "FEX04NEGNV - LISTA RICAMBI COMMERCIALE.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/mitgqlp9m0eppxc3h8mx0/FEX04NEGNV-LISTA-RICAMBI-COMMERCIALE.pdf?rlkey=igrs6gyauimmfi7mhyc5etlc9&dl=0?raw=1",
+                          "dimensione_kb": 692,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/FEX04NEGNV - LISTA RICAMBI COMMERCIALE.pdf"
+                        },
+                        {
+                          "nome": "FORNO TECNODOM MODELLO FEM04NEGNV DATI MACCHINA.jpeg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/a1hblee1thx2rcs1vjnn2/FORNO-TECNODOM-MODELLO-FEM04NEGNV-DATI-MACCHINA.jpeg?rlkey=la041qp0g12jepp7a47i1xzbl&dl=0?raw=1",
+                          "dimensione_kb": 111,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/FORNO TECNODOM MODELLO FEM04NEGNV DATI MACCHINA.jpeg"
+                        },
+                        {
+                          "nome": "FORNO TECNODOM MODELLO FEM04NEGNV FOTO RICAMBIO 2.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/odi10lrvlcasrco3pownm/FORNO-TECNODOM-MODELLO-FEM04NEGNV-FOTO-RICAMBIO-2.jpg?rlkey=s9iyhhfqu2akom7mgixs1y4sp&dl=0?raw=1",
+                          "dimensione_kb": 136,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/FORNO TECNODOM MODELLO FEM04NEGNV FOTO RICAMBIO 2.jpg"
+                        },
+                        {
+                          "nome": "FORNO TECNODOM MODELLO FEM04NEGNV FOTO RICAMBIO.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/msfpdfdw8933xxud533ej/FORNO-TECNODOM-MODELLO-FEM04NEGNV-FOTO-RICAMBIO.jpg?rlkey=w8jn24x8pg6scn2b590b8ulyc&dl=0?raw=1",
+                          "dimensione_kb": 87,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/FORNO TECNODOM MODELLO FEM04NEGNV FOTO RICAMBIO.jpg"
+                        },
+                        {
+                          "nome": "Manuale_Forno_NERONE-MID_IT_v04-CE.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/fadt2ze6g2kena4dealwn/Manuale_Forno_NERONE-MID_IT_v04-CE.pdf?rlkey=mbrz8ieyc8z5otdgo2szjyrjo&dl=0?raw=1",
+                          "dimensione_kb": 7284,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/Manuale_Forno_NERONE-MID_IT_v04-CE.pdf"
+                        },
+                        {
+                          "nome": "TECNODOM FORNO FEM04NEGNDX ESPLOSO RICAMBI.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/923qqlmrtgulubhzglaer/TECNODOM-FORNO-FEM04NEGNDX-ESPLOSO-RICAMBI.pdf?rlkey=n43srga6pl6xkeitbryi13pqd&dl=0?raw=1",
+                          "dimensione_kb": 637,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/FORNO TECNODOM MODELLO FEM04NEGNV/TECNODOM FORNO FEM04NEGNDX ESPLOSO RICAMBI.pdf"
+                        }
+                      ],
+                      "_totale_file": 6
+                    },
+                    {
                       "nome": "LAVASTOVIGLIA A CAPPOTTA ARISTARCO MOD. PEG 50.42 DD MATRICOLA 63720271",
                       "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/LAVASTOVIGLIA A CAPPOTTA ARISTARCO MOD. PEG 50.42 DD MATRICOLA 63720271",
                       "cartelle": [],
@@ -150445,8 +150549,33 @@
                       "_totale_file": 4
                     }
                   ],
-                  "file": [],
-                  "_totale_file": 5
+                  "file": [
+                    {
+                      "nome": "ARAMDIO DANCAR DATI MACCHINA.jpg",
+                      "tipo": "Immagine",
+                      "icona": "🖼️",
+                      "link": "https://www.dropbox.com/scl/fi/rnu595lquc4ls3c0p8kel/ARAMDIO-DANCAR-DATI-MACCHINA.jpg?rlkey=c8x2oyzwi9leb1oxwlv5yaxix&dl=0?raw=1",
+                      "dimensione_kb": 261,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/ARAMDIO DANCAR DATI MACCHINA.jpg"
+                    },
+                    {
+                      "nome": "ARMADIO COLDLINE DATI MACCHINA.jpg",
+                      "tipo": "Immagine",
+                      "icona": "🖼️",
+                      "link": "https://www.dropbox.com/scl/fi/0xyjxvumw64qmnrnhf05c/ARMADIO-COLDLINE-DATI-MACCHINA.jpg?rlkey=4e9cfgwh0pwyfcmtvf032kqft&dl=0?raw=1",
+                      "dimensione_kb": 173,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/ARMADIO COLDLINE DATI MACCHINA.jpg"
+                    },
+                    {
+                      "nome": "ARMADIO POLARIS DATI MACCHINA.jpg",
+                      "tipo": "Immagine",
+                      "icona": "🖼️",
+                      "link": "https://www.dropbox.com/scl/fi/xrtcunwvb200rpe4nto0r/ARMADIO-POLARIS-DATI-MACCHINA.jpg?rlkey=zj7i9eq8kbe8d60qtisqcr1r9&dl=0?raw=1",
+                      "dimensione_kb": 164,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/AREA TECNICA BELLAVISTA/ARMADIO POLARIS DATI MACCHINA.jpg"
+                    }
+                  ],
+                  "_totale_file": 14
                 },
                 {
                   "nome": "SITUAZIONE CONTABILE AL 2026_11_12",
@@ -150523,11 +150652,11 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/_CLIENTE CO51719 BELLAVISTA.txt"
                 }
               ],
-              "_totale_file": 13
+              "_totale_file": 22
             }
           ],
           "file": [],
-          "_totale_file": 13
+          "_totale_file": 22
         },
         {
           "nome": "SANTA MARIA DEL CEDRO",
