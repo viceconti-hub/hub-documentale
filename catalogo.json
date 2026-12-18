@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-18T10:03:13Z",
-  "totale_file": 29324,
+  "generato": "2026-12-18T11:10:15Z",
+  "totale_file": 29325,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -255098,7 +255098,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2519,
+      "totale_file": 2520,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -277262,6 +277262,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/MORINI Dettaglio bonifico istantaneo DEL 01_12_2026.pdf"
             },
             {
+              "nome": "NERA SRL Dettaglio bonifico DEL 17_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/hwz2gwc0pedoinsllv14r/NERA-SRL-Dettaglio-bonifico-DEL-17_12_2026.pdf?rlkey=39e3akhkw0hbqdrls86cfpp57&dl=0?raw=1",
+              "dimensione_kb": 102,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/NERA SRL Dettaglio bonifico DEL 17_12_2026.pdf"
+            },
+            {
               "nome": "NTA SRL Dettaglio bonifico istantaneo DEL 05_08_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -277630,7 +277638,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZINCO GROUP Dettaglio bonifico istantaneo DEL 15_12_2026.pdf"
             }
           ],
-          "_totale_file": 2410
+          "_totale_file": 2411
         }
       ],
       "file": []
