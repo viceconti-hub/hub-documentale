@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-19T01:42:44Z",
-  "totale_file": 29328,
+  "generato": "2026-12-19T03:44:35Z",
+  "totale_file": 29331,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -165539,7 +165539,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4510,
+      "totale_file": 4513,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -172863,7 +172863,7 @@
                   "nome": "COMENDA ESPLOSO BC 3E RCD RIF. PIZZA Sì.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/p81pjgurgb2ke9zg8vk28/COMENDA-ESPLOSO-BC-3E-RCD-RIF.-PIZZA-S.pdf?rlkey=1jgmpf2kojpvfj7a1ii1n207o&dl=0?raw=1",
                   "dimensione_kb": 2169,
                   "path": "/HUB DOCUMENTALE/FORNITORI/COMENDA/COMENDA AREA TECNICA/COMENDA ESPLOSO BC 3E RCD RIF. PIZZA Sì.pdf"
                 },
@@ -203592,6 +203592,30 @@
                   "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/Ambrogio Sanelli - Listino 2021-B EMAIL DEL 19_10_2021.xlsx"
                 },
                 {
+                  "nome": "Ambrogio Sanelli - Listino 2023.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/tikf52jnhn0gdqe230d9e/Ambrogio-Sanelli-Listino-2023.pdf?rlkey=8wz2n9k2i7xkpx21f2a7f1gik&dl=0?raw=1",
+                  "dimensione_kb": 1238,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/Ambrogio Sanelli - Listino 2023.pdf"
+                },
+                {
+                  "nome": "Ambrogio Sanelli - Listino 2024.xlsx",
+                  "tipo": "Excel",
+                  "icona": "📊",
+                  "link": "https://www.dropbox.com/scl/fi/6e1tqn5mtafkgqe7b6c2w/Ambrogio-Sanelli-Listino-2024.xlsx?rlkey=pvufvftcgxa3uht9hbcuofmuy&dl=0?raw=1",
+                  "dimensione_kb": 71,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/Ambrogio Sanelli - Listino 2024.xlsx"
+                },
+                {
+                  "nome": "Ambrogio-Sanelli-Catalogo-2024.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/44tbapjj8hkzcwua4mths/Ambrogio-Sanelli-Catalogo-2024.pdf?rlkey=nr0v0picb52r7t2fv3hbhwvys&dl=0?raw=1",
+                  "dimensione_kb": 20151,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/Ambrogio-Sanelli-Catalogo-2024.pdf"
+                },
+                {
                   "nome": "Ambrogio_Sanelli_Listino_2021_B.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
@@ -203670,35 +203694,43 @@
                   "link": "https://www.dropbox.com/scl/fi/0liecs9fqt0hpzv28foek/SANELLI-CATALOGO-MARZO-2022.pdf?rlkey=piqbjrr4z01du7efwb9kfogfm&dl=0?raw=1",
                   "dimensione_kb": 9974,
                   "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/SANELLI CATALOGO MARZO 2022.pdf"
+                },
+                {
+                  "nome": "SANELLI Novita-2024.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/l3rxgdipra2klt03f9xnp/SANELLI-Novita-2024.pdf?rlkey=wf9igxzm9iuj0nluwkqc8kavu&dl=0?raw=1",
+                  "dimensione_kb": 1861,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/ARCHIVIO/SANELLI Novita-2024.pdf"
                 }
               ],
-              "_totale_file": 11
+              "_totale_file": 15
             }
           ],
           "file": [
             {
-              "nome": "Ambrogio Sanelli - Listino 2023.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/tikf52jnhn0gdqe230d9e/Ambrogio-Sanelli-Listino-2023.pdf?rlkey=8wz2n9k2i7xkpx21f2a7f1gik&dl=0?raw=1",
-              "dimensione_kb": 1238,
-              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/Ambrogio Sanelli - Listino 2023.pdf"
-            },
-            {
-              "nome": "Ambrogio Sanelli - Listino 2024.xlsx",
+              "nome": "100.Ambrogio Sanelli - Listino 2026.xlsx",
               "tipo": "Excel",
               "icona": "📊",
-              "link": "https://www.dropbox.com/scl/fi/6e1tqn5mtafkgqe7b6c2w/Ambrogio-Sanelli-Listino-2024.xlsx?rlkey=pvufvftcgxa3uht9hbcuofmuy&dl=0?raw=1",
-              "dimensione_kb": 71,
-              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/Ambrogio Sanelli - Listino 2024.xlsx"
+              "link": "https://www.dropbox.com/scl/fi/g0qa2c85wncw5lojtn19s/100.Ambrogio-Sanelli-Listino-2026.xlsx?rlkey=lh51h415mv3maquyp2scmy7z4&dl=0?raw=1",
+              "dimensione_kb": 79,
+              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/100.Ambrogio Sanelli - Listino 2026.xlsx"
             },
             {
-              "nome": "Ambrogio-Sanelli-Catalogo-2024.pdf",
+              "nome": "100.Ambrogio-Sanelli-Catalogo-2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/44tbapjj8hkzcwua4mths/Ambrogio-Sanelli-Catalogo-2024.pdf?rlkey=nr0v0picb52r7t2fv3hbhwvys&dl=0?raw=1",
-              "dimensione_kb": 20151,
-              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/Ambrogio-Sanelli-Catalogo-2024.pdf"
+              "link": "https://www.dropbox.com/scl/fi/k4sol2lue4zufyrcqw9wk/100.Ambrogio-Sanelli-Catalogo-2026.pdf?rlkey=ibkx6i4g9d4gie3alnmtpsf21&dl=0?raw=1",
+              "dimensione_kb": 19724,
+              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/100.Ambrogio-Sanelli-Catalogo-2026.pdf"
+            },
+            {
+              "nome": "100.Naniwa-Catalogo-v4-1.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/hfncp4m1q7153hvj78kg7/100.Naniwa-Catalogo-v4-1.pdf?rlkey=y07xymv2lhfllxy5wex2m9x0m&dl=0?raw=1",
+              "dimensione_kb": 1780,
+              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/100.Naniwa-Catalogo-v4-1.pdf"
             },
             {
               "nome": "SANELLI CONDIZIONI DI VENDITA email 12_02_2024.pdf",
@@ -203707,17 +203739,9 @@
               "link": "https://www.dropbox.com/scl/fi/eesycn9bhirpyny0egb4w/SANELLI-CONDIZIONI-DI-VENDITA-email-12_02_2024.pdf?rlkey=wln6isgcb1s3yxbh4dythpumn&dl=0?raw=1",
               "dimensione_kb": 424,
               "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/SANELLI CONDIZIONI DI VENDITA email 12_02_2024.pdf"
-            },
-            {
-              "nome": "SANELLI Novita-2024.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/l3rxgdipra2klt03f9xnp/SANELLI-Novita-2024.pdf?rlkey=wf9igxzm9iuj0nluwkqc8kavu&dl=0?raw=1",
-              "dimensione_kb": 1861,
-              "path": "/HUB DOCUMENTALE/FORNITORI/SANELLI AMBROGIO/SANELLI Novita-2024.pdf"
             }
           ],
-          "_totale_file": 16
+          "_totale_file": 19
         },
         {
           "nome": "SATRIANO SRL",
