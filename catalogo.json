@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-19T09:39:57Z",
-  "totale_file": 29341,
+  "generato": "2026-12-19T10:45:11Z",
+  "totale_file": 29342,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -255234,7 +255234,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2520,
+      "totale_file": 2521,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -276670,6 +276670,14 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/BCC Dettaglio bonifico (2) DEL 30_10_2026.pdf"
             },
             {
+              "nome": "BCC Dettaglio bonifico istantaneo DEL 18_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/68u0ofjhiuvywj0enbahq/BCC-Dettaglio-bonifico-istantaneo-DEL-18_12_2026.pdf?rlkey=a7a78a4v3dx1z3e4bq8fpjgwf&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/BCC Dettaglio bonifico istantaneo DEL 18_12_2026.pdf"
+            },
+            {
               "nome": "BRT Dettaglio bonifico istantaneo DEL 04_09_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -277774,7 +277782,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZINCO GROUP Dettaglio bonifico istantaneo DEL 15_12_2026.pdf"
             }
           ],
-          "_totale_file": 2411
+          "_totale_file": 2412
         }
       ],
       "file": []
