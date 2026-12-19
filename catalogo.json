@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-19T03:44:35Z",
-  "totale_file": 29331,
+  "generato": "2026-12-19T07:28:42Z",
+  "totale_file": 29341,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8233,
+      "totale_file": 8243,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -1360,6 +1360,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/CITY IPER SCALEA s.r.l. Consegna_260817_20260910_103952 RIF. FLESSIBILE E PERGEL Basato su Ordini cliente 260446..pdf"
             },
             {
+              "nome": "CITY IPER SCALEA s.r.l. Consegna_261072_20261218_124300 RIF. RICAMBI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/g8tsftjurclh6pmvws813/CITY-IPER-SCALEA-s.r.l.-Consegna_261072_20261218_124300-RIF.-RICAMBI.pdf?rlkey=3dbp7ff6vp7vy0267jzyrcgpz&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/CITY IPER SCALEA s.r.l. Consegna_261072_20261218_124300 RIF. RICAMBI.pdf"
+            },
+            {
               "nome": "CITYBAR di MICELI A. & DI LASCIO V. SNC Consegna_260303_20260528_155930.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -1566,6 +1574,22 @@
               "link": "https://www.dropbox.com/scl/fi/65s6qnh6ji8os3gpdccxb/DA-SPECIFICARE-Consegna_261059_20261215_171728-RIF.-COLTELLI-Basato-su-Ordini-cliente-260613..pdf?rlkey=b2kw39cx9teqylg3kuf48on0g&dl=0?raw=1",
               "dimensione_kb": 52,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261059_20261215_171728 RIF. COLTELLI Basato su Ordini cliente 260613..pdf"
+            },
+            {
+              "nome": "DA SPECIFICARE Consegna_261070_20261218_112110 RIF. Basato su Ordini cliente 260624..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/wjxa1ufctgd4hrcey5uop/DA-SPECIFICARE-Consegna_261070_20261218_112110-RIF.-Basato-su-Ordini-cliente-260624..pdf?rlkey=d1wzw45btvg0pvtkb4zmfh8dp&dl=0?raw=1",
+              "dimensione_kb": 50,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261070_20261218_112110 RIF. Basato su Ordini cliente 260624..pdf"
+            },
+            {
+              "nome": "DA SPECIFICARE Consegna_261071_20261218_120653 RIF. CONTENITORI Basato su Ordini cliente 260625..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/498cljtkkj8wohb8ascvg/DA-SPECIFICARE-Consegna_261071_20261218_120653-RIF.-CONTENITORI-Basato-su-Ordini-cliente-260625..pdf?rlkey=lgiwqjtogj4c6p7w494cl0ihv&dl=0?raw=1",
+              "dimensione_kb": 51,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261071_20261218_120653 RIF. CONTENITORI Basato su Ordini cliente 260625..pdf"
             },
             {
               "nome": "DAMA srl Consegna_260299_20260527_091724 RIF. AFFETTATRICE SIRMAN MOD. TIZIANO 370 IN COMODATO.pdf",
@@ -2174,6 +2198,14 @@
               "link": "https://www.dropbox.com/scl/fi/36toti7js4o1j512oodqz/FORASTIERO-FRANCESCO-Consegna_261049_20261212_100417-RIF.-DETERGENTE-COFFEE-CLEAN-900-gr-Basato-su-Ordini-cliente-260603..pdf?rlkey=yupbsminju4it30awdvv0s2v9&dl=0?raw=1",
               "dimensione_kb": 52,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORASTIERO FRANCESCO Consegna_261049_20261212_100417 RIF. DETERGENTE COFFEE CLEAN 900 gr Basato su Ordini cliente 260603..pdf"
+            },
+            {
+              "nome": "FORASTIERO FRANCESCO Consegna_261069_20261218_110022 RIF. MAGNETE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/kk9cr5be8c4y5eju7i38p/FORASTIERO-FRANCESCO-Consegna_261069_20261218_110022-RIF.-MAGNETE.pdf?rlkey=utadmmyjjdsqd53l120ov8ehb&dl=0?raw=1",
+              "dimensione_kb": 49,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORASTIERO FRANCESCO Consegna_261069_20261218_110022 RIF. MAGNETE.pdf"
             },
             {
               "nome": "FRATTA ENZO Consegna_260656_20260801_130643 RIF. DETERGENTE LAVABICCHIERI Basato su Ordini cliente 260344..pdf",
@@ -3030,6 +3062,14 @@
               "link": "https://www.dropbox.com/scl/fi/v51y0m6dwq9dllj9zu5t4/HAPPY-MOMENTS-RESTAURANT-SERVICE-S.R.L.-Consegna_261043_20261210_174624-RIF.-ASSISTENZA-SU-CUOCIPASTA-MBM-GC992VT-MATRICOLA-0393411-CONSEGNA-BRUCIATORE.pdf?rlkey=fs2lw494avjavtv795xvb8als&dl=0?raw=1",
               "dimensione_kb": 68,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Consegna_261043_20261210_174624 RIF. ASSISTENZA SU CUOCIPASTA MBM GC992VT MATRICOLA 0393411 CONSEGNA BRUCIATORE.pdf"
+            },
+            {
+              "nome": "HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Consegna_261068_20261217_182536 RIF. RICAMBI COTTURA.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/hojqd8td16rhewvorrpzn/HAPPY-MOMENTS-RESTAURANT-SERVICE-S.R.L.-Consegna_261068_20261217_182536-RIF.-RICAMBI-COTTURA.pdf?rlkey=kyv4manqi8s49shhj72r612oi&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Consegna_261068_20261217_182536 RIF. RICAMBI COTTURA.pdf"
             },
             {
               "nome": "HOTEL BRUTIUM di CHIAPPETTA OLIVIO Consegna_260706_20260810_142506 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260378..pdf",
@@ -6592,7 +6632,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 822
+          "_totale_file": 827
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -6830,6 +6870,14 @@
               "link": "https://www.dropbox.com/scl/fi/yqck59xdclq57euybiim0/AGUA-LOCA-DI-D-IMPERIO-NICOLA-Fattura-di-vendita_2600499_20261008_161602-RIF.-DETERGENTE-LAVASTOVIGLIE-Basato-su-Ordini-cliente-260497.-Basato-su-Consegne.pdf?rlkey=58ra1jkdpyzbdrghdokc22xvp&dl=0?raw=1",
               "dimensione_kb": 62,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/AGUA LOCA DI D'IMPERIO NICOLA Fattura di vendita_2600499_20261008_161602 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260497. Basato su Consegne.pdf"
+            },
+            {
+              "nome": "AGUA LOCA DI D'IMPERIO NICOLA Fattura di vendita_2600633_20261218_131111 RIF. DETERGENTE Basato su Ordini cliente 260621. Basato su Consegne 261065..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/tk3v6vwhbqif29fs0rru3/AGUA-LOCA-DI-D-IMPERIO-NICOLA-Fattura-di-vendita_2600633_20261218_131111-RIF.-DETERGENTE-Basato-su-Ordini-cliente-260621.-Basato-su-Consegne-261065..pdf?rlkey=8dnefm411mduj0tdls93d6joa&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/AGUA LOCA DI D'IMPERIO NICOLA Fattura di vendita_2600633_20261218_131111 RIF. DETERGENTE Basato su Ordini cliente 260621. Basato su Consegne 261065..pdf"
             },
             {
               "nome": "ALICE SRLS Fattura di vendita_2500880_20260906_205749 RIF. Rif. Accordo Quadro di messa a disposizione beni, spazi e servizi – Anno 2025 –.pdf",
@@ -7472,6 +7520,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CITY IPER SCALEA s.r.l. Fattura di vendita_2600472_20260910_104200 RIF. FLESSIBILE E PERGEL Basato su Ordini cliente 260446. Basato su Consegne 260817..pdf"
             },
             {
+              "nome": "CITY IPER SCALEA s.r.l. Fattura di vendita_2600632_20261218_124345 RIF. RICAMBI Basato su Consegne 261072..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2dybm5my7tr4lrgacfwm6/CITY-IPER-SCALEA-s.r.l.-Fattura-di-vendita_2600632_20261218_124345-RIF.-RICAMBI-Basato-su-Consegne-261072..pdf?rlkey=fsfbdc9p5t4ypval6aupgb3yt&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CITY IPER SCALEA s.r.l. Fattura di vendita_2600632_20261218_124345 RIF. RICAMBI Basato su Consegne 261072..pdf"
+            },
+            {
               "nome": "CITYBAR di MICELI A. & DI LASCIO V. SNC Fattura di vendita_2600108_20260528_160026 RIF. Basato su Consegne 260303..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -8054,6 +8110,14 @@
               "link": "https://www.dropbox.com/scl/fi/lp68c5kft1qjhhzo1mvfe/FALCONE-SRL-Fattura-di-vendita_2600320_20260725_111944-RIF.-ADDOLCITORE-MANUALE-12-lt.-CON-BY-PASS-PAGATO-IN-CONTANTI-Ba.pdf?rlkey=3ufcar6z5pg12gop5v6s37seu&dl=0?raw=1",
               "dimensione_kb": 67,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FALCONE SRL Fattura di vendita_2600320_20260725_111944 RIF. ADDOLCITORE MANUALE 12 lt. CON BY-PASS PAGATO IN CONTANTI Ba.pdf"
+            },
+            {
+              "nome": "FALCONE SRL Fattura di vendita_2600631_20261218_110530 RIF. PAGATO IN CONTANTI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3ylyeg0st8fy5z45ub240/FALCONE-SRL-Fattura-di-vendita_2600631_20261218_110530-RIF.-PAGATO-IN-CONTANTI.pdf?rlkey=9i61id6bkp6s1tok54ga43uqb&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FALCONE SRL Fattura di vendita_2600631_20261218_110530 RIF. PAGATO IN CONTANTI.pdf"
             },
             {
               "nome": "FCOMILANO S.R.L. Fattura di vendita_2600487_20260927_185839 RIF. ARMADIO LEVTRONIC 900 LT -20°+40°CINOX, 1PORTA, CAP. 60 TEGLIE 60X40, V240mf.pdf",
@@ -11288,7 +11352,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 586
+          "_totale_file": 589
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -78109,6 +78173,22 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260613_20261215_171715 RIF. COLTELLI.pdf"
             },
             {
+              "nome": "DA SPECIFICARE Ordine cliente_260624_20261218_112053 RIF. BERRETTO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/6snagsohptcotr2upl5vf/DA-SPECIFICARE-Ordine-cliente_260624_20261218_112053-RIF.-BERRETTO.pdf?rlkey=iz25r12v696e69hrn0bp0ph9d&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260624_20261218_112053 RIF. BERRETTO.pdf"
+            },
+            {
+              "nome": "DA SPECIFICARE Ordine cliente_260625_20261218_120621 RIF. CONTENITORI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/tzhwwqo2ld4d1qaecnwlp/DA-SPECIFICARE-Ordine-cliente_260625_20261218_120621-RIF.-CONTENITORI.pdf?rlkey=pv1wn1jwilns0nbhr5g8ykf4o&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260625_20261218_120621 RIF. CONTENITORI.pdf"
+            },
+            {
               "nome": "DE CRISTOFARO FRANCESCO Ordine cliente_260510_20261017_112357.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -80264,7 +80344,7 @@
               "nome": "Panificio D'IMPERIO snc Ordine cliente_260537_20261031_131958 RIF. OFFERTA SPECIALE Servizio Raclette 230V 900W.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": null,
+              "link": "https://www.dropbox.com/scl/fi/xs20tbrg4x0gxunu9tig0/Panificio-D-IMPERIO-snc-Ordine-cliente_260537_20261031_131958-RIF.-OFFERTA-SPECIALE-Servizio-Raclette-230V-900W.pdf?rlkey=ixjypvm3ug3jiqdh5ytme88a7&dl=0?raw=1",
               "dimensione_kb": 70,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/Panificio D'IMPERIO snc Ordine cliente_260537_20261031_131958 RIF. OFFERTA SPECIALE Servizio Raclette 230V 900W.pdf"
             },
@@ -80957,7 +81037,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 471
+          "_totale_file": 473
         }
       ],
       "file": [
