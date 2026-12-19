@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-18T11:25:17Z",
-  "totale_file": 29325,
+  "generato": "2026-12-19T01:42:44Z",
+  "totale_file": 29328,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85585,7 +85585,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8065,
+      "totale_file": 8068,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -145490,6 +145490,38 @@
                     }
                   ],
                   "_totale_file": 16
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_18",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600634 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/gfusfvf4rnr2ehbuvf1ui/FATTURA-2600634-DEL-2026_12_18.pdf?rlkey=m4b0wc3mnz3fvc703rfcrqrvu&dl=0?raw=1",
+                      "dimensione_kb": 65,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600634 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600635 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/qx2tw7323nw06f8y2ngp2/FATTURA-2600635-DEL-2026_12_18.pdf?rlkey=rxab1gm3fov6cl61va4ibswik&dl=0?raw=1",
+                      "dimensione_kb": 69,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600635 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C001064.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/4oj3e51hlkk68hcvy6igt/SITUAZIONE-CONTABILE-C001064.pdf?rlkey=hrawcqznufbbjmsfvpkbfy111&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/SITUAZIONE CONTABILE C001064.pdf"
+                    }
+                  ],
+                  "_totale_file": 3
                 }
               ],
               "file": [
@@ -145574,11 +145606,11 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/_CLIENTE C001064 SUPERMERCATO CRAI DI FORTE MARIA.txt"
                 }
               ],
-              "_totale_file": 26
+              "_totale_file": 29
             }
           ],
           "file": [],
-          "_totale_file": 281
+          "_totale_file": 284
         },
         {
           "nome": "SAN GREGORIO MAGNO",
