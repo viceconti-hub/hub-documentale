@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-19T11:00:17Z",
-  "totale_file": 29342,
+  "generato": "2026-12-20T01:44:10Z",
+  "totale_file": 29343,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85665,7 +85665,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8068,
+      "totale_file": 8069,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -146997,7 +146997,7 @@
                       "nome": "FA' TU inox plus_alt a offerta.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/qvab96bamikf2wcx6jwhb/FA-TU-inox-plus_alt-a-offerta.pdf?rlkey=yd1yw741gremzopaz266ejlfy&dl=0?raw=1",
+                      "link": null,
                       "dimensione_kb": 349,
                       "path": "/HUB DOCUMENTALE/CLIENTI/SAN NICOLA ARCELLA/FA TU/OFFERTA SCAFFALATURA INOX/FA' TU inox plus_alt a offerta.pdf"
                     },
@@ -150804,6 +150804,14 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/BELLAVISTA Fattura di vendita_2400091_20240306_135119.pdf"
                 },
                 {
+                  "nome": "BELLAVISTA ORDINE 260601 ORIGINALE.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/4dkckwmb640u5o38y874q/BELLAVISTA-ORDINE-260601-ORIGINALE.pdf?rlkey=pcm73fkqt3e0ls18qjzy6ludh&dl=0?raw=1",
+                  "dimensione_kb": 540,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/BELLAVISTA ORDINE 260601 ORIGINALE.pdf"
+                },
+                {
                   "nome": "WhatsApp Image 2023-12-07 at 13.48.14.jpeg",
                   "tipo": "Immagine",
                   "icona": "🖼️",
@@ -150820,11 +150828,11 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/SANTA DOMENICA TALAO/BELLAVISTA/_CLIENTE CO51719 BELLAVISTA.txt"
                 }
               ],
-              "_totale_file": 22
+              "_totale_file": 23
             }
           ],
           "file": [],
-          "_totale_file": 22
+          "_totale_file": 23
         },
         {
           "nome": "SANTA MARIA DEL CEDRO",
