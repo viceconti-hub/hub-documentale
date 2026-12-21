@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-21T01:45:14Z",
-  "totale_file": 29343,
+  "generato": "2026-12-21T03:51:09Z",
+  "totale_file": 29344,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -165627,7 +165627,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4513,
+      "totale_file": 4514,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -178655,6 +178655,14 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/COMPASS/COMPASS 1694943000.url"
             },
             {
+              "nome": "COMPASS TUTORIAL 20_11_2026.mp4",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/4cu780ll53l7yqc1pne63/COMPASS-TUTORIAL-20_11_2026.mp4?rlkey=zsldwokw4zotlikuo9wnco0v8&dl=0?raw=1",
+              "dimensione_kb": 1440876,
+              "path": "/HUB DOCUMENTALE/FORNITORI/COMPASS/COMPASS TUTORIAL 20_11_2026.mp4"
+            },
+            {
               "nome": "Chi Ha Heylight si vede.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -178775,7 +178783,7 @@
               "path": "/HUB DOCUMENTALE/FORNITORI/COMPASS/TABELLE TASSO AGEVOLATO 28000.pdf"
             }
           ],
-          "_totale_file": 638
+          "_totale_file": 639
         },
         {
           "nome": "CONTI",
