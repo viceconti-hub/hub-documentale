@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-22T07:43:50Z",
-  "totale_file": 29400,
+  "generato": "2026-12-22T10:02:10Z",
+  "totale_file": 29404,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -209819,7 +209819,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5448,
+      "totale_file": 5452,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -210322,6 +210322,14 @@
               "link": "https://www.dropbox.com/scl/fi/7qxzetqzykm0ki5dvz58t/COLDLINE-DDT-RIF.M-M.pdf?rlkey=v4itxt29mc7svvy54iktskeeh&dl=0?raw=1",
               "dimensione_kb": 107,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE DDT RIF.M&M.pdf"
+            },
+            {
+              "nome": "COLDLINE ENTRATA MERCI 017957.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/o78ulmmnwwaobsqs5fj63/COLDLINE-ENTRATA-MERCI-017957.pdf?rlkey=vuyynw5n306t84l9h8fmpz93g&dl=0?raw=1",
+              "dimensione_kb": 106,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE ENTRATA MERCI 017957.pdf"
             },
             {
               "nome": "COLDLINE srl Entrata merci da fornitore_260069_20260520_212112 RIF. Basato su Ordini cliente 260139. BONIFICO DEL 12_06_2026 Bas LO RUSSO GRIGLIE PLASTIFICATE COLDLINE.pdf",
@@ -211564,7 +211572,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 215
+          "_totale_file": 216
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
@@ -255408,6 +255416,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLD LINE srl Ordine dacquisto_260306_20261123_101308 RIF. COPPIA GUIDE E GRIGLIE PER TAVOLI COLDLINE.pdf"
             },
             {
+              "nome": "COLD LINE srl Ordine dacquisto_260347_20261221_104743 RIF. GALLO FORCELLO 2 s.r.l. Basato su Ordini cliente 260629..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3r5ahtmw9xuf1mkw3l9kc/COLD-LINE-srl-Ordine-dacquisto_260347_20261221_104743-RIF.-GALLO-FORCELLO-2-s.r.l.-Basato-su-Ordini-cliente-260629..pdf?rlkey=95ugoi32aqqh9koa8qjj6eb4q&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLD LINE srl Ordine dacquisto_260347_20261221_104743 RIF. GALLO FORCELLO 2 s.r.l. Basato su Ordini cliente 260629..pdf"
+            },
+            {
               "nome": "COLDLINE CONFERMA ORDINE 26-21827 RIF. ARTE DOLCIARIA - VENTOLE IN GARANZIA.PDF",
               "tipo": "PDF",
               "icona": "📄",
@@ -255422,6 +255438,14 @@
               "link": "https://www.dropbox.com/scl/fi/qx3sassa5oe4e5sp15a83/COLDLINE-CONFERMA-ORDINE-26-21961-RIF.-G.E.-F.LLI-FIORETTI-RSA-LAURIA.PDF?rlkey=b2mjbryummpozpsp5x248x7sf&dl=0?raw=1",
               "dimensione_kb": 100,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE CONFERMA ORDINE 26-21961 RIF. G.E. F.LLI FIORETTI - RSA LAURIA.PDF"
+            },
+            {
+              "nome": "COLDLINE CONFERMA ORDINE 26-22397 DEL 21_12_2026 RIF. GALLO FORCELLO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/nzin5fo9os1xygbrtk5dn/COLDLINE-CONFERMA-ORDINE-26-22397-DEL-21_12_2026-RIF.-GALLO-FORCELLO.pdf?rlkey=xkfh588t3mmycgx9v8lzety2a&dl=0?raw=1",
+              "dimensione_kb": 96,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/COLDLINE CONFERMA ORDINE 26-22397 DEL 21_12_2026 RIF. GALLO FORCELLO.pdf"
             },
             {
               "nome": "COLDLINE Conferma ordine n°26-19959 RIF. AI CARCONI.pdf",
@@ -255478,6 +255502,14 @@
               "link": "https://www.dropbox.com/scl/fi/182dbslptgwynbu5kesnc/CUPPONE-CONFERMA-ORDINE-1757-DEL-15_12_2026-RIF.-CORRADO-MICHELA.PDF?rlkey=4hjxrywp9aml8y1qcztl9oe8p&dl=0?raw=1",
               "dimensione_kb": 81,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/CUPPONE CONFERMA ORDINE 1757 DEL 15_12_2026 RIF. CORRADO MICHELA.PDF"
+            },
+            {
+              "nome": "CUSTOM SPA Ordine dacquisto_260202_20261221_111910 RIF. GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120).pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/3h7wyamplm65mwng5jmpz/CUSTOM-SPA-Ordine-dacquisto_260202_20261221_111910-RIF.-GRUPPO-STAMPANTE-SUPERIORE-FUJITSU-FILM-3000-X-MACH-5000-E-MACH-120.pdf?rlkey=yf742352yvl4po9ziqunximig&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/CUSTOM SPA Ordine dacquisto_260202_20261221_111910 RIF. GRUPPO STAMPANTE SUPERIORE FUJITSU FILM 3000 (X MACH 5000 E MACH 120).pdf"
             },
             {
               "nome": "DE LUCA SRL Ordine dacquisto_260322_20261202_125012 RIF. Basato su Ordini cliente 260579. 260580..pdf",
@@ -255728,7 +255760,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ZINCO CONFERMA ORDINE 188 DEL 16_12_2026 RIF. CAMPOLEROSE.PDF"
             }
           ],
-          "_totale_file": 3941
+          "_totale_file": 3944
         }
       ],
       "file": []
