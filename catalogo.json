@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-21T11:30:07Z",
-  "totale_file": 29344,
+  "generato": "2026-12-22T01:48:25Z",
+  "totale_file": 29357,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -85665,7 +85665,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8069,
+      "totale_file": 8082,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -104930,6 +104930,62 @@
                     }
                   ],
                   "_totale_file": 4
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_21",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600540 DEL 2026_10_21.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/s6jah20g9etlmpz3amxat/FATTURA-2600540-DEL-2026_10_21.pdf?rlkey=s14wa65xjfb4t8h78rsoovohf&dl=0?raw=1",
+                      "dimensione_kb": 61,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600540 DEL 2026_10_21.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600575 DEL 2026_10_31.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/jawvp7zbqiqix2ebg7u65/FATTURA-2600575-DEL-2026_10_31.pdf?rlkey=tax26jx48ntpfh68oq9j2d0qu&dl=0?raw=1",
+                      "dimensione_kb": 62,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600575 DEL 2026_10_31.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600595 DEL 2026_11_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/5zfzobipmqxbgtwa67kep/FATTURA-2600595-DEL-2026_11_30.pdf?rlkey=m2rvyv847m0wt5iqo12q9a7fi&dl=0?raw=1",
+                      "dimensione_kb": 62,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600595 DEL 2026_11_30.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600639 DEL 2026_12_21.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/r6xlkf2t17l3fu7vahz18/FATTURA-2600639-DEL-2026_12_21.pdf?rlkey=uior8rc10oueyy7sulywk1csc&dl=0?raw=1",
+                      "dimensione_kb": 66,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600639 DEL 2026_12_21.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600640 DEL 2026_12_21.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/jix4z31eh12gwo9i1bi7u/FATTURA-2600640-DEL-2026_12_21.pdf?rlkey=l24egxv7nyfeewe2zppe6y8h5&dl=0?raw=1",
+                      "dimensione_kb": 62,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600640 DEL 2026_12_21.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C001261.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/fh0g0npzf6i141qifnjuv/SITUAZIONE-CONTABILE-C001261.pdf?rlkey=dp2pr1mk35i2j5jcuy0mf9f3c&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/SITUAZIONE CONTABILE AL 2026_12_21/SITUAZIONE CONTABILE C001261.pdf"
+                    }
+                  ],
+                  "_totale_file": 6
                 }
               ],
               "file": [
@@ -105062,7 +105118,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/CARNI LIMONGI/_CLIENTE C001261 CARNI LIMONGI.txt"
                 }
               ],
-              "_totale_file": 75
+              "_totale_file": 81
             },
             {
               "nome": "CDI",
@@ -116557,7 +116613,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1409
+          "_totale_file": 1415
         },
         {
           "nome": "LAVELLO",
@@ -120098,7 +120154,7 @@
                       "nome": "IMG_20210421_145439.jpg",
                       "tipo": "Immagine",
                       "icona": "🖼️",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/i2koixkwetv844ydrihjm/IMG_20210421_145439.jpg?rlkey=usvejo36cijzqioews9jy1qpn&dl=0?raw=1",
                       "dimensione_kb": 1755,
                       "path": "/HUB DOCUMENTALE/CLIENTI/MARATEA/GERMAX/AREA TECNICA/IMG_20210421_145439.jpg"
                     },
@@ -133778,19 +133834,42 @@
                 }
               ],
               "_totale_file": 2
-            }
-          ],
-          "file": [
+            },
             {
-              "nome": "COLDLINE A50-1B.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/p839gmg9n983x2055jj5e/COLDLINE-A50-1B.pdf?rlkey=316sir3thcoac5svjlq1wm08s&dl=0?raw=1",
-              "dimensione_kb": 48,
-              "path": "/HUB DOCUMENTALE/CLIENTI/POTENZA/COLDLINE A50-1B.pdf"
+              "nome": "MULTISERVICE SUD",
+              "path": "/HUB DOCUMENTALE/CLIENTI/POTENZA/MULTISERVICE SUD",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "COLDLINE A50-1B.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/p839gmg9n983x2055jj5e/COLDLINE-A50-1B.pdf?rlkey=316sir3thcoac5svjlq1wm08s&dl=0?raw=1",
+                  "dimensione_kb": 48,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/POTENZA/MULTISERVICE SUD/COLDLINE A50-1B.pdf"
+                },
+                {
+                  "nome": "MULTISERVICE SUD COMUNICAZIONE CODICE UNIVOCO.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/jufjpbn91jrsi9yz61qak/MULTISERVICE-SUD-COMUNICAZIONE-CODICE-UNIVOCO.pdf?rlkey=dvgis67tfyum9vmpiwbg8ivv9&dl=0?raw=1",
+                  "dimensione_kb": 375,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/POTENZA/MULTISERVICE SUD/MULTISERVICE SUD COMUNICAZIONE CODICE UNIVOCO.pdf"
+                },
+                {
+                  "nome": "_CLIENTE CO53031 MULTISERVICE SUD.txt",
+                  "tipo": "Testo",
+                  "icona": "📃",
+                  "link": "https://www.dropbox.com/scl/fi/jga0ls58hgihtezuoryvo/_CLIENTE-CO53031-MULTISERVICE-SUD.txt?rlkey=2yo6gcpnobgr832m7j7arbnmi&dl=0?raw=1",
+                  "dimensione_kb": 0,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/POTENZA/MULTISERVICE SUD/_CLIENTE CO53031 MULTISERVICE SUD.txt"
+                }
+              ],
+              "_totale_file": 3
             }
           ],
-          "_totale_file": 3
+          "file": [],
+          "_totale_file": 5
         },
         {
           "nome": "PRAIA",
@@ -144318,6 +144397,328 @@
               "_totale_file": 33
             },
             {
+              "nome": "FORTE MARIA",
+              "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA",
+              "cartelle": [
+                {
+                  "nome": "AREA TECNICA",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA",
+                  "cartelle": [
+                    {
+                      "nome": "AFFETTATRICE SIRMAN",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "2024-09-04_092936.jpg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/6kzba1geoqiz5pfq0pe0u/2024-09-04_092936.jpg?rlkey=0231n17bwmvd1dqphhsdvx9l2&dl=0?raw=1",
+                          "dimensione_kb": 158,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN/2024-09-04_092936.jpg"
+                        },
+                        {
+                          "nome": "WhatsApp Image 2024-05-23 at 13.02.38.jpeg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/tdx3mnc3unv8snbgismpm/WhatsApp-Image-2024-05-23-at-13.02.38.jpeg?rlkey=6oy97g0jwzg27a6wnyj5un1k3&dl=0?raw=1",
+                          "dimensione_kb": 340,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN/WhatsApp Image 2024-05-23 at 13.02.38.jpeg"
+                        }
+                      ],
+                      "_totale_file": 2
+                    },
+                    {
+                      "nome": "GRATTUGIA SIRMAN",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "GRATTUGIA SIRMAN OLIMPO DATI MACCHINA.jpeg",
+                          "tipo": "Immagine",
+                          "icona": "🖼️",
+                          "link": "https://www.dropbox.com/scl/fi/z71kfcs75f4xwxus2g18p/GRATTUGIA-SIRMAN-OLIMPO-DATI-MACCHINA.jpeg?rlkey=3qi2hn7kv18y0vnquid8bp0h3&dl=0?raw=1",
+                          "dimensione_kb": 82,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/GRATTUGIA SIRMAN OLIMPO DATI MACCHINA.jpeg"
+                        },
+                        {
+                          "nome": "Risultati ricerca - SERVICE Sirman.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/ihhvucvq3axqkfm7k28bt/Risultati-ricerca-SERVICE-Sirman.pdf?rlkey=jh0z3653vzbkmbdjffn9n23rp&dl=0?raw=1",
+                          "dimensione_kb": 488,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/Risultati ricerca - SERVICE Sirman.pdf"
+                        },
+                        {
+                          "nome": "export.csv",
+                          "tipo": "File",
+                          "icona": "📎",
+                          "link": "https://www.dropbox.com/scl/fi/2xb1o01b1xyr4ve0hz7xf/export.csv?rlkey=j717cp03n3hz6qeiv5oyxxzuc&dl=0?raw=1",
+                          "dimensione_kb": 3,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/export.csv"
+                        },
+                        {
+                          "nome": "gf_olimpo_ce_4.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/5e8vgwvbqegimcjit4t4m/gf_olimpo_ce_4.pdf?rlkey=tv7hruqwpqcfiyp9143ieowkd&dl=0?raw=1",
+                          "dimensione_kb": 57,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/gf_olimpo_ce_4.pdf"
+                        },
+                        {
+                          "nome": "pdffileview (1).pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/7cfs62328fcbg9cl50el0/pdffileview-1.pdf?rlkey=ds0vkeblw4tt6lwokkhgt438n&dl=0?raw=1",
+                          "dimensione_kb": 53,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (1).pdf"
+                        },
+                        {
+                          "nome": "pdffileview (2).pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/1fcl7xmmdsfq4xsq9csoe/pdffileview-2.pdf?rlkey=p02z4g9jlh7757x415x0sg7nr&dl=0?raw=1",
+                          "dimensione_kb": 41,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (2).pdf"
+                        },
+                        {
+                          "nome": "pdffileview (3).pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/zthd5tr61dwcgqvyw5mfj/pdffileview-3.pdf?rlkey=bu3yq176eij61cdt0wlq4sxzq&dl=0?raw=1",
+                          "dimensione_kb": 64,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (3).pdf"
+                        },
+                        {
+                          "nome": "pdffileview (4).pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/pbm2j5b9q21p7mvx7nmt2/pdffileview-4.pdf?rlkey=i1o59z78qnpersqgnv6fs7ku9&dl=0?raw=1",
+                          "dimensione_kb": 58,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (4).pdf"
+                        },
+                        {
+                          "nome": "pdffileview.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/fjhx7x7z4jlv8llcvtcfk/pdffileview.pdf?rlkey=rowhuokmg9z3qqj9b7v2yorg5&dl=0?raw=1",
+                          "dimensione_kb": 41,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview.pdf"
+                        }
+                      ],
+                      "_totale_file": 9
+                    },
+                    {
+                      "nome": "VETRINA CONGELATORE COOLHEAD",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/VETRINA CONGELATORE COOLHEAD",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "C124DDT-03827.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/npqpeon6g8x5ohnzerdka/C124DDT-03827.pdf?rlkey=7rz1lxf32m2qrupqs19ad6vx3&dl=0?raw=1",
+                          "dimensione_kb": 110,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/VETRINA CONGELATORE COOLHEAD/C124DDT-03827.pdf"
+                        }
+                      ],
+                      "_totale_file": 1
+                    }
+                  ],
+                  "file": [
+                    {
+                      "nome": "60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/bcein09r6wf3uycrg2brc/60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf?rlkey=0pw97b4m4avo7i0a3iqjfoxrk&dl=0?raw=1",
+                      "dimensione_kb": 167,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf"
+                    },
+                    {
+                      "nome": "60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/k8zu5pbyzrpqr26fptbie/60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf?rlkey=fiospcto3bbi7yqxzq2d2jri3&dl=0?raw=1",
+                      "dimensione_kb": 188,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf"
+                    },
+                    {
+                      "nome": "80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/vn3erq81vq4urbs6mry28/80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf?rlkey=8o08xgguyvyoh1luq57sfuzm6&dl=0?raw=1",
+                      "dimensione_kb": 877,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf"
+                    },
+                    {
+                      "nome": "Pre-installation_checklist_iCombi_V03_it-IT.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/kd6jycgwjmciwjorbfq11/Pre-installation_checklist_iCombi_V03_it-IT.pdf?rlkey=ebog1xim9vrbamegg46vtwi9n&dl=0?raw=1",
+                      "dimensione_kb": 4398,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/AREA TECNICA/Pre-installation_checklist_iCombi_V03_it-IT.pdf"
+                    }
+                  ],
+                  "_totale_file": 16
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_18",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600634 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/gfusfvf4rnr2ehbuvf1ui/FATTURA-2600634-DEL-2026_12_18.pdf?rlkey=m4b0wc3mnz3fvc703rfcrqrvu&dl=0?raw=1",
+                      "dimensione_kb": 65,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600634 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600635 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/qx2tw7323nw06f8y2ngp2/FATTURA-2600635-DEL-2026_12_18.pdf?rlkey=rxab1gm3fov6cl61va4ibswik&dl=0?raw=1",
+                      "dimensione_kb": 69,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600635 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C001064.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/4oj3e51hlkk68hcvy6igt/SITUAZIONE-CONTABILE-C001064.pdf?rlkey=hrawcqznufbbjmsfvpkbfy111&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/SITUAZIONE CONTABILE C001064.pdf"
+                    }
+                  ],
+                  "_totale_file": 3
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_21",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_21",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600634 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/q9d32gsdvovairanxg000/FATTURA-2600634-DEL-2026_12_18.pdf?rlkey=lgck302754jb89hz89sm98val&dl=0?raw=1",
+                      "dimensione_kb": 65,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600634 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600635 DEL 2026_12_18.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/ywd24xxanj1sjw8ibvyza/FATTURA-2600635-DEL-2026_12_18.pdf?rlkey=n10elwgqwxgwstsalozpanlz3&dl=0?raw=1",
+                      "dimensione_kb": 69,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600635 DEL 2026_12_18.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600641 DEL 2026_12_21.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/hf4jgteihc1ky18qk9wgh/FATTURA-2600641-DEL-2026_12_21.pdf?rlkey=y33iqzi1w9cvrrfea20ipziql&dl=0?raw=1",
+                      "dimensione_kb": 61,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_21/FATTURA 2600641 DEL 2026_12_21.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C001064.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/yyd6qwseh5n8n0uzszkd4/SITUAZIONE-CONTABILE-C001064.pdf?rlkey=55acdtcenb7xae7r8uteh2wym&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_21/SITUAZIONE CONTABILE C001064.pdf"
+                    }
+                  ],
+                  "_totale_file": 4
+                }
+              ],
+              "file": [
+                {
+                  "nome": "428000246139-T5.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/im7j4mlf6flx7x6uvs6z2/428000246139-T5.pdf?rlkey=tsp39dzdm6lclen9602xbsax3&dl=0?raw=1",
+                  "dimensione_kb": 2497,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/428000246139-T5.pdf"
+                },
+                {
+                  "nome": "Fattura di vendita_2300123_20230330_175915.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/k1wza839pgl5jiz7lgvuy/Fattura-di-vendita_2300123_20230330_175915.pdf?rlkey=kn9h7s54uvsmxee9ghz8ydp80&dl=0?raw=1",
+                  "dimensione_kb": 74,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/Fattura di vendita_2300123_20230330_175915.pdf"
+                },
+                {
+                  "nome": "Fattura di vendita_2400236_20241217_184815.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/shuhyn24a9pna118x9ag3/Fattura-di-vendita_2400236_20241217_184815.pdf?rlkey=k2ws4qf30pb5gsj0n8z4kpjzr&dl=0?raw=1",
+                  "dimensione_kb": 71,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/Fattura di vendita_2400236_20241217_184815.pdf"
+                },
+                {
+                  "nome": "Fattura di vendita_2400771_20241217_184716.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/uzbtxkgkbt7qz6i6y2exi/Fattura-di-vendita_2400771_20241217_184716.pdf?rlkey=2cvugqs4zapp7mbjz5kv1npwb&dl=0?raw=1",
+                  "dimensione_kb": 76,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/Fattura di vendita_2400771_20241217_184716.pdf"
+                },
+                {
+                  "nome": "Ordine cliente_240447_20240527_122603.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ay8uvqmrqol7jh09v4fcm/Ordine-cliente_240447_20240527_122603.pdf?rlkey=kv5odit4zzgmsli6w26go394o&dl=0?raw=1",
+                  "dimensione_kb": 73,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/Ordine cliente_240447_20240527_122603.pdf"
+                },
+                {
+                  "nome": "SUPERMERCATO CRAI BONIFICO DEL 14_03_2022.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/4tjae34o2z67irsx247yw/SUPERMERCATO-CRAI-BONIFICO-DEL-14_03_2022.pdf?rlkey=2vwro12ng78jfmh28znk2zfpc&dl=0?raw=1",
+                  "dimensione_kb": 44,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SUPERMERCATO CRAI BONIFICO DEL 14_03_2022.pdf"
+                },
+                {
+                  "nome": "SUPERMERCATO CRAI Fattura di vendita_220809_20221228_194505.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/ao3949ux4anrzbs68w8jn/SUPERMERCATO-CRAI-Fattura-di-vendita_220809_20221228_194505.pdf?rlkey=vkemhb29jnr8s4w83cx5mpvrs&dl=0?raw=1",
+                  "dimensione_kb": 73,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SUPERMERCATO CRAI Fattura di vendita_220809_20221228_194505.pdf"
+                },
+                {
+                  "nome": "SUPERMERCATO CRAI MODULO DI INSTALLAZIONE RATIONAL 28_11_2022.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/vtk0mhwv3cw5rsq0alza8/SUPERMERCATO-CRAI-MODULO-DI-INSTALLAZIONE-RATIONAL-28_11_2022.pdf?rlkey=p4fzudq0yr4onyo5wxrltnr5i&dl=0?raw=1",
+                  "dimensione_kb": 974,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SUPERMERCATO CRAI MODULO DI INSTALLAZIONE RATIONAL 28_11_2022.pdf"
+                },
+                {
+                  "nome": "SUPERMERCATO CRAI Ordine cliente_220352_20220530_104439.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/l2wv47v045xlikqads7b8/SUPERMERCATO-CRAI-Ordine-cliente_220352_20220530_104439.pdf?rlkey=eqiaqncrvnjvm5qqb4016kcy0&dl=0?raw=1",
+                  "dimensione_kb": 74,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/SUPERMERCATO CRAI Ordine cliente_220352_20220530_104439.pdf"
+                },
+                {
+                  "nome": "_CLIENTE C001064 SUPERMERCATO CRAI DI FORTE MARIA.txt",
+                  "tipo": "Testo",
+                  "icona": "📃",
+                  "link": "https://www.dropbox.com/scl/fi/9gck1xeovgxvchjdw6gqj/_CLIENTE-C001064-SUPERMERCATO-CRAI-DI-FORTE-MARIA.txt?rlkey=zs5e51727pr7arpmcx5b3y6zf&dl=0?raw=1",
+                  "dimensione_kb": 0,
+                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FORTE MARIA/_CLIENTE C001064 SUPERMERCATO CRAI DI FORTE MARIA.txt"
+                }
+              ],
+              "_totale_file": 33
+            },
+            {
               "nome": "FRATTA ENZO",
               "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/FRATTA ENZO",
               "cartelle": [
@@ -145405,292 +145806,10 @@
                 }
               ],
               "_totale_file": 2
-            },
-            {
-              "nome": "SUPERMERCATO CRAI DI FORTE MARIA",
-              "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA",
-              "cartelle": [
-                {
-                  "nome": "AREA TECNICA",
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA",
-                  "cartelle": [
-                    {
-                      "nome": "AFFETTATRICE SIRMAN",
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN",
-                      "cartelle": [],
-                      "file": [
-                        {
-                          "nome": "2024-09-04_092936.jpg",
-                          "tipo": "Immagine",
-                          "icona": "🖼️",
-                          "link": "https://www.dropbox.com/scl/fi/6kzba1geoqiz5pfq0pe0u/2024-09-04_092936.jpg?rlkey=0231n17bwmvd1dqphhsdvx9l2&dl=0?raw=1",
-                          "dimensione_kb": 158,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN/2024-09-04_092936.jpg"
-                        },
-                        {
-                          "nome": "WhatsApp Image 2024-05-23 at 13.02.38.jpeg",
-                          "tipo": "Immagine",
-                          "icona": "🖼️",
-                          "link": "https://www.dropbox.com/scl/fi/tdx3mnc3unv8snbgismpm/WhatsApp-Image-2024-05-23-at-13.02.38.jpeg?rlkey=6oy97g0jwzg27a6wnyj5un1k3&dl=0?raw=1",
-                          "dimensione_kb": 340,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/AFFETTATRICE SIRMAN/WhatsApp Image 2024-05-23 at 13.02.38.jpeg"
-                        }
-                      ],
-                      "_totale_file": 2
-                    },
-                    {
-                      "nome": "GRATTUGIA SIRMAN",
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN",
-                      "cartelle": [],
-                      "file": [
-                        {
-                          "nome": "GRATTUGIA SIRMAN OLIMPO DATI MACCHINA.jpeg",
-                          "tipo": "Immagine",
-                          "icona": "🖼️",
-                          "link": "https://www.dropbox.com/scl/fi/z71kfcs75f4xwxus2g18p/GRATTUGIA-SIRMAN-OLIMPO-DATI-MACCHINA.jpeg?rlkey=3qi2hn7kv18y0vnquid8bp0h3&dl=0?raw=1",
-                          "dimensione_kb": 82,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/GRATTUGIA SIRMAN OLIMPO DATI MACCHINA.jpeg"
-                        },
-                        {
-                          "nome": "Risultati ricerca - SERVICE Sirman.pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/ihhvucvq3axqkfm7k28bt/Risultati-ricerca-SERVICE-Sirman.pdf?rlkey=jh0z3653vzbkmbdjffn9n23rp&dl=0?raw=1",
-                          "dimensione_kb": 488,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/Risultati ricerca - SERVICE Sirman.pdf"
-                        },
-                        {
-                          "nome": "export.csv",
-                          "tipo": "File",
-                          "icona": "📎",
-                          "link": "https://www.dropbox.com/scl/fi/2xb1o01b1xyr4ve0hz7xf/export.csv?rlkey=j717cp03n3hz6qeiv5oyxxzuc&dl=0?raw=1",
-                          "dimensione_kb": 3,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/export.csv"
-                        },
-                        {
-                          "nome": "gf_olimpo_ce_4.pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/5e8vgwvbqegimcjit4t4m/gf_olimpo_ce_4.pdf?rlkey=tv7hruqwpqcfiyp9143ieowkd&dl=0?raw=1",
-                          "dimensione_kb": 57,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/gf_olimpo_ce_4.pdf"
-                        },
-                        {
-                          "nome": "pdffileview (1).pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/7cfs62328fcbg9cl50el0/pdffileview-1.pdf?rlkey=ds0vkeblw4tt6lwokkhgt438n&dl=0?raw=1",
-                          "dimensione_kb": 53,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (1).pdf"
-                        },
-                        {
-                          "nome": "pdffileview (2).pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/1fcl7xmmdsfq4xsq9csoe/pdffileview-2.pdf?rlkey=p02z4g9jlh7757x415x0sg7nr&dl=0?raw=1",
-                          "dimensione_kb": 41,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (2).pdf"
-                        },
-                        {
-                          "nome": "pdffileview (3).pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/zthd5tr61dwcgqvyw5mfj/pdffileview-3.pdf?rlkey=bu3yq176eij61cdt0wlq4sxzq&dl=0?raw=1",
-                          "dimensione_kb": 64,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (3).pdf"
-                        },
-                        {
-                          "nome": "pdffileview (4).pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/pbm2j5b9q21p7mvx7nmt2/pdffileview-4.pdf?rlkey=i1o59z78qnpersqgnv6fs7ku9&dl=0?raw=1",
-                          "dimensione_kb": 58,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview (4).pdf"
-                        },
-                        {
-                          "nome": "pdffileview.pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/fjhx7x7z4jlv8llcvtcfk/pdffileview.pdf?rlkey=rowhuokmg9z3qqj9b7v2yorg5&dl=0?raw=1",
-                          "dimensione_kb": 41,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/GRATTUGIA SIRMAN/pdffileview.pdf"
-                        }
-                      ],
-                      "_totale_file": 9
-                    },
-                    {
-                      "nome": "VETRINA CONGELATORE COOLHEAD",
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/VETRINA CONGELATORE COOLHEAD",
-                      "cartelle": [],
-                      "file": [
-                        {
-                          "nome": "C124DDT-03827.pdf",
-                          "tipo": "PDF",
-                          "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/npqpeon6g8x5ohnzerdka/C124DDT-03827.pdf?rlkey=7rz1lxf32m2qrupqs19ad6vx3&dl=0?raw=1",
-                          "dimensione_kb": 110,
-                          "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/VETRINA CONGELATORE COOLHEAD/C124DDT-03827.pdf"
-                        }
-                      ],
-                      "_totale_file": 1
-                    }
-                  ],
-                  "file": [
-                    {
-                      "nome": "60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/bcein09r6wf3uycrg2brc/60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf?rlkey=0pw97b4m4avo7i0a3iqjfoxrk&dl=0?raw=1",
-                      "dimensione_kb": 167,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/60.31.200_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Standard.pdf"
-                    },
-                    {
-                      "nome": "60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/k8zu5pbyzrpqr26fptbie/60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf?rlkey=fiospcto3bbi7yqxzq2d2jri3&dl=0?raw=1",
-                      "dimensione_kb": 188,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/60.31.201_Sottotelaio_I_Combi-Duo_6-1_1_su_6-1_1_o_10-1_1_E_-_Ruote.pdf"
-                    },
-                    {
-                      "nome": "80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/vn3erq81vq4urbs6mry28/80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf?rlkey=8o08xgguyvyoh1luq57sfuzm6&dl=0?raw=1",
-                      "dimensione_kb": 877,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/80.51.370_iCombi_Pro-iCombi_Classic_CD_E_IM_EU-west.pdf"
-                    },
-                    {
-                      "nome": "Pre-installation_checklist_iCombi_V03_it-IT.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/kd6jycgwjmciwjorbfq11/Pre-installation_checklist_iCombi_V03_it-IT.pdf?rlkey=ebog1xim9vrbamegg46vtwi9n&dl=0?raw=1",
-                      "dimensione_kb": 4398,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/AREA TECNICA/Pre-installation_checklist_iCombi_V03_it-IT.pdf"
-                    }
-                  ],
-                  "_totale_file": 16
-                },
-                {
-                  "nome": "SITUAZIONE CONTABILE AL 2026_12_18",
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18",
-                  "cartelle": [],
-                  "file": [
-                    {
-                      "nome": "FATTURA 2600634 DEL 2026_12_18.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/gfusfvf4rnr2ehbuvf1ui/FATTURA-2600634-DEL-2026_12_18.pdf?rlkey=m4b0wc3mnz3fvc703rfcrqrvu&dl=0?raw=1",
-                      "dimensione_kb": 65,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600634 DEL 2026_12_18.pdf"
-                    },
-                    {
-                      "nome": "FATTURA 2600635 DEL 2026_12_18.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/qx2tw7323nw06f8y2ngp2/FATTURA-2600635-DEL-2026_12_18.pdf?rlkey=rxab1gm3fov6cl61va4ibswik&dl=0?raw=1",
-                      "dimensione_kb": 69,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/FATTURA 2600635 DEL 2026_12_18.pdf"
-                    },
-                    {
-                      "nome": "SITUAZIONE CONTABILE C001064.pdf",
-                      "tipo": "PDF",
-                      "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/4oj3e51hlkk68hcvy6igt/SITUAZIONE-CONTABILE-C001064.pdf?rlkey=hrawcqznufbbjmsfvpkbfy111&dl=0?raw=1",
-                      "dimensione_kb": 57,
-                      "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SITUAZIONE CONTABILE AL 2026_12_18/SITUAZIONE CONTABILE C001064.pdf"
-                    }
-                  ],
-                  "_totale_file": 3
-                }
-              ],
-              "file": [
-                {
-                  "nome": "428000246139-T5.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/im7j4mlf6flx7x6uvs6z2/428000246139-T5.pdf?rlkey=tsp39dzdm6lclen9602xbsax3&dl=0?raw=1",
-                  "dimensione_kb": 2497,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/428000246139-T5.pdf"
-                },
-                {
-                  "nome": "Fattura di vendita_2300123_20230330_175915.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/k1wza839pgl5jiz7lgvuy/Fattura-di-vendita_2300123_20230330_175915.pdf?rlkey=kn9h7s54uvsmxee9ghz8ydp80&dl=0?raw=1",
-                  "dimensione_kb": 74,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/Fattura di vendita_2300123_20230330_175915.pdf"
-                },
-                {
-                  "nome": "Fattura di vendita_2400236_20241217_184815.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/shuhyn24a9pna118x9ag3/Fattura-di-vendita_2400236_20241217_184815.pdf?rlkey=k2ws4qf30pb5gsj0n8z4kpjzr&dl=0?raw=1",
-                  "dimensione_kb": 71,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/Fattura di vendita_2400236_20241217_184815.pdf"
-                },
-                {
-                  "nome": "Fattura di vendita_2400771_20241217_184716.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/uzbtxkgkbt7qz6i6y2exi/Fattura-di-vendita_2400771_20241217_184716.pdf?rlkey=2cvugqs4zapp7mbjz5kv1npwb&dl=0?raw=1",
-                  "dimensione_kb": 76,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/Fattura di vendita_2400771_20241217_184716.pdf"
-                },
-                {
-                  "nome": "Ordine cliente_240447_20240527_122603.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/ay8uvqmrqol7jh09v4fcm/Ordine-cliente_240447_20240527_122603.pdf?rlkey=kv5odit4zzgmsli6w26go394o&dl=0?raw=1",
-                  "dimensione_kb": 73,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/Ordine cliente_240447_20240527_122603.pdf"
-                },
-                {
-                  "nome": "SUPERMERCATO CRAI BONIFICO DEL 14_03_2022.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/4tjae34o2z67irsx247yw/SUPERMERCATO-CRAI-BONIFICO-DEL-14_03_2022.pdf?rlkey=2vwro12ng78jfmh28znk2zfpc&dl=0?raw=1",
-                  "dimensione_kb": 44,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SUPERMERCATO CRAI BONIFICO DEL 14_03_2022.pdf"
-                },
-                {
-                  "nome": "SUPERMERCATO CRAI Fattura di vendita_220809_20221228_194505.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/ao3949ux4anrzbs68w8jn/SUPERMERCATO-CRAI-Fattura-di-vendita_220809_20221228_194505.pdf?rlkey=vkemhb29jnr8s4w83cx5mpvrs&dl=0?raw=1",
-                  "dimensione_kb": 73,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SUPERMERCATO CRAI Fattura di vendita_220809_20221228_194505.pdf"
-                },
-                {
-                  "nome": "SUPERMERCATO CRAI MODULO DI INSTALLAZIONE RATIONAL 28_11_2022.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/vtk0mhwv3cw5rsq0alza8/SUPERMERCATO-CRAI-MODULO-DI-INSTALLAZIONE-RATIONAL-28_11_2022.pdf?rlkey=p4fzudq0yr4onyo5wxrltnr5i&dl=0?raw=1",
-                  "dimensione_kb": 974,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SUPERMERCATO CRAI MODULO DI INSTALLAZIONE RATIONAL 28_11_2022.pdf"
-                },
-                {
-                  "nome": "SUPERMERCATO CRAI Ordine cliente_220352_20220530_104439.pdf",
-                  "tipo": "PDF",
-                  "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/l2wv47v045xlikqads7b8/SUPERMERCATO-CRAI-Ordine-cliente_220352_20220530_104439.pdf?rlkey=eqiaqncrvnjvm5qqb4016kcy0&dl=0?raw=1",
-                  "dimensione_kb": 74,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/SUPERMERCATO CRAI Ordine cliente_220352_20220530_104439.pdf"
-                },
-                {
-                  "nome": "_CLIENTE C001064 SUPERMERCATO CRAI DI FORTE MARIA.txt",
-                  "tipo": "Testo",
-                  "icona": "📃",
-                  "link": "https://www.dropbox.com/scl/fi/9gck1xeovgxvchjdw6gqj/_CLIENTE-C001064-SUPERMERCATO-CRAI-DI-FORTE-MARIA.txt?rlkey=zs5e51727pr7arpmcx5b3y6zf&dl=0?raw=1",
-                  "dimensione_kb": 0,
-                  "path": "/HUB DOCUMENTALE/CLIENTI/ROTONDA/SUPERMERCATO CRAI DI FORTE MARIA/_CLIENTE C001064 SUPERMERCATO CRAI DI FORTE MARIA.txt"
-                }
-              ],
-              "_totale_file": 29
             }
           ],
           "file": [],
-          "_totale_file": 284
+          "_totale_file": 288
         },
         {
           "nome": "SAN GREGORIO MAGNO",
@@ -160559,9 +160678,17 @@
                           "link": "https://www.dropbox.com/scl/fi/tgvegf5qx1lmo92lkjuvr/VETRINA-LILIUM-IFI-MANUALE-USO-E-MANUTENZIONE.pdf?rlkey=qqfrf15dp0ul7kro2irmap4ge&dl=0?raw=1",
                           "dimensione_kb": 6408,
                           "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/ARTE DOLCIARIA TRECCHINESE VICECONTI NICOLA/ARTE DOLCIARIA TRECCHINESE AREA TECNICA/VETRINA IFI LILIUM/VETRINA LILIUM IFI MANUALE USO E MANUTENZIONE.pdf"
+                        },
+                        {
+                          "nome": "VETRINA LILIUM MANUALE TERMOREGOLATORE 1598050010 XRi78T IFI IT v1.2 2021.05.10.pdf",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/y6nbxw5uph17omeevcquk/VETRINA-LILIUM-MANUALE-TERMOREGOLATORE-1598050010-XRi78T-IFI-IT-v1.2-2021.05.10.pdf?rlkey=ht8kw390ivhpz88amxizmzs4a&dl=0?raw=1",
+                          "dimensione_kb": 1476,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/ARTE DOLCIARIA TRECCHINESE VICECONTI NICOLA/ARTE DOLCIARIA TRECCHINESE AREA TECNICA/VETRINA IFI LILIUM/VETRINA LILIUM MANUALE TERMOREGOLATORE 1598050010 XRi78T IFI IT v1.2 2021.05.10.pdf"
                         }
                       ],
-                      "_totale_file": 7
+                      "_totale_file": 8
                     }
                   ],
                   "file": [
@@ -160590,7 +160717,7 @@
                       "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/ARTE DOLCIARIA TRECCHINESE VICECONTI NICOLA/ARTE DOLCIARIA TRECCHINESE AREA TECNICA/modello_inizio-fine_utilizzo_strumenti_di_misura_art._8_d.m._93_.pdf"
                     }
                   ],
-                  "_totale_file": 12
+                  "_totale_file": 13
                 },
                 {
                   "nome": "ARTE DOLCIARIA TRECCHINESE CANTIERE GENNAIO 2025",
@@ -160852,7 +160979,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/ARTE DOLCIARIA TRECCHINESE VICECONTI NICOLA/Fattura di vendita - Bozza documento_2600121_20260603_185532.pdf"
                 }
               ],
-              "_totale_file": 42
+              "_totale_file": 43
             },
             {
               "nome": "BAR CHIOSCO",
@@ -163588,7 +163715,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/TRECCHINA/Fattura anticipo cliente_2510012_20250710_103114.pdf"
             }
           ],
-          "_totale_file": 322
+          "_totale_file": 323
         },
         {
           "nome": "TRIESTE",
