@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-22T03:51:49Z",
-  "totale_file": 29357,
+  "generato": "2026-12-22T07:43:50Z",
+  "totale_file": 29400,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8243,
+      "totale_file": 8286,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -584,6 +584,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Consegna_260905_20261015_102739 RIF. DETERGENTE COFFEE CLEAN Basato su Ordini cliente 260507..pdf"
             },
             {
+              "nome": "BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Consegna_261085_20261221_191359 RIF. BRILLANTANTE Basato su Ordini cliente 260635..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/54b08b19fe5jl7wpv1twc/BAR-DEL-PONTE-CIRIMELE-ADRIANO-DI-DE-LUCA-GINA-Consegna_261085_20261221_191359-RIF.-BRILLANTANTE-Basato-su-Ordini-cliente-260635..pdf?rlkey=4a28uwcpjcqijsyf6j9xnmcb9&dl=0?raw=1",
+              "dimensione_kb": 51,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Consegna_261085_20261221_191359 RIF. BRILLANTANTE Basato su Ordini cliente 260635..pdf"
+            },
+            {
               "nome": "BAR MILLE VOGLIE DI D'ANDREA SALVATORE ANDREA Consegna_260431_20260618_173047 RIF. Riempi Bigne' Inox Basato su Offerte di vendita 260111. Basa.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -1136,6 +1144,22 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/CARNI LIMONGI SRL Consegna_261029_20261201_171505 RIF. DISPENSER SALSE Basato su Offerte di vendita 260592. Basato su Ordini cliente.pdf"
             },
             {
+              "nome": "CARNI LIMONGI SRL Consegna_261088_20261221_195755 RIF. ASSISTENZA SU MACCHINA SOTTOVUOTO ORV VM98 MATRICOLA 1009801514 REVISIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/huktpawx4odo23wdz50vu/CARNI-LIMONGI-SRL-Consegna_261088_20261221_195755-RIF.-ASSISTENZA-SU-MACCHINA-SOTTOVUOTO-ORV-VM98-MATRICOLA-1009801514-REVISIONE.pdf?rlkey=zjvv3w7dhba9gi90763tgddxe&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/CARNI LIMONGI SRL Consegna_261088_20261221_195755 RIF. ASSISTENZA SU MACCHINA SOTTOVUOTO ORV VM98 MATRICOLA 1009801514 REVISIONE.pdf"
+            },
+            {
+              "nome": "CARNI LIMONGI SRL Consegna_261089_20261221_200322 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MATRICOLA 6-065165 PULIZIA GRUPPO DI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2mu3oq6nohilm3sox419l/CARNI-LIMONGI-SRL-Consegna_261089_20261221_200322-RIF.-ASSISTENZA-SU-BILANCIA-ITALIANA-MACCHI-MATRICOLA-6-065165-PULIZIA-GRUPPO-DI.pdf?rlkey=r4n1btm7mnwiewun68ya24ryk&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/CARNI LIMONGI SRL Consegna_261089_20261221_200322 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MATRICOLA 6-065165 PULIZIA GRUPPO DI.pdf"
+            },
+            {
               "nome": "CASA DEL PANE E SALUMERIA di IELPO ROSALBA Consegna_260831_20260918_132944 RIF. FRIGGITRICE A GAS E AFFETTATRICE DIAMERO 22 IN COMODATO Basato su Ordini.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -1590,6 +1614,14 @@
               "link": "https://www.dropbox.com/scl/fi/498cljtkkj8wohb8ascvg/DA-SPECIFICARE-Consegna_261071_20261218_120653-RIF.-CONTENITORI-Basato-su-Ordini-cliente-260625..pdf?rlkey=lgiwqjtogj4c6p7w494cl0ihv&dl=0?raw=1",
               "dimensione_kb": 51,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261071_20261218_120653 RIF. CONTENITORI Basato su Ordini cliente 260625..pdf"
+            },
+            {
+              "nome": "DA SPECIFICARE Consegna_261080_20261221_110722 RIF. COLTELLO Basato su Ordini cliente 260630..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/667qb944yjfvx463u4f2r/DA-SPECIFICARE-Consegna_261080_20261221_110722-RIF.-COLTELLO-Basato-su-Ordini-cliente-260630..pdf?rlkey=zertbz6vrgkhhi3tfzhi1vyxu&dl=0?raw=1",
+              "dimensione_kb": 50,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/DA SPECIFICARE Consegna_261080_20261221_110722 RIF. COLTELLO Basato su Ordini cliente 260630..pdf"
             },
             {
               "nome": "DAMA srl Consegna_260299_20260527_091724 RIF. AFFETTATRICE SIRMAN MOD. TIZIANO 370 IN COMODATO.pdf",
@@ -2206,6 +2238,46 @@
               "link": "https://www.dropbox.com/scl/fi/kk9cr5be8c4y5eju7i38p/FORASTIERO-FRANCESCO-Consegna_261069_20261218_110022-RIF.-MAGNETE.pdf?rlkey=utadmmyjjdsqd53l120ov8ehb&dl=0?raw=1",
               "dimensione_kb": 49,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORASTIERO FRANCESCO Consegna_261069_20261218_110022 RIF. MAGNETE.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Consegna_261076_20261218_173100 RIF. COLTELLERIA Basato su Ordini cliente 260626..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/1js7fa18b2510d792ogqq/FORTE-MARIA-Consegna_261076_20261218_173100-RIF.-COLTELLERIA-Basato-su-Ordini-cliente-260626..pdf?rlkey=wmf4hvfg8hxa664imrt44978d&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORTE MARIA Consegna_261076_20261218_173100 RIF. COLTELLERIA Basato su Ordini cliente 260626..pdf"
+            },
+            {
+              "nome": "FORTE MARIA Consegna_261077_20261218_174343 RIF. DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/j7yrksxegjpylql8oura1/FORTE-MARIA-Consegna_261077_20261218_174343-RIF.-DISPENSER-PELLICOLA-MOD.W450-KAREL-STRUTTURA-IN-ACCIAIO-INOX-RULLI-ASTINE-IN.pdf?rlkey=5riosul05ghftizvkb7fzuqlz&dl=0?raw=1",
+              "dimensione_kb": 53,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORTE MARIA Consegna_261077_20261218_174343 RIF. DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Consegna_261078_20261218_175433 RIF. TUBAZIONE INOX E ACCESSORI Basato su Offerte di vendita 260620..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/dk517s6httjfd5qrea3y8/FORTE-MARIA-Consegna_261078_20261218_175433-RIF.-TUBAZIONE-INOX-E-ACCESSORI-Basato-su-Offerte-di-vendita-260620..pdf?rlkey=kjiqtt9ktcsp52olwtf3x3cfe&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORTE MARIA Consegna_261078_20261218_175433 RIF. TUBAZIONE INOX E ACCESSORI Basato su Offerte di vendita 260620..pdf"
+            },
+            {
+              "nome": "FORTE MARIA Consegna_261079_20261218_180344 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ld192vfdq746v9bfoe01d/FORTE-MARIA-Consegna_261079_20261218_180344-RIF.-SMONTAGGIO-E-RIMONTAGGIO-FORNI-RATIONAL-E-SISTEMA-DI-ASPIRAZIONE-Basato-su.pdf?rlkey=ac3ehu600cf3bzy3exdqiyagm&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORTE MARIA Consegna_261079_20261218_180344 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE Basato su.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Consegna_261091_20261221_203437 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/s402ydxtjj3bbf41uzxut/FORTE-MARIA-Consegna_261091_20261221_203437-RIF.-KIT-MINI-POINT-DISPLAY-2-CIFRE-RADIOC.-DISTRIBUTORE-MAN.-TICKET-ROTOLO-2000.pdf?rlkey=qi2meq0v6fd97xghbioqjy8gp&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/FORTE MARIA Consegna_261091_20261221_203437 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf"
             },
             {
               "nome": "FRATTA ENZO Consegna_260656_20260801_130643 RIF. DETERGENTE LAVABICCHIERI Basato su Ordini cliente 260344..pdf",
@@ -3134,6 +3206,14 @@
               "link": "https://www.dropbox.com/scl/fi/jyo69ypl43holas5a49h9/HOTEL-PISACANE-S.-R.-L.-Consegna_260882_20261012_230457-RIF.-ASSISTENZA-SU-LAVASTOVIGLIE-PS-T-155-T-155DT-07299-SOSTITUZIONE-RESISTENZA.pdf?rlkey=6zyw8s7veg84qss6dqbt68gq3&dl=0?raw=1",
               "dimensione_kb": 55,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/HOTEL PISACANE S. R. L. Consegna_260882_20261012_230457 RIF. ASSISTENZA SU LAVASTOVIGLIE PS T 155 (T 155DT-07299) SOSTITUZIONE RESISTENZA +.pdf"
+            },
+            {
+              "nome": "HOTEL PISACANE S. R. L. Consegna_261087_20261221_195032 RIF. DETERGENTE MACCHINA DA CAFFE' Basato su Ordini cliente 260636..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/saej105hbgtkpoxpbqcl5/HOTEL-PISACANE-S.-R.-L.-Consegna_261087_20261221_195032-RIF.-DETERGENTE-MACCHINA-DA-CAFFE-Basato-su-Ordini-cliente-260636..pdf?rlkey=ll5l9pmnm17z1dd4tu7rk8tsn&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/HOTEL PISACANE S. R. L. Consegna_261087_20261221_195032 RIF. DETERGENTE MACCHINA DA CAFFE' Basato su Ordini cliente 260636..pdf"
             },
             {
               "nome": "HOTEL SAN RAFFAELE SRL Consegna_260819_20260911_103910 RIF. OFFERTA SPECIALE CALICI DISPONIBILI IN MAGAZZINO Basato su Offerte di vendita.pdf",
@@ -4464,6 +4544,22 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/MADI SNC di DISMA CASELLA & C. Consegna_260730_20260817_165245 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260397..pdf"
             },
             {
+              "nome": "MADI SNC di DISMA CASELLA & C. Consegna_261081_20261221_133223 RIF. DETERSIVI Basato su Ordini cliente 260631..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ealbu9tqb7kcse6wrt6d0/MADI-SNC-di-DISMA-CASELLA-C.-Consegna_261081_20261221_133223-RIF.-DETERSIVI-Basato-su-Ordini-cliente-260631..pdf?rlkey=2ofivmxlbrsfmunxt7xv93qsf&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/MADI SNC di DISMA CASELLA & C. Consegna_261081_20261221_133223 RIF. DETERSIVI Basato su Ordini cliente 260631..pdf"
+            },
+            {
+              "nome": "MADI SNC di DISMA CASELLA & C. Consegna_261082_20261221_133233 RIF. DETERSIVI Basato su Ordini cliente 260631..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/nf5oksvsht0k2qoa3u3mx/MADI-SNC-di-DISMA-CASELLA-C.-Consegna_261082_20261221_133233-RIF.-DETERSIVI-Basato-su-Ordini-cliente-260631..pdf?rlkey=t36q4olp4wjaz7nd2p23hfzit&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/MADI SNC di DISMA CASELLA & C. Consegna_261082_20261221_133233 RIF. DETERSIVI Basato su Ordini cliente 260631..pdf"
+            },
+            {
               "nome": "MAGONETTI SNC DI ANDREA GIORGETTI E CHIARA MAGONARA Consegna_260401_20260612_140227 RIF. CONTENITORI ISOTERMICI Basato su Ordini cliente 260150. CONTENITORE ISOTERMICO CON COPERCHIO LT 53.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -4992,6 +5088,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/PANAINO SRL UNIPERSONALE Consegna_261013_20261125_195956 RIF. CONTENITORI PP Basato su Ordini cliente 260572..pdf"
             },
             {
+              "nome": "PANAINO SRL UNIPERSONALE Consegna_261086_20261221_194447 RIF. ASSISTENZA SU CUOCIPASTA ZANUSSI 9PDX392112 MATRICOLA 63110001 REVISIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/4swou1qktaitr237zr7ae/PANAINO-SRL-UNIPERSONALE-Consegna_261086_20261221_194447-RIF.-ASSISTENZA-SU-CUOCIPASTA-ZANUSSI-9PDX392112-MATRICOLA-63110001-REVISIONE.pdf?rlkey=9iyj4p0qyb8sjn8nrt6glmlcx&dl=0?raw=1",
+              "dimensione_kb": 53,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/PANAINO SRL UNIPERSONALE Consegna_261086_20261221_194447 RIF. ASSISTENZA SU CUOCIPASTA ZANUSSI 9PDX392112 MATRICOLA 63110001 REVISIONE.pdf"
+            },
+            {
               "nome": "PANIFICIO CUORE FELICE DI CANNAZZARO CATERINA Consegna_261015_20261127_175628 RIF. TEGLIE E GUANTI Basato su Offerte di vendita 260470. Basato su Ordini cliente.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -5182,6 +5286,14 @@
               "link": "https://www.dropbox.com/scl/fi/o8eracxrnjq15gpq5hokz/PASTICCERIA-ARTE-DOLCIARIA-TRECCHINESE-di-VICECONTI-NICOLA-BIAGIO-Consegna_260919_20261021_165439-RIF.-PALA-FONDO-VASO-Basato-su-Ordini-cliente-260519..pdf?rlkey=nay690q6hz1mt6juxnkgw6uv8&dl=0?raw=1",
               "dimensione_kb": 64,
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Consegna_260919_20261021_165439 RIF. PALA FONDO VASO Basato su Ordini cliente 260519..pdf"
+            },
+            {
+              "nome": "PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Consegna_261083_20261221_133730 RIF. RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND MATRICOLA 042607163.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ebffg4qchkigmzdgg07p2/PASTICCERIA-ARTE-DOLCIARIA-TRECCHINESE-di-VICECONTI-NICOLA-BIAGIO-Consegna_261083_20261221_133730-RIF.-RICAMBI-IN-GARANZIA-PER-ARMADIO-CONGELATORE-COLDLINE-WIND-MATRICOLA-042607163.pdf?rlkey=exwd5u5ybkobdgwowgo1j6j5q&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/PASTICCERIA ARTE DOLCIARIA TRECCHINESE di VICECONTI NICOLA BIAGIO Consegna_261083_20261221_133730 RIF. RICAMBI IN GARANZIA PER ARMADIO CONGELATORE COLDLINE WIND MATRICOLA 042607163.pdf"
             },
             {
               "nome": "PDM SRL Consegna_260415_20260616_080224 RIF. GUARNIZIONE PORTA SCC BONIFICO BANCARIO RICEVUTO Basato su O.pdf",
@@ -5376,6 +5488,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio D'IMPERIO snc Consegna_261035_20261203_165018 RIF. COPERCHIO ALLUMINIO BIANCO SERIE 7000 Ø 50 CM BALLARINI Basato su Ordini.pdf"
             },
             {
+              "nome": "Panificio D'IMPERIO snc Consegna_261090_20261221_201235 RIF. ASSISTENZA SU AFFETTATRICE REVISIONE GRUPPO AFFILATOIO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ufsuceiu5j8ksqcsg2t0k/Panificio-D-IMPERIO-snc-Consegna_261090_20261221_201235-RIF.-ASSISTENZA-SU-AFFETTATRICE-REVISIONE-GRUPPO-AFFILATOIO.pdf?rlkey=231bnaujvgl2vvc0c64x80s3l&dl=0?raw=1",
+              "dimensione_kb": 51,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio D'IMPERIO snc Consegna_261090_20261221_201235 RIF. ASSISTENZA SU AFFETTATRICE REVISIONE GRUPPO AFFILATOIO.pdf"
+            },
+            {
               "nome": "Panificio FERRARO di SCHETTINI ANGELO A. Consegna_260361_20260602_224452 RIF. ASSISTENZA SU TERMOIMPELLICOLATRICE SOSTITUZIONE RESISTENZA.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -5400,12 +5520,12 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio FERRARO di SCHETTINI ANGELO A. Consegna_260836_20260921_101114 RIF. OLIERA Basato su Ordini cliente 260468. IN VISIONE.pdf"
             },
             {
-              "nome": "Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Consegna_260778_20260827_231945 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf",
+              "nome": "Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Consegna_260778_20261221_100207 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/63ywtqryzl4eadxlzvb2l/Panificio-MAGIE-DI-GRANO-DI-LATRONICO-PIETRO-E-DI-LASCIO-ANTONIO-SNC-Consegna_260778_20260827_231945-RIF.-ASSISTENZA-SU-BILANCIA-ITALIANA-MACCHI-MACH3000E-MATRICOLA-6-062373.pdf?rlkey=cmh7d3izfuylsv8pzldfy4j0x&dl=0?raw=1",
-              "dimensione_kb": 64,
-              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Consegna_260778_20260827_231945 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf"
+              "link": "https://www.dropbox.com/scl/fi/qbcfwcyo1e6z9ws3iyw9h/Panificio-MAGIE-DI-GRANO-DI-LATRONICO-PIETRO-E-DI-LASCIO-ANTONIO-SNC-Consegna_260778_20261221_100207-RIF.-ASSISTENZA-SU-BILANCIA-ITALIANA-MACCHI-MACH3000E-MATRICOLA-6-062373.pdf?rlkey=rlas045ky8b8xxvakwzuea1pf&dl=0?raw=1",
+              "dimensione_kb": 53,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/Panificio MAGIE DI GRANO DI LATRONICO PIETRO E DI LASCIO ANTONIO SNC Consegna_260778_20261221_100207 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MACH3000E MATRICOLA 6-062373.pdf"
             },
             {
               "nome": "Pasticceria Gelateria Tuzio di TUZIO ANDREA Consegna_261062_20261216_094100 RIF. OFFERTA SPECIALE SCONTO 40% DAL PREZZO DI LISTINO RICAMBIO PER MESCOLATRICE.pdf",
@@ -6056,6 +6176,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/SOCIETA' AGRICOLA AI CARCONI srls di GIUSEPPE GIOIA Consegna_260883_20261012_230617 RIF. ASSISTENZA REVISIONE BRUCIATORI PILOTA CUCINA MODULAR E RIPARAZIONE PILOTA.pdf"
             },
             {
+              "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD COOPERATIVA SOCIALE Consegna_261084_20261221_175218 RIF. APRISCATOLE DA BANCO E FRUSTE Basato su Ordini cliente 260632..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/kagy21ssvcti5lmhn22pz/SOCIETA-COOPERATIVA-MULTISERVICE-SUD-COOPERATIVA-SOCIALE-Consegna_261084_20261221_175218-RIF.-APRISCATOLE-DA-BANCO-E-FRUSTE-Basato-su-Ordini-cliente-260632..pdf?rlkey=80xp4kveuz36cvvnn660n8cwo&dl=0?raw=1",
+              "dimensione_kb": 52,
+              "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/SOCIETA' COOPERATIVA MULTISERVICE SUD COOPERATIVA SOCIALE Consegna_261084_20261221_175218 RIF. APRISCATOLE DA BANCO E FRUSTE Basato su Ordini cliente 260632..pdf"
+            },
+            {
               "nome": "STEFANIA STAGNI Consegna_260990_20261110_115413 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004 Basato su Ordini cliente 260549..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -6632,7 +6760,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/CONSEGNE/ZURICH BAR DI KATERINE PEREZ Consegna_260343_20260602_215015 RIF. ASSISTENZA SU PRODUTTORE DI GHIACCIO SOSTITUZIONE ELETTROVAL.pdf"
             }
           ],
-          "_totale_file": 827
+          "_totale_file": 843
         },
         {
           "nome": "FATTURE DI VENDITA PDF",
@@ -7374,6 +7502,22 @@
               "link": "https://www.dropbox.com/scl/fi/iydtgpscwl8g4lbgi1xid/CARNI-LIMONGI-SRL-Fattura-di-vendita_2600595_20261130_115148-RIF.-Basato-su-Consegne-260988.-261021..pdf?rlkey=638o028isw8t25jekqm7x3598&dl=0?raw=1",
               "dimensione_kb": 62,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CARNI LIMONGI SRL Fattura di vendita_2600595_20261130_115148 RIF. Basato su Consegne 260988. 261021..pdf"
+            },
+            {
+              "nome": "CARNI LIMONGI SRL Fattura di vendita_2600639_20261221_195813 RIF. ASSISTENZA SU MACCHINA SOTTOVUOTO ORV VM98 MATRICOLA 1009801514 REVISIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/cc6o2rf3ibradwbe8o8vf/CARNI-LIMONGI-SRL-Fattura-di-vendita_2600639_20261221_195813-RIF.-ASSISTENZA-SU-MACCHINA-SOTTOVUOTO-ORV-VM98-MATRICOLA-1009801514-REVISIONE.pdf?rlkey=cwedjflr5hdi019gwu7ojk2kv&dl=0?raw=1",
+              "dimensione_kb": 66,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CARNI LIMONGI SRL Fattura di vendita_2600639_20261221_195813 RIF. ASSISTENZA SU MACCHINA SOTTOVUOTO ORV VM98 MATRICOLA 1009801514 REVISIONE.pdf"
+            },
+            {
+              "nome": "CARNI LIMONGI SRL Fattura di vendita_2600640_20261221_200336 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MATRICOLA 6-065165 PULIZIA GRUPPO DI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/60s8dn8rmna72vxj3rbt3/CARNI-LIMONGI-SRL-Fattura-di-vendita_2600640_20261221_200336-RIF.-ASSISTENZA-SU-BILANCIA-ITALIANA-MACCHI-MATRICOLA-6-065165-PULIZIA-GRUPPO-DI.pdf?rlkey=4aelmp6b02u8p1h73riueq875&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/CARNI LIMONGI SRL Fattura di vendita_2600640_20261221_200336 RIF. ASSISTENZA SU BILANCIA ITALIANA MACCHI MATRICOLA 6-065165 PULIZIA GRUPPO DI.pdf"
             },
             {
               "nome": "CASTELLUCCIO PAOLA AGRITURISMO Fattura di vendita_2600219_20260622_163008 RIF. PIATTO PIANO DIAM 32 CM Basato su Consegne 260154. 260441..pdf",
@@ -8160,6 +8304,30 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FOODEX SRL Fattura di vendita_2600208_20260612_105758 RIF. GUARNIZIONE PORTA SCC, CM 61 DAL 042004 Basato su Ordini cli.pdf"
             },
             {
+              "nome": "FORTE MARIA Fattura di vendita_2600634_20261218_184113 RIF. Basato su Consegne 261056. 261076. 261077..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qi4orb4j3non5tbrucak7/FORTE-MARIA-Fattura-di-vendita_2600634_20261218_184113-RIF.-Basato-su-Consegne-261056.-261076.-261077..pdf?rlkey=yne9xftdbb9bda6vrxo5yzl7s&dl=0?raw=1",
+              "dimensione_kb": 65,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FORTE MARIA Fattura di vendita_2600634_20261218_184113 RIF. Basato su Consegne 261056. 261076. 261077..pdf"
+            },
+            {
+              "nome": "FORTE MARIA Fattura di vendita_2600635_20261218_184126 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/po8v2zfj9q16bck14q63d/FORTE-MARIA-Fattura-di-vendita_2600635_20261218_184126-RIF.-SMONTAGGIO-E-RIMONTAGGIO-FORNI-RATIONAL-E-SISTEMA-DI-ASPIRAZIONE-Basato-su.pdf?rlkey=xnxyi83a8t0lpx0msjfwm3in3&dl=0?raw=1",
+              "dimensione_kb": 69,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FORTE MARIA Fattura di vendita_2600635_20261218_184126 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE Basato su.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Fattura di vendita_2600641_20261221_203500 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/nvqkiqz65it4jmh9x41un/FORTE-MARIA-Fattura-di-vendita_2600641_20261221_203500-RIF.-KIT-MINI-POINT-DISPLAY-2-CIFRE-RADIOC.-DISTRIBUTORE-MAN.-TICKET-ROTOLO-2000.pdf?rlkey=79yhig1jgy6nqz2q69zzxxnqn&dl=0?raw=1",
+              "dimensione_kb": 61,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/FORTE MARIA Fattura di vendita_2600641_20261221_203500 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf"
+            },
+            {
               "nome": "FRATTA ENZO Fattura di vendita_2600029_20260801_133709 RIF. DETERSIVO Basato su Consegne 251414..pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -8734,6 +8902,14 @@
               "link": "https://www.dropbox.com/scl/fi/6b3windlbteupt3u96yi4/HOTEL-PISACANE-S.-R.-L.-Fattura-di-vendita_2600541_20261021_200332-RIF.-ECOCLEANER-TABS-150PZ-Basato-su-Consegne-260878..pdf?rlkey=rkkpxbvlpma6s5sqc7yk1hulw&dl=0?raw=1",
               "dimensione_kb": 60,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/HOTEL PISACANE S. R. L. Fattura di vendita_2600541_20261021_200332 RIF. ECOCLEANER TABS 150PZ Basato su Consegne 260878..pdf"
+            },
+            {
+              "nome": "HOTEL PISACANE S. R. L. Fattura di vendita_2600638_20261221_195044 RIF. DETERGENTE MACCHINA DA CAFFE' Basato su Ordini cliente 260636. Basato su.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/diux5s8pvnh88ogl8ebtv/HOTEL-PISACANE-S.-R.-L.-Fattura-di-vendita_2600638_20261221_195044-RIF.-DETERGENTE-MACCHINA-DA-CAFFE-Basato-su-Ordini-cliente-260636.-Basato-su.pdf?rlkey=1yfcn79up76ujayythzirjfrm&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/HOTEL PISACANE S. R. L. Fattura di vendita_2600638_20261221_195044 RIF. DETERGENTE MACCHINA DA CAFFE' Basato su Ordini cliente 260636. Basato su.pdf"
             },
             {
               "nome": "HOTEL SAN RAFFAELE SRL Fattura di vendita_2600474_20260911_103936 RIF. OFFERTA SPECIALE CALICI DISPONIBILI IN MAGAZZINO Basato su Offerte di vendita.pdf",
@@ -9768,6 +9944,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MADI SNC di DISMA CASELLA & C. Fattura di vendita_2600401_20260831_212546 RIF. DETERGENTE LAVASTOVIGLIE Basato su Ordini cliente 260397. Basato su Consegne.pdf"
             },
             {
+              "nome": "MADI SNC di DISMA CASELLA & C. Fattura di vendita_2600636_20261221_133330 RIF. DETERGENTE E BRILLANTANTE Basato su Consegne 261081. 261082..pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/8bdwmecau6mwulhg012wd/MADI-SNC-di-DISMA-CASELLA-C.-Fattura-di-vendita_2600636_20261221_133330-RIF.-DETERGENTE-E-BRILLANTANTE-Basato-su-Consegne-261081.-261082..pdf?rlkey=b2wavklo9hjonlj524wl2216b&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/MADI SNC di DISMA CASELLA & C. Fattura di vendita_2600636_20261221_133330 RIF. DETERGENTE E BRILLANTANTE Basato su Consegne 261081. 261082..pdf"
+            },
+            {
               "nome": "MAGONETTI SNC DI ANDREA GIORGETTI E CHIARA MAGONARA Fattura di vendita_2600209_20260612_142317 RIF. CONTENITORI ISOTERMICI Basato su Ordini cliente 260150. Basa CONTENITORE ISOTERMICO CON COPERCHI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -10126,6 +10310,14 @@
               "link": "https://www.dropbox.com/scl/fi/d97sp7wgesekt6iq8jsgc/PANAINO-SRL-UNIPERSONALE-Fattura-di-vendita_2600402_20260818_110332-RIF.-CARAFFA-GRADUATA-Basato-su-Ordini-cliente-260396..pdf?rlkey=m7ay27ljgh32kra985x9riuw2&dl=0?raw=1",
               "dimensione_kb": 66,
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/PANAINO SRL UNIPERSONALE Fattura di vendita_2600402_20260818_110332 RIF. CARAFFA GRADUATA Basato su Ordini cliente 260396..pdf"
+            },
+            {
+              "nome": "PANAINO SRL UNIPERSONALE Fattura di vendita_2600637_20261221_194523 RIF. ASSISTENZA SU CUOCIPASTA ZANUSSI 9PDX392112 MATRICOLA 63110001 REVISIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/e0eh4l3hjmmno2zrly9h5/PANAINO-SRL-UNIPERSONALE-Fattura-di-vendita_2600637_20261221_194523-RIF.-ASSISTENZA-SU-CUOCIPASTA-ZANUSSI-9PDX392112-MATRICOLA-63110001-REVISIONE.pdf?rlkey=l541thyvsfg2pzaq2is8185sy&dl=0?raw=1",
+              "dimensione_kb": 64,
+              "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/PANAINO SRL UNIPERSONALE Fattura di vendita_2600637_20261221_194523 RIF. ASSISTENZA SU CUOCIPASTA ZANUSSI 9PDX392112 MATRICOLA 63110001 REVISIONE.pdf"
             },
             {
               "nome": "PANIFICIO DOLCEPANE S.R.L. Fattura di vendita_2600507_20261012_200301 RIF. ASSISTENZA SU AFFETTATRICE ABM UNI 370 S MN MATRICOLA 220875 SISTEMAZIONE.pdf",
@@ -11352,7 +11544,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/FATTURE DI VENDITA PDF/ZANI STEFANO Fattura di vendita_2600471_20260909_193433 RIF. COPPIA GUIDE ARMADIO COLDLINE Basato su Ordini cliente 260260. Basato su.pdf"
             }
           ],
-          "_totale_file": 589
+          "_totale_file": 597
         },
         {
           "nome": "FATTURE DI VENDITA XML",
@@ -12753,6 +12945,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/FARINA IVAN Offerta di vendita_260561_20261117_234208.pdf"
             },
             {
+              "nome": "FARINA IVAN Offerta di vendita_260622_20261221_014514.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/g8xyv3bmhvlj6hfgoyjf4/FARINA-IVAN-Offerta-di-vendita_260622_20261221_014514.pdf?rlkey=pf9kse55trjpijbgojnfnm1ax&dl=0?raw=1",
+              "dimensione_kb": 91,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/FARINA IVAN Offerta di vendita_260622_20261221_014514.pdf"
+            },
+            {
               "nome": "FORASTIERO FRANCESCO Offerta di vendita_260188_20260526_183020.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -12767,6 +12967,22 @@
               "link": "https://www.dropbox.com/scl/fi/vxf8ooi1ujqmr4mvn1djb/FORASTIERO-FRANCESCO-Offerta-di-vendita_260292_20260725_110617-RIF.-ADDOLCITORE-MANUALE.pdf?rlkey=f9isfkm2e7anggo0bke03oy8w&dl=0?raw=1",
               "dimensione_kb": 75,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/FORASTIERO FRANCESCO Offerta di vendita_260292_20260725_110617 RIF. ADDOLCITORE MANUALE.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Offerta di vendita_260620_20261218_175402 RIF. TUBAZIONE INOX E ACCESSORI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ee47fwxki6xw2w1i9f182/FORTE-MARIA-Offerta-di-vendita_260620_20261218_175402-RIF.-TUBAZIONE-INOX-E-ACCESSORI.pdf?rlkey=9g4pruaoblpbw84dea6auuvvm&dl=0?raw=1",
+              "dimensione_kb": 78,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/FORTE MARIA Offerta di vendita_260620_20261218_175402 RIF. TUBAZIONE INOX E ACCESSORI.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Offerta di vendita_260621_20261218_180303 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5s1k94oac90vz89nie216/FORTE-MARIA-Offerta-di-vendita_260621_20261218_180303-RIF.-SMONTAGGIO-E-RIMONTAGGIO-FORNI-RATIONAL-E-SISTEMA-DI-ASPIRAZIONE.pdf?rlkey=k1r2rcndef29iwl4svl0cvyyg&dl=0?raw=1",
+              "dimensione_kb": 75,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/FORTE MARIA Offerta di vendita_260621_20261218_180303 RIF. SMONTAGGIO E RIMONTAGGIO FORNI RATIONAL E SISTEMA DI ASPIRAZIONE.pdf"
             },
             {
               "nome": "FRYLLOS DI VIOLA MICHELE Offerta di vendita_260438_20261010_133453.pdf",
@@ -13031,6 +13247,22 @@
               "link": "https://www.dropbox.com/scl/fi/c8iqbh6u3b9erfy8g86bx/HAPPY-MOMENTS-RESTAURANT-SERVICE-S.R.L.-Offerta-di-vendita_260349_20260811_173623-RIF.-AFFILACOLTELLO-MANUALE.pdf?rlkey=16epjhequvg2bell1q7f2sag0&dl=0?raw=1",
               "dimensione_kb": 74,
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/HAPPY MOMENTS RESTAURANT & SERVICE S.R.L. Offerta di vendita_260349_20260811_173623 RIF. AFFILACOLTELLO MANUALE.pdf"
+            },
+            {
+              "nome": "HOTEL SAN DOMENICO di CRECCA MARIANO Offerta di vendita_260626_20261221_201659.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/vjo1mfgj1us03rb9xspfn/HOTEL-SAN-DOMENICO-di-CRECCA-MARIANO-Offerta-di-vendita_260626_20261221_201659.pdf?rlkey=w3qsvz4boc797oul77wi7issa&dl=0?raw=1",
+              "dimensione_kb": 76,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/HOTEL SAN DOMENICO di CRECCA MARIANO Offerta di vendita_260626_20261221_201659.pdf"
+            },
+            {
+              "nome": "HOTEL SAN DOMENICO di CRECCA MARIANO Offerta di vendita_260627_20261221_202545.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/761lc58jtdvyi6ppd1ugz/HOTEL-SAN-DOMENICO-di-CRECCA-MARIANO-Offerta-di-vendita_260627_20261221_202545.pdf?rlkey=1q5x0r4u7mxnedb5i5wp4gwqa&dl=0?raw=1",
+              "dimensione_kb": 73,
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/HOTEL SAN DOMENICO di CRECCA MARIANO Offerta di vendita_260627_20261221_202545.pdf"
             },
             {
               "nome": "HOTEL SAN RAFFAELE SRL Offerta di vendita_260423_20260910_184922 RIF. PREZZI PER NUOVO ORDINE.pdf",
@@ -14425,7 +14657,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 356
+          "_totale_file": 361
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -21084,6 +21316,38 @@
                   "link": "https://www.dropbox.com/scl/fi/t41r39o7pobetytukj3bt/ACCIAIO-T-D-OFFERTA-4875-DEL-03_12_2026.pdf?rlkey=q645l6b38l6rkfhs7e9atywiq&dl=0?raw=1",
                   "dimensione_kb": 676,
                   "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_16 MONKEY SRLS TOP INOX SU MISURA ACCIAIO T&D RISORSE/ACCIAIO T&D OFFERTA 4875 DEL 03_12_2026.pdf"
+                }
+              ],
+              "_totale_file": 1
+            },
+            {
+              "nome": "2026_12_21 HOTEL SAN DOMENICO di CRECCA MARIANO BILANCIA E AFFETTATRICE RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_21 HOTEL SAN DOMENICO di CRECCA MARIANO BILANCIA E AFFETTATRICE RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "ITALIANA MACCHI Mach1005.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/v5nig9n7cnk3019bgiopq/ITALIANA-MACCHI-Mach1005.pdf?rlkey=87tugmq7sbnnllsu7i8yl6uwz&dl=0?raw=1",
+                  "dimensione_kb": 1330,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_21 HOTEL SAN DOMENICO di CRECCA MARIANO BILANCIA E AFFETTATRICE RISORSE/ITALIANA MACCHI Mach1005.pdf"
+                }
+              ],
+              "_totale_file": 1
+            },
+            {
+              "nome": "2026_12_21 PALERMO DI PALERMO DOMENICO & C. SAS FORNO SMEG MODELLO ALFA 43X MECCANICO RISORSE",
+              "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_21 PALERMO DI PALERMO DOMENICO & C. SAS FORNO SMEG MODELLO ALFA 43X MECCANICO RISORSE",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "ALFA43X_it-IT.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/vtm355rpqhfs1oxklxivs/ALFA43X_it-IT.pdf?rlkey=zyfrb0xe4yqfi2urn6q4yp7x3&dl=0?raw=1",
+                  "dimensione_kb": 602,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/2026_12_21 PALERMO DI PALERMO DOMENICO & C. SAS FORNO SMEG MODELLO ALFA 43X MECCANICO RISORSE/ALFA43X_it-IT.pdf"
                 }
               ],
               "_totale_file": 1
@@ -30238,7 +30502,7 @@
                           "nome": "PANAINO OFFERTA CONTENITORI.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": null,
+                          "link": "https://www.dropbox.com/scl/fi/jpea4p785t71idxpf0x11/PANAINO-OFFERTA-CONTENITORI.pdf?rlkey=tylpn32m0lygrhm6txgrajnhu&dl=0?raw=1",
                           "dimensione_kb": 71,
                           "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/Fino al 2025_12_31 ARCHIVIO OFFERTE/ARCHIVIO OFFERTE CLIENTI AL 2021/DA ARCHIVIARE/PANAINO OFFERTA CONTENITORI.pdf"
                         },
@@ -77245,7 +77509,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 5972
+          "_totale_file": 5974
         },
         {
           "nome": "ORDINI CLIENTE",
@@ -77523,6 +77787,22 @@
               "link": "https://www.dropbox.com/scl/fi/t1l73mrmf3ezikws4jwty/BAR-DEL-PONTE-CIRIMELE-ADRIANO-DI-DE-LUCA-GINA-Ordine-cliente_260507_20261015_102729-RIF.-DETERGENTE-COFFEE-CLEAN.pdf?rlkey=4z4o3iqv0jbma37i3a50o9n58&dl=0?raw=1",
               "dimensione_kb": 54,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Ordine cliente_260507_20261015_102729 RIF. DETERGENTE COFFEE CLEAN.pdf"
+            },
+            {
+              "nome": "BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Ordine cliente_260634_20261221_191240 RIF. DETERSIVI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/gtg8n5nguav453n0i3uba/BAR-DEL-PONTE-CIRIMELE-ADRIANO-DI-DE-LUCA-GINA-Ordine-cliente_260634_20261221_191240-RIF.-DETERSIVI.pdf?rlkey=9guxjlldtl48l27b188qtlm65&dl=0?raw=1",
+              "dimensione_kb": 66,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Ordine cliente_260634_20261221_191240 RIF. DETERSIVI.pdf"
+            },
+            {
+              "nome": "BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Ordine cliente_260635_20261221_191341 RIF. BRILLANTANTE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/pjszrfm2zcr2kkp7ifp8t/BAR-DEL-PONTE-CIRIMELE-ADRIANO-DI-DE-LUCA-GINA-Ordine-cliente_260635_20261221_191341-RIF.-BRILLANTANTE.pdf?rlkey=0efh9nz0ws6cz3gf870x6ba1s&dl=0?raw=1",
+              "dimensione_kb": 66,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/BAR DEL PONTE CIRIMELE ADRIANO DI DE LUCA GINA Ordine cliente_260635_20261221_191341 RIF. BRILLANTANTE.pdf"
             },
             {
               "nome": "BAR MILLE VOGLIE DI D'ANDREA SALVATORE ANDREA Ordine cliente_260207_20260615_103041 RIF. Riempi Bigne' Inox Basato su Offerte di vendita 260111..pdf",
@@ -78189,6 +78469,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260625_20261218_120621 RIF. CONTENITORI.pdf"
             },
             {
+              "nome": "DA SPECIFICARE Ordine cliente_260630_20261221_110710 RIF. COLTELLO.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/69q4zxt2d6cc5wunkf0it/DA-SPECIFICARE-Ordine-cliente_260630_20261221_110710-RIF.-COLTELLO.pdf?rlkey=8tnotgoj1nc4ioe9yvxs6ysz7&dl=0?raw=1",
+              "dimensione_kb": 62,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/DA SPECIFICARE Ordine cliente_260630_20261221_110710 RIF. COLTELLO.pdf"
+            },
+            {
               "nome": "DE CRISTOFARO FRANCESCO Ordine cliente_260510_20261017_112357.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78549,6 +78837,30 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/FORASTIERO FRANCESCO Ordine cliente_260603_20261212_095402 RIF. DETERGENTE COFFEE CLEAN 900 gr.pdf"
             },
             {
+              "nome": "FORTE MARIA Ordine cliente_260626_20261218_172954 RIF. COLTELLERIA.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/u1ia1v8p1d1f6m2cu7s5i/FORTE-MARIA-Ordine-cliente_260626_20261218_172954-RIF.-COLTELLERIA.pdf?rlkey=73hilfq00s4ljtcchunwmoauc&dl=0?raw=1",
+              "dimensione_kb": 54,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/FORTE MARIA Ordine cliente_260626_20261218_172954 RIF. COLTELLERIA.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Ordine cliente_260627_20261218_174321 RIF. DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5120dljvj7hqrc9ni5v39/FORTE-MARIA-Ordine-cliente_260627_20261218_174321-RIF.-DISPENSER-PELLICOLA-MOD.W450-KAREL-STRUTTURA-IN-ACCIAIO-INOX-RULLI-ASTINE-IN.pdf?rlkey=3j6r2lniaywrgr66yra8ovntc&dl=0?raw=1",
+              "dimensione_kb": 55,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/FORTE MARIA Ordine cliente_260627_20261218_174321 RIF. DISPENSER PELLICOLA MOD.W450 KAREL STRUTTURA IN ACCIAIO INOX, RULLI ASTINE IN.pdf"
+            },
+            {
+              "nome": "FORTE MARIA Ordine cliente_260637_20261221_203425 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2x227el4bvlex4kmltsly/FORTE-MARIA-Ordine-cliente_260637_20261221_203425-RIF.-KIT-MINI-POINT-DISPLAY-2-CIFRE-RADIOC.-DISTRIBUTORE-MAN.-TICKET-ROTOLO-2000.pdf?rlkey=kunsrdqtloogr100f0ywioy88&dl=0?raw=1",
+              "dimensione_kb": 75,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/FORTE MARIA Ordine cliente_260637_20261221_203425 RIF. KIT MINI POINT DISPLAY 2 CIFRE,RADIOC.,DISTRIBUTORE MAN. TICKET,ROTOLO 2000.pdf"
+            },
+            {
               "nome": "FRATTA ENZO Ordine cliente_260344_20260801_130614 RIF. DETERGENTE LAVABICCHIERI.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -78571,6 +78883,14 @@
               "link": "https://www.dropbox.com/scl/fi/pzfl5k7mw15otrdxoxs7k/FRYLLOS-DI-VIOLA-MICHELE-Ordine-cliente_260526_20261026_162701-RIF.-Basato-su-Offerte-di-vendita-260485..pdf?rlkey=k7z7nmq8gbdxnmifw1qfsxp9i&dl=0?raw=1",
               "dimensione_kb": 73,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/FRYLLOS DI VIOLA MICHELE Ordine cliente_260526_20261026_162701 RIF. Basato su Offerte di vendita 260485..pdf"
+            },
+            {
+              "nome": "G. E. F.LLI FIORETTI SRL Ordine cliente_260628_20261220_193404.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/29epki4bvcnebm75sgaeh/G.-E.-F.LLI-FIORETTI-SRL-Ordine-cliente_260628_20261220_193404.pdf?rlkey=uf3c7ebeohki25j5dn6f8qydn&dl=0?raw=1",
+              "dimensione_kb": 75,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/G. E. F.LLI FIORETTI SRL Ordine cliente_260628_20261220_193404.pdf"
             },
             {
               "nome": "G.E. F.LLI FIORETTI SRL Ordine cliente_260596_20261207_113337 RIF. Basato su Offerte di vendita 260603..pdf",
@@ -79059,6 +79379,14 @@
               "link": "https://www.dropbox.com/scl/fi/pv2sknfwwv04975ngh0f9/HOTEL-PISACANE-S.-R.-L.-Ordine-cliente_260263_20260710_115957-RIF.-ECOJETSAN.pdf?rlkey=w5rhogtgcx2plefilxrgt95sq&dl=0?raw=1",
               "dimensione_kb": 56,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/HOTEL PISACANE S. R. L. Ordine cliente_260263_20260710_115957 RIF. ECOJETSAN.pdf"
+            },
+            {
+              "nome": "HOTEL PISACANE S. R. L. Ordine cliente_260636_20261221_195008 RIF. DETERGENTE MACCHINA DA CAFFE'.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/ohrtlrnri240i71c9vg9b/HOTEL-PISACANE-S.-R.-L.-Ordine-cliente_260636_20261221_195008-RIF.-DETERGENTE-MACCHINA-DA-CAFFE.pdf?rlkey=kmyfvxh59m3rylo91lebf8lzx&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/HOTEL PISACANE S. R. L. Ordine cliente_260636_20261221_195008 RIF. DETERGENTE MACCHINA DA CAFFE'.pdf"
             },
             {
               "nome": "HOTEL SAN RAFFAELE SRL Ordine cliente_260447_20260911_103839 RIF. OFFERTA SPECIALE CALICI DISPONIBILI IN MAGAZZINO Basato su Offerte di vendita.pdf",
@@ -79565,6 +79893,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/LACAVA VINCENZO SOCIETA' A RESPONSABILITA' LIMITATA BAR SMILE Ordine cliente_260429_20260902_175237 RIF. DETERGENTE LAVABICCHIERI.pdf"
             },
             {
+              "nome": "LACAVA VINCENZO SOCIETA' A RESPONSABILITA' LIMITATA BAR SMILE Ordine cliente_260633_20261221_190824 RIF. DETERSIVI 4 DET.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/urf8mbwfm58koje3zfwb3/LACAVA-VINCENZO-SOCIETA-A-RESPONSABILITA-LIMITATA-BAR-SMILE-Ordine-cliente_260633_20261221_190824-RIF.-DETERSIVI-4-DET.pdf?rlkey=sxy4bb1x192yq84ouhl7tlsv1&dl=0?raw=1",
+              "dimensione_kb": 66,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/LACAVA VINCENZO SOCIETA' A RESPONSABILITA' LIMITATA BAR SMILE Ordine cliente_260633_20261221_190824 RIF. DETERSIVI 4 DET.pdf"
+            },
+            {
               "nome": "LANTERNA VERDE di RUGGIERO SALVATORE Ordine cliente_260147_20260515_120044 RIF. DETERGENTE RATIONAL ROSSO QTA' 2.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -79835,6 +80171,14 @@
               "link": "https://www.dropbox.com/scl/fi/ny0whzbnw4bliqsfg124g/MADI-SNC-di-DISMA-CASELLA-C.-Ordine-cliente_260397_20260817_165231-RIF.-DETERGENTE-LAVASTOVIGLIE.pdf?rlkey=kilvzo9vbn72hsdsw9zhgxk3w&dl=0?raw=1",
               "dimensione_kb": 65,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MADI SNC di DISMA CASELLA & C. Ordine cliente_260397_20260817_165231 RIF. DETERGENTE LAVASTOVIGLIE.pdf"
+            },
+            {
+              "nome": "MADI SNC di DISMA CASELLA & C. Ordine cliente_260631_20261221_133102 RIF. DETERSIVI.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/80x95vj6vbwbieuc1y1eo/MADI-SNC-di-DISMA-CASELLA-C.-Ordine-cliente_260631_20261221_133102-RIF.-DETERSIVI.pdf?rlkey=57tenc5r93tgcjn9akspq47ka&dl=0?raw=1",
+              "dimensione_kb": 67,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/MADI SNC di DISMA CASELLA & C. Ordine cliente_260631_20261221_133102 RIF. DETERSIVI.pdf"
             },
             {
               "nome": "MAGONETTI SNC DI ANDREA GIORGETTI E CHIARA MAGONARA Ordine cliente_260150_20260516_165845 RIF. CONTENITORE ISOTERMICO CON COPERCHIO LT 53.pdf",
@@ -80669,6 +81013,14 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/SOCIETA' AGRICOLA AI CARCONI srls di GIUSEPPE GIOIA Ordine cliente_260541_20261103_173738 RIF. SOLUZIONE 2 - REPARTO LAVAGGIO E REPARTO PREPARAZIONE E COTTURA - RIF. CHIAMATA.pdf"
             },
             {
+              "nome": "SOCIETA' COOPERATIVA MULTISERVICE SUD COOPERATIVA SOCIALE Ordine cliente_260632_20261221_174820 RIF. APRISCATOLE DA BANCO E FRUSTE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2kim4l0q2jhbnfgf0lug8/SOCIETA-COOPERATIVA-MULTISERVICE-SUD-COOPERATIVA-SOCIALE-Ordine-cliente_260632_20261221_174820-RIF.-APRISCATOLE-DA-BANCO-E-FRUSTE.pdf?rlkey=ytn0g0sei5lg25eivx6ensi16&dl=0?raw=1",
+              "dimensione_kb": 58,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/SOCIETA' COOPERATIVA MULTISERVICE SUD COOPERATIVA SOCIALE Ordine cliente_260632_20261221_174820 RIF. APRISCATOLE DA BANCO E FRUSTE.pdf"
+            },
+            {
               "nome": "SUANNO '89 S.r.l. Ordine cliente_260502_20261013_103941 RIF. RESISTENZA 2520W 220V.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -80835,6 +81187,14 @@
               "link": "https://www.dropbox.com/scl/fi/b5tv6ejad1hjpmorh6elv/TRATTORIA-DEL-PELLEGRINO-di-PETTINATO-GIOVANNINA-Ordine-cliente_260382_20260811_111751-RIF.-DETERGENTE-LAVASTOVIGLIE.pdf?rlkey=8t23eqi45y7f3m9t5icikpdst&dl=0?raw=1",
               "dimensione_kb": 66,
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA Ordine cliente_260382_20260811_111751 RIF. DETERGENTE LAVASTOVIGLIE.pdf"
+            },
+            {
+              "nome": "TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA Ordine cliente_260623_20261218_182743 RIF. ARMADIO DI STAGIONATURA FRIULINOX AROMA.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/r17xwab2zlqt1vhrzhnuf/TRATTORIA-DEL-PELLEGRINO-di-PETTINATO-GIOVANNINA-Ordine-cliente_260623_20261218_182743-RIF.-ARMADIO-DI-STAGIONATURA-FRIULINOX-AROMA.pdf?rlkey=lv1aqwbkm9s2h5uln8fa952jy&dl=0?raw=1",
+              "dimensione_kb": 71,
+              "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/TRATTORIA DEL PELLEGRINO di PETTINATO GIOVANNINA Ordine cliente_260623_20261218_182743 RIF. ARMADIO DI STAGIONATURA FRIULINOX AROMA.pdf"
             },
             {
               "nome": "TRATTORIA TICCIABBACA di MAIORANA FRANCESCA Ordine cliente_260224_20260622_101616 RIF. CUCINA 4 FUOCHI MODULAR Basato su Offerte di vendita 260226..pdf",
@@ -81037,7 +81397,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/ORDINI CLIENTE/ZM RIPARAZIONI DI ZACCARA MARIO Ordine cliente_260498_20261009_123654 RIF. MACINE CONICHE X MC99CONIK.pdf"
             }
           ],
-          "_totale_file": 473
+          "_totale_file": 485
         }
       ],
       "file": [
