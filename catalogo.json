@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-22T11:25:07Z",
-  "totale_file": 29405,
+  "generato": "2026-12-24T01:47:27Z",
+  "totale_file": 29410,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -86025,7 +86025,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8082,
+      "totale_file": 8087,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -113459,6 +113459,54 @@
                     }
                   ],
                   "_totale_file": 4
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_23",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600554 DEL 2026_10_28.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/8vsfa17s051y447ngsucn/FATTURA-2600554-DEL-2026_10_28.pdf?rlkey=qe1bdpncvit6hxjhu83weibl3&dl=0?raw=1",
+                      "dimensione_kb": 64,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23/FATTURA 2600554 DEL 2026_10_28.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600555 DEL 2026_10_28.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/f6fvp578gliswg5h5xvrt/FATTURA-2600555-DEL-2026_10_28.pdf?rlkey=54xl63f0cojq3ytlyy7e5a5cx&dl=0?raw=1",
+                      "dimensione_kb": 62,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23/FATTURA 2600555 DEL 2026_10_28.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600623 DEL 2026_12_16.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/ry9zsat3fvidquhmrnp7w/FATTURA-2600623-DEL-2026_12_16.pdf?rlkey=v4w6o0becid4p6iot4qe71560&dl=0?raw=1",
+                      "dimensione_kb": 63,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23/FATTURA 2600623 DEL 2026_12_16.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600644 DEL 2026_12_23.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/bst0d4y6ff1ws6tibgl6p/FATTURA-2600644-DEL-2026_12_23.pdf?rlkey=djbu8dn7yg44w147zwa51ldcy&dl=0?raw=1",
+                      "dimensione_kb": 64,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23/FATTURA 2600644 DEL 2026_12_23.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE C051685.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/pln9wwbsguu5q1c9hejau/SITUAZIONE-CONTABILE-C051685.pdf?rlkey=uly4rlmhkx8qhptangjrnoh5o&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/SITUAZIONE CONTABILE AL 2026_12_23/SITUAZIONE CONTABILE C051685.pdf"
+                    }
+                  ],
+                  "_totale_file": 5
                 }
               ],
               "file": [
@@ -113567,7 +113615,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/TAVERNA DEL BUONGUSTAIO/_CLIENTE C051685 TAVERNA DEL BUONGUSTAIO.txt"
                 }
               ],
-              "_totale_file": 17
+              "_totale_file": 22
             },
             {
               "nome": "TIME OUT FIMAANG SRLS",
@@ -116973,7 +117021,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1415
+          "_totale_file": 1420
         },
         {
           "nome": "LAVELLO",
@@ -130269,7 +130317,7 @@
                                   "nome": "E60SI17062594694.xml",
                                   "tipo": "File",
                                   "icona": "📎",
-                                  "link": "https://www.dropbox.com/scl/fi/1us72wvzqcrk0f3j47svo/E60SI17062594694.xml?rlkey=3184s0o18vs783ro9rz33im0q&dl=0?raw=1",
+                                  "link": null,
                                   "dimensione_kb": 9,
                                   "path": "/HUB DOCUMENTALE/CLIENTI/NEMOLI/GMT/GMT SRL AREA TECNICA/RATIONAL XS TRIFASE GMT/E60SI17062594694/startexec/E60SI17062594694.xml"
                                 }
@@ -130318,7 +130366,7 @@
                           "nome": "schematics (2).pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/r3h7p8quoz4nu3pp1a6by/schematics-2.pdf?rlkey=i2gpiy77c60fa3hkelfp6ad3e&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 136,
                           "path": "/HUB DOCUMENTALE/CLIENTI/NEMOLI/GMT/GMT SRL AREA TECNICA/RATIONAL XS TRIFASE GMT/schematics (2).pdf"
                         }
@@ -131955,7 +132003,7 @@
                   "nome": "Fattura di vendita_210239_20230414_105321.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/4yubcu4ia7kll990uudkr/Fattura-di-vendita_210239_20230414_105321.pdf?rlkey=73p6dqqo45kkpczxqrwcy2x28&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 76,
                   "path": "/HUB DOCUMENTALE/CLIENTI/NEMOLI/GRAN SOLE/Fattura di vendita_210239_20230414_105321.pdf"
                 },
@@ -139934,7 +139982,7 @@
                   "nome": "_CLIENTE CO52116 RISTORANTE TAVERNA ANTICA SRLS.txt",
                   "tipo": "Testo",
                   "icona": "📃",
-                  "link": "https://www.dropbox.com/scl/fi/jo3wc4qtz38tx4izbf05s/_CLIENTE-CO52116-RISTORANTE-TAVERNA-ANTICA-SRLS.txt?rlkey=emnz43ad3tgtwkeq3x6lrrmww&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 0,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/RISTORANTE TAVERNA ANTICA SRLS/_CLIENTE CO52116 RISTORANTE TAVERNA ANTICA SRLS.txt"
                 }
@@ -139966,7 +140014,7 @@
                   "nome": "SAGEFRA DISEGNO SCAFFALE LAVAGGIO MODIFICATO_28_10_2021.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": "https://www.dropbox.com/scl/fi/1b076f6ukea1h501xz3kn/SAGEFRA-DISEGNO-SCAFFALE-LAVAGGIO-MODIFICATO_28_10_2021.pdf?rlkey=two1fgb0bt9cd5lci9uh2o4s6&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 300,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/SAGEFRA/SAGEFRA DISEGNO SCAFFALE LAVAGGIO MODIFICATO_28_10_2021.pdf"
                 },
@@ -140002,7 +140050,7 @@
                       "nome": "IFI ORDINE D'ACQUISTO DEL 26_11_2024.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": "https://www.dropbox.com/scl/fi/i0q7mdfhrqpv15tkj5p38/IFI-ORDINE-D-ACQUISTO-DEL-26_11_2024.pdf?rlkey=droi5jp613ljgt0r9f52oogt8&dl=0?raw=1",
+                      "link": null,
                       "dimensione_kb": 7400,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/SAILOR/SAILOR'S FORNITURA DICEMBRE 2024/IFI ORDINE D'ACQUISTO DEL 26_11_2024.pdf"
                     },
