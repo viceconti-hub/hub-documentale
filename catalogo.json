@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-24T09:56:34Z",
-  "totale_file": 29467,
+  "generato": "2026-12-24T11:02:07Z",
+  "totale_file": 29469,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -256281,7 +256281,7 @@
       "nome": "BANCHE E PAGAMENTI",
       "descrizione": "Pagamenti in entrata e in uscita",
       "icona": "🏦",
-      "totale_file": 2522,
+      "totale_file": 2524,
       "cartelle": [
         {
           "nome": "PAGAMENTI IN ENTRATA",
@@ -277557,6 +277557,22 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/AIRFAN Dettaglio bonifico istantaneo DEL 22_05_2026 SU VOSTRA BANCA INTESA.pdf"
             },
             {
+              "nome": "ALAGIA STEFANO Dettaglio bonifico istantaneo DEL 23_12_2026 BIS.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/mjpwwm0ffe90vqv7wdat2/ALAGIA-STEFANO-Dettaglio-bonifico-istantaneo-DEL-23_12_2026-BIS.pdf?rlkey=cw71glup57wvwuozkwh1ncytu&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ALAGIA STEFANO Dettaglio bonifico istantaneo DEL 23_12_2026 BIS.pdf"
+            },
+            {
+              "nome": "ALAGIA STEFANO Dettaglio bonifico istantaneo DEL 23_12_2026.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/qhsb9uvr7i0elosv5znio/ALAGIA-STEFANO-Dettaglio-bonifico-istantaneo-DEL-23_12_2026.pdf?rlkey=ojz2yxon204pj67olqss7w34s&dl=0?raw=1",
+              "dimensione_kb": 108,
+              "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ALAGIA STEFANO Dettaglio bonifico istantaneo DEL 23_12_2026.pdf"
+            },
+            {
               "nome": "AMETRANO BONIFICO ISTANTANEO SMART CBI - Firma DEL 16_04_2026.pdf",
               "tipo": "PDF",
               "icona": "📄",
@@ -278837,7 +278853,7 @@
               "path": "/HUB DOCUMENTALE/BANCHE E PAGAMENTI/PAGAMENTI IN USCITA BONIFICI/ZINCO GROUP Dettaglio bonifico istantaneo DEL 15_12_2026.pdf"
             }
           ],
-          "_totale_file": 2413
+          "_totale_file": 2415
         }
       ],
       "file": []
