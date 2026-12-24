@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-24T07:39:44Z",
-  "totale_file": 29430,
+  "generato": "2026-12-24T09:56:34Z",
+  "totale_file": 29467,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -210035,7 +210035,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5452,
+      "totale_file": 5489,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -210138,6 +210138,14 @@
               "link": "https://www.dropbox.com/scl/fi/61ignserwdf044reveu7n/ACCIAIO-T-D-DTVEN-002874-2025.pdf?rlkey=50tcukxe4xxo59xebxxd92gh4&dl=0?raw=1",
               "dimensione_kb": 561,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ACCIAIO T&D DTVEN-002874-2025.pdf"
+            },
+            {
+              "nome": "ACCIAIO T&D ENTRATA MERCI 2859 E 2861 DA FATTURA 2183.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/2brbohbx73vky8xf5v8zu/ACCIAIO-T-D-ENTRATA-MERCI-2859-E-2861-DA-FATTURA-2183.pdf?rlkey=rezrrg919qxnhkn7ecdadyf44&dl=0?raw=1",
+              "dimensione_kb": 621,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ACCIAIO T&D ENTRATA MERCI 2859 E 2861 DA FATTURA 2183.pdf"
             },
             {
               "nome": "ACCIAIO T. & D. SRL Entrata merci da fornitore_260118_20260615_164430 RIF. Basato su Ordini d'acquisto 260079. 260088. 260117. 260133..pdf",
@@ -211788,7 +211796,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 216
+          "_totale_file": 217
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
@@ -211900,6 +211908,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/A.T.A SRL_0001526I_2026-10-15.xml"
             },
             {
+              "nome": "A.T.A SRL_0001827I_2026-12-03.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/uh7uppq48d72ni47npzsa/A.T.A-SRL_0001827I_2026-12-03.xml?rlkey=q6mmydjw7wjab1u6vmwhi2660&dl=0?raw=1",
+              "dimensione_kb": 7,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/A.T.A SRL_0001827I_2026-12-03.xml"
+            },
+            {
               "nome": "ACCIAIO T. & D. SRL_1009_2026-06-12.xml",
               "tipo": "File",
               "icona": "📎",
@@ -211978,6 +211994,14 @@
               "link": "https://www.dropbox.com/scl/fi/qgbu6qrunasly9ou0zw5s/ACCIAIO-T.-D.-SRL_2044_2025-11-28.xml?rlkey=pohcfje8w92vjjr6qgy8qbyg1&dl=0?raw=1",
               "dimensione_kb": 11,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ACCIAIO T. & D. SRL_2044_2025-11-28.xml"
+            },
+            {
+              "nome": "ACCIAIO T. & D. SRL_2183_2026-12-22.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/bx6ekm5enzuo4ia1kmb7k/ACCIAIO-T.-D.-SRL_2183_2026-12-22.xml?rlkey=v8ectbel59oumydi4bgd168x0&dl=0?raw=1",
+              "dimensione_kb": 20,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ACCIAIO T. & D. SRL_2183_2026-12-22.xml"
             },
             {
               "nome": "ACCIAIO T. & D. SRL_2232_2025-12-23.xml",
@@ -212228,6 +212252,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ALD Automotive Italia S.r.l_INR1524396_2026-11-01.xml"
             },
             {
+              "nome": "ALD Automotive Italia S.r.l_INR1678548_2026-12-01.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/xkep4o06abosawno8h0r7/ALD-Automotive-Italia-S.r.l_INR1678548_2026-12-01.xml?rlkey=rkwk4lm49p2maqns7feyhiz2c&dl=0?raw=1",
+              "dimensione_kb": 7,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ALD Automotive Italia S.r.l_INR1678548_2026-12-01.xml"
+            },
+            {
               "nome": "ARISTARCO S.P.A_1961_2025-05-16.xml",
               "tipo": "File",
               "icona": "📎",
@@ -212314,6 +212346,22 @@
               "link": "https://www.dropbox.com/scl/fi/c1vocdcsf2ho3brc42jve/ARISTARCO-S.P.A_5571_2026-11-27.xml?rlkey=ynbo4n6176b9lmlbzwqxv36hk&dl=0?raw=1",
               "dimensione_kb": 20,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ARISTARCO S.P.A_5571_2026-11-27.xml"
+            },
+            {
+              "nome": "ARISTARCO S.P.A_5836_2026-12-15.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/i27bvt6iawko6dgssjtvc/ARISTARCO-S.P.A_5836_2026-12-15.xml?rlkey=d62zladhiyhd03ug6gzdg0efd&dl=0?raw=1",
+              "dimensione_kb": 20,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ARISTARCO S.P.A_5836_2026-12-15.xml"
+            },
+            {
+              "nome": "ARISTARCO S.P.A_5980_2026-12-21.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/7qrsux7upontwfxmqz3wn/ARISTARCO-S.P.A_5980_2026-12-21.xml?rlkey=5bp3uvjj7u67a0dvji0cv1zbs&dl=0?raw=1",
+              "dimensione_kb": 18,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ARISTARCO S.P.A_5980_2026-12-21.xml"
             },
             {
               "nome": "ARISTARCO S.P.A_789_2025-02-28.xml",
@@ -212658,6 +212706,14 @@
               "link": "https://www.dropbox.com/scl/fi/qvws9qvbwzja0uonwobqj/ARVAL-SERVICE-LEASE-ITALIA-SPA_FC0014892327_2026-11-11.xml?rlkey=rh88xz4ai452b2xlmgk4qchc2&dl=0?raw=1",
               "dimensione_kb": 5,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ARVAL SERVICE LEASE ITALIA SPA_FC0014892327_2026-11-11.xml"
+            },
+            {
+              "nome": "ARVAL SERVICE LEASE ITALIA SPA_FC0015061991_2026-12-11.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/qbbe67zrmu2ja0re8722t/ARVAL-SERVICE-LEASE-ITALIA-SPA_FC0015061991_2026-12-11.xml?rlkey=uroi7acn1gm8oi7y2aq2w652j&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ARVAL SERVICE LEASE ITALIA SPA_FC0015061991_2026-12-11.xml"
             },
             {
               "nome": "ARVAL SERVICE LEASE ITALIA SPA_FD0011597967_2025-03-12.xml",
@@ -213460,6 +213516,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/BPER Banca S.p.A_05387-4161574758-76_2025-11-04.xml"
             },
             {
+              "nome": "BPER Banca S.p.A_05387-4161701450-76_2026-12-02.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/lmv05kjkb4wsij4gf68fb/BPER-Banca-S.p.A_05387-4161701450-76_2026-12-02.xml?rlkey=eju1d904rc687rcyxyfxxs5hb&dl=0?raw=1",
+              "dimensione_kb": 4,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/BPER Banca S.p.A_05387-4161701450-76_2026-12-02.xml"
+            },
+            {
               "nome": "BPER Banca S.p.A_05387-4161740562-76_2025-12-02.xml",
               "tipo": "File",
               "icona": "📎",
@@ -213692,6 +213756,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/BRT S.p.A_668353 (996)_2025-10-31.xml"
             },
             {
+              "nome": "BRT S.p.A_686537 (996)_2026-11-30.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/xdji48owbog78a70ixbry/BRT-S.p.A_686537-996-_2026-11-30.xml?rlkey=lttrc1b0w8gsxctirxb8aowbq&dl=0?raw=1",
+              "dimensione_kb": 232,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/BRT S.p.A_686537 (996)_2026-11-30.xml"
+            },
+            {
               "nome": "BRT S.p.A_736993 (996)_2025-11-30.xml",
               "tipo": "File",
               "icona": "📎",
@@ -213922,6 +213994,14 @@
               "link": "https://www.dropbox.com/scl/fi/mswv1ya1xvsa0k0gg7a1g/C.T.-SERVICE-SRLS-UNIPERSONALE_0002742026_2026-10-31.xml?rlkey=bjupew32bb9jykux0k1t9rqk7&dl=0?raw=1",
               "dimensione_kb": 4,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/C.T. SERVICE SRLS UNIPERSONALE_0002742026_2026-10-31.xml"
+            },
+            {
+              "nome": "C.T. SERVICE SRLS UNIPERSONALE_0003142026_2026-11-30.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/sxujibxas43ymk9100t81/C.T.-SERVICE-SRLS-UNIPERSONALE_0003142026_2026-11-30.xml?rlkey=14x9bcb2yh26vonpl3fvekp6y&dl=0?raw=1",
+              "dimensione_kb": 4,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/C.T. SERVICE SRLS UNIPERSONALE_0003142026_2026-11-30.xml"
             },
             {
               "nome": "C.T. SERVICE SRLS UNIPERSONALE_0003242025_2025-12-31.xml",
@@ -214364,6 +214444,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/COLD LINE S.r.L_006820E_2025-12-15.xml"
             },
             {
+              "nome": "COLD LINE S.r.L_007075E_2026-12-10.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/ttv3dkoxhucz7h0kmbpuw/COLD-LINE-S.r.L_007075E_2026-12-10.xml?rlkey=y4xw2zpqt9yjax77dnve50ng2&dl=0?raw=1",
+              "dimensione_kb": 12,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/COLD LINE S.r.L_007075E_2026-12-10.xml"
+            },
+            {
               "nome": "COMENDA ALI GROUP SRL_2025-VIC-0252971_2025-07-16.xml",
               "tipo": "File",
               "icona": "📎",
@@ -214578,6 +214666,14 @@
               "link": "https://www.dropbox.com/scl/fi/1oitmafam9f1mkm9h697h/CUPPONE-S.R.L_03054V_2025-10-24.xml?rlkey=pd3p3sg23cikigi4v9vu6hvom&dl=0?raw=1",
               "dimensione_kb": 5,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/CUPPONE S.R.L_03054V_2025-10-24.xml"
+            },
+            {
+              "nome": "CUPPONE S.R.L_03592V_2026-12-14.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/flkylno1s19254gloywfk/CUPPONE-S.R.L_03592V_2026-12-14.xml?rlkey=rultnztx42742bujsectjf4e8&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/CUPPONE S.R.L_03592V_2026-12-14.xml"
             },
             {
               "nome": "Cimbali Group S.p.A_0010000495_2025-01-20.xml",
@@ -215068,6 +215164,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DE LUCA SRL_012442_2025-10-17.xml"
             },
             {
+              "nome": "DE LUCA SRL_014343_2026-12-02.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/8u212gg7rqn09yqmv2jxt/DE-LUCA-SRL_014343_2026-12-02.xml?rlkey=0to8lncstvvnl6yjak9cpocg1&dl=0?raw=1",
+              "dimensione_kb": 15,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DE LUCA SRL_014343_2026-12-02.xml"
+            },
+            {
               "nome": "DE LUCA SRL_015788_2024-12-24.xml",
               "tipo": "File",
               "icona": "📎",
@@ -215124,12 +215228,28 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DINI ARGEO SRL_575200_2026-11-30.xml"
             },
             {
+              "nome": "DINI ARGEO SRL_586900_2026-12-14.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/vg0zcsusiob81ljt6stsf/DINI-ARGEO-SRL_586900_2026-12-14.xml?rlkey=icjcc0oaqg28srey7t6qhz6b0&dl=0?raw=1",
+              "dimensione_kb": 156,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DINI ARGEO SRL_586900_2026-12-14.xml"
+            },
+            {
               "nome": "DINI ARGEO SRL_62400_2025-02-18.xml",
               "tipo": "File",
               "icona": "📎",
               "link": "https://www.dropbox.com/scl/fi/oro3sgx7tvyvy1g3aetv0/DINI-ARGEO-SRL_62400_2025-02-18.xml?rlkey=avpr7znweeiof8i18kbvtwdib&dl=0?raw=1",
               "dimensione_kb": 147,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DINI ARGEO SRL_62400_2025-02-18.xml"
+            },
+            {
+              "nome": "DK Srls Detergenza Professionale_1016M_2026-12-03.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/cjg71msl0j2wyf16jjpjs/DK-Srls-Detergenza-Professionale_1016M_2026-12-03.xml?rlkey=ct8rj2ac6popmfn58pgeq2blh&dl=0?raw=1",
+              "dimensione_kb": 4,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/DK Srls Detergenza Professionale_1016M_2026-12-03.xml"
             },
             {
               "nome": "DK Srls Detergenza Professionale_995M_2026-11-12.xml",
@@ -215242,6 +215362,14 @@
               "link": "https://www.dropbox.com/scl/fi/drh1aqldgjiyk4t16o396/ELETTRO-2D-s.r.l_16082025_2025-11-19.xml?rlkey=9tle0ku4pprb9e7g0p41memu3&dl=0?raw=1",
               "dimensione_kb": 76,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ELETTRO 2D s.r.l_16082025_2025-11-19.xml"
+            },
+            {
+              "nome": "ELETTRO 2D s.r.l_18082026_2026-12-15.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/2a0mr2ezcys0gj0b0lvp5/ELETTRO-2D-s.r.l_18082026_2026-12-15.xml?rlkey=64ylgh9sz9mt5bcd2lq62we4g&dl=0?raw=1",
+              "dimensione_kb": 71,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ELETTRO 2D s.r.l_18082026_2026-12-15.xml"
             },
             {
               "nome": "ELETTRO 2D s.r.l_5682025_2025-04-28.xml",
@@ -215532,6 +215660,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Enel Energia S.p.A_005476739263_2026-10-10.xml"
             },
             {
+              "nome": "Enel Energia S.p.A_005497205798_2026-12-11.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/wwwaz9tvtanv7zyl9z3ku/Enel-Energia-S.p.A_005497205798_2026-12-11.xml?rlkey=mburvh6ieraf5qi0kwm08rwas&dl=0?raw=1",
+              "dimensione_kb": 32,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Enel Energia S.p.A_005497205798_2026-12-11.xml"
+            },
+            {
               "nome": "EniMoov S.p.A_2026-FE18740-1602_2026-04-10.xml",
               "tipo": "File",
               "icona": "📎",
@@ -215804,6 +215940,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/FIMAR s.p.a_19028_2025-12-11.xml"
             },
             {
+              "nome": "FIMAR s.p.a_19132_2026-12-11.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/h399r1wumn03wxv18j8fw/FIMAR-s.p.a_19132_2026-12-11.xml?rlkey=h9jxz7hwir3t3ohq2bkxbfutn&dl=0?raw=1",
+              "dimensione_kb": 122,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/FIMAR s.p.a_19132_2026-12-11.xml"
+            },
+            {
               "nome": "FIMAR s.p.a_19605_2025-12-19.xml",
               "tipo": "File",
               "icona": "📎",
@@ -216018,6 +216162,14 @@
               "link": "https://www.dropbox.com/scl/fi/noc6r3rl8zrzbindup870/Fama-Industrie-Srl_2026-FCLI-0001893_2026-05-04.xml?rlkey=i47897j8vdzn8w6b7uylhgl41&dl=0?raw=1",
               "dimensione_kb": 396,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Fama Industrie Srl_2026-FCLI-0001893_2026-05-04.xml"
+            },
+            {
+              "nome": "Fama Industrie Srl_2026-FCLI-0004990_2026-12-14.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/6i7ec482lsk9699pncwhe/Fama-Industrie-Srl_2026-FCLI-0004990_2026-12-14.xml?rlkey=823oekna5iax956aulznfo88w&dl=0?raw=1",
+              "dimensione_kb": 395,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Fama Industrie Srl_2026-FCLI-0004990_2026-12-14.xml"
             },
             {
               "nome": "Fattura_0000005424517352.pdf",
@@ -216884,6 +217036,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00009427532026_2026-11-25.xml"
             },
             {
+              "nome": "Grenke Italia S.p.A_00009836042026_2026-12-17.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/bijfmvc8l65x0sr8zpzit/Grenke-Italia-S.p.A_00009836042026_2026-12-17.xml?rlkey=ts1j3y8fgox1bwm6u4xrxjxmp&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00009836042026_2026-12-17.xml"
+            },
+            {
               "nome": "Grenke Italia S.p.A_00009848152025_2025-12-17.xml",
               "tipo": "File",
               "icona": "📎",
@@ -216908,6 +217068,22 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00009938592025_2025-12-17.xml"
             },
             {
+              "nome": "Grenke Italia S.p.A_00010031252026_2026-12-17.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/n4yoiiujg4z28s3cz8asa/Grenke-Italia-S.p.A_00010031252026_2026-12-17.xml?rlkey=zr6ath1bjp55bjfi9jcjprcyr&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00010031252026_2026-12-17.xml"
+            },
+            {
+              "nome": "Grenke Italia S.p.A_00010305482026_2026-12-17.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/xs7cecbvsbvs71o5ql3yq/Grenke-Italia-S.p.A_00010305482026_2026-12-17.xml?rlkey=04f9fy1pre9whysuhsi7wmeju&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00010305482026_2026-12-17.xml"
+            },
+            {
               "nome": "Grenke Italia S.p.A_00011964542025_2025-12-18.xml",
               "tipo": "File",
               "icona": "📎",
@@ -216930,6 +217106,30 @@
               "link": "https://www.dropbox.com/scl/fi/1fzreotaqzcf1u4c6ikrm/Grenke-Italia-S.p.A_00011986682025_2025-12-18.xml?rlkey=5qnlctuzwvblxg0ols9iesojd&dl=0?raw=1",
               "dimensione_kb": 6,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00011986682025_2025-12-18.xml"
+            },
+            {
+              "nome": "Grenke Italia S.p.A_00012679652026_2026-12-18.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/aiih31suvcjqi0yy4uok1/Grenke-Italia-S.p.A_00012679652026_2026-12-18.xml?rlkey=cwuw5vydbrlsov2hadxdi49ec&dl=0?raw=1",
+              "dimensione_kb": 6,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00012679652026_2026-12-18.xml"
+            },
+            {
+              "nome": "Grenke Italia S.p.A_00012680322026_2026-12-18.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/f44f0ik4swmni219nel5z/Grenke-Italia-S.p.A_00012680322026_2026-12-18.xml?rlkey=puepb6nrfxroty1z2j7cf45nt&dl=0?raw=1",
+              "dimensione_kb": 6,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00012680322026_2026-12-18.xml"
+            },
+            {
+              "nome": "Grenke Italia S.p.A_00012698942026_2026-12-18.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/4xqe5u0abx9abqwhl0d11/Grenke-Italia-S.p.A_00012698942026_2026-12-18.xml?rlkey=if3ce9epzuhikm6o8swtx9qhf&dl=0?raw=1",
+              "dimensione_kb": 6,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Grenke Italia S.p.A_00012698942026_2026-12-18.xml"
             },
             {
               "nome": "HENDI Italia S.R.L_RI250200979_2025-02-17.xml",
@@ -217146,6 +217346,14 @@
               "link": "https://www.dropbox.com/scl/fi/7e92ny1gmpt6dljjiy7bv/IDEAS.R.L_323A_2025-10-31.xml?rlkey=8mfllzhbaplgwsxbjnpdqrtob&dl=0?raw=1",
               "dimensione_kb": 6,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/IDEAS.R.L_323A_2025-10-31.xml"
+            },
+            {
+              "nome": "IDEAS.R.L_406A_2026-12-22.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/ljhl7948tr90nrh93yba3/IDEAS.R.L_406A_2026-12-22.xml?rlkey=9cgs7hngu0kha4bmx9qmjvgfm&dl=0?raw=1",
+              "dimensione_kb": 6,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/IDEAS.R.L_406A_2026-12-22.xml"
             },
             {
               "nome": "IFI S.p.a_1250501502_2025-04-30.xml",
@@ -218260,6 +218468,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/MORINI S.R.L. - Soc.Unipersonale_26F119224_2026-10-22.xml"
             },
             {
+              "nome": "MORINI S.R.L. - Soc.Unipersonale_26F122988_2026-12-18.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/n1k9fzlstqgdejhpdnflg/MORINI-S.R.L.-Soc.Unipersonale_26F122988_2026-12-18.xml?rlkey=4zl0wcd8ixagzm57fqg8mrgh4&dl=0?raw=1",
+              "dimensione_kb": 13,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/MORINI S.R.L. - Soc.Unipersonale_26F122988_2026-12-18.xml"
+            },
+            {
               "nome": "MURGIA RESORT SRL_596H2025_2025-12-18.xml",
               "tipo": "File",
               "icona": "📎",
@@ -218532,6 +218748,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Modular Professional SRL_001962_2025-11-28.xml"
             },
             {
+              "nome": "Modular Professional SRL_002212_2026-12-21.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/l0ngar6trghvlervxuik4/Modular-Professional-SRL_002212_2026-12-21.xml?rlkey=c9o0cs5q90rnf773asm8cbate&dl=0?raw=1",
+              "dimensione_kb": 176,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Modular Professional SRL_002212_2026-12-21.xml"
+            },
+            {
               "nome": "NCH Italia SRL_9300249883_2025-08-05.xml",
               "tipo": "File",
               "icona": "📎",
@@ -218674,6 +218898,14 @@
               "link": "https://www.dropbox.com/scl/fi/uqq0gwchbatspfhegavnf/NUOVA-RICAMBI-SRL_12244_2025-12-16.xml?rlkey=i19b6xt9ioxgwgc29yyu2a801&dl=0?raw=1",
               "dimensione_kb": 6,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/NUOVA RICAMBI SRL_12244_2025-12-16.xml"
+            },
+            {
+              "nome": "NUOVA RICAMBI SRL_12582_2026-12-09.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/bt1g68wths0fktelq0co1/NUOVA-RICAMBI-SRL_12582_2026-12-09.xml?rlkey=j2jp9zw0eaty199x6g6cijzvr&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/NUOVA RICAMBI SRL_12582_2026-12-09.xml"
             },
             {
               "nome": "NUOVA RICAMBI SRL_2551_2025-03-18.xml",
@@ -219010,6 +219242,14 @@
               "link": "https://www.dropbox.com/scl/fi/ny2pnr9l3dhj1e4fwbeaf/Plasticart.com-Snc-di-OLIVIERI-Francesco-C_1794_2025-02-11.xml?rlkey=gggn7dqvvhzw0lk4qylfd19hg&dl=0?raw=1",
               "dimensione_kb": 9,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Plasticart.com Snc di OLIVIERI Francesco & C_1794_2025-02-11.xml"
+            },
+            {
+              "nome": "Plasticart.com Snc di OLIVIERI Francesco & C_19408_2026-12-15.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/7u6laxbsikx2g2rwea3az/Plasticart.com-Snc-di-OLIVIERI-Francesco-C_19408_2026-12-15.xml?rlkey=fefsj3ldvkz2duxkqt1s9s01a&dl=0?raw=1",
+              "dimensione_kb": 5,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Plasticart.com Snc di OLIVIERI Francesco & C_19408_2026-12-15.xml"
             },
             {
               "nome": "Pomitourist s.a.s. di Romano Paolo_1119_2025-11-19.xml",
@@ -220170,6 +220410,38 @@
               "link": "https://www.dropbox.com/scl/fi/7r6p9h4bv4vv9g6aoi0cb/SLAYER-BLADES-SRL_26FA009151_2026-10-28.xml?rlkey=m7w0rrpb26hkjpq9pbht27j7c&dl=0?raw=1",
               "dimensione_kb": 12,
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SLAYER BLADES SRL_26FA009151_2026-10-28.xml"
+            },
+            {
+              "nome": "SLAYER BLADES SRL_26FA010337_2026-12-04.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/m6g7ldy1xqeucsfhm9bda/SLAYER-BLADES-SRL_26FA010337_2026-12-04.xml?rlkey=pq7tsibti1ss8dt8hth9uxenn&dl=0?raw=1",
+              "dimensione_kb": 10,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SLAYER BLADES SRL_26FA010337_2026-12-04.xml"
+            },
+            {
+              "nome": "SLAYER BLADES SRL_26FA010459_2026-12-10.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/dm46rnzoxq4j5ixb0sgzm/SLAYER-BLADES-SRL_26FA010459_2026-12-10.xml?rlkey=zfwm0f3ch30ui3j8h7rt3qo6s&dl=0?raw=1",
+              "dimensione_kb": 6,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SLAYER BLADES SRL_26FA010459_2026-12-10.xml"
+            },
+            {
+              "nome": "SLAYER BLADES SRL_26FA010601_2026-12-14.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/721xkd50uh00j5j4s6e63/SLAYER-BLADES-SRL_26FA010601_2026-12-14.xml?rlkey=f6er8e5hrea99r5454sacdxni&dl=0?raw=1",
+              "dimensione_kb": 8,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SLAYER BLADES SRL_26FA010601_2026-12-14.xml"
+            },
+            {
+              "nome": "SMEG S.P.A_01622753_2026-12-11.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/xp3f5v2fywzdk9t7877zp/SMEG-S.P.A_01622753_2026-12-11.xml?rlkey=qmfgrj54l1f46t5eibudif0ax&dl=0?raw=1",
+              "dimensione_kb": 42,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/SMEG S.P.A_01622753_2026-12-11.xml"
             },
             {
               "nome": "SO.GE.AL. DI FRANCESCO PARENTE & C. SAS_3912_2025-10-30.xml",
@@ -221884,6 +222156,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Würth S.r.l_84608_2025-10-24.xml"
             },
             {
+              "nome": "Würth S.r.l_85674_2026-12-10.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/jis3xq14u6ps6f2mx4ol1/W-rth-S.r.l_85674_2026-12-10.xml?rlkey=ux8mepdegak2uqlfggnmm30c6&dl=0?raw=1",
+              "dimensione_kb": 4,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/Würth S.r.l_85674_2026-12-10.xml"
+            },
+            {
               "nome": "Z.MATIK SRL_136_2025-09-23.xml",
               "tipo": "File",
               "icona": "📎",
@@ -221980,6 +222260,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ZINCO GROUP Srl_2026  1535A_2026-11-02.xml"
             },
             {
+              "nome": "ZINCO GROUP Srl_2026  1829A_2026-12-10.xml",
+              "tipo": "File",
+              "icona": "📎",
+              "link": "https://www.dropbox.com/scl/fi/urw92l1dilu8kyyf18d3t/ZINCO-GROUP-Srl_2026-1829A_2026-12-10.xml?rlkey=w0pgf49d9454o17wdup846opp&dl=0?raw=1",
+              "dimensione_kb": 882,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/ZINCO GROUP Srl_2026  1829A_2026-12-10.xml"
+            },
+            {
               "nome": "caviola VALERIO_FPR 10526_2026-10-06.xml",
               "tipo": "File",
               "icona": "📎",
@@ -222020,7 +222308,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/FATTURE DA FORNITORE XML/iMatteo di Bruno Matteo_79_2025-03-25.xml"
             }
           ],
-          "_totale_file": 1273
+          "_totale_file": 1308
         },
         {
           "nome": "LOGISTICA",
@@ -255808,6 +256096,14 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IDEA S.R.L. Ordine dacquisto_260316_20261130_173821 RIF. Basato su Ordini cliente 260558..pdf"
             },
             {
+              "nome": "IFI CONFERMA 0 - Ifi - Preventivo_26009437 RIF.HOTEL NAPOLEONE.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/5mkc0ocoh3c2rbzqnut2v/IFI-CONFERMA-0-Ifi-Preventivo_26009437-RIF.HOTEL-NAPOLEONE.pdf?rlkey=6vhfwxqeom7erasq8z6qf7gkr&dl=0?raw=1",
+              "dimensione_kb": 2655,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/IFI CONFERMA 0 - Ifi - Preventivo_26009437 RIF.HOTEL NAPOLEONE.pdf"
+            },
+            {
               "nome": "IFI CONFERMA ORDINE 26009458 REV 001 RIF. BELLAVISTA - VETRINA MIX.PDF",
               "tipo": "PDF",
               "icona": "📄",
@@ -255976,7 +256272,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ORDINI D'ACQUISTO/ZINCO CONFERMA ORDINE 188 DEL 16_12_2026 RIF. CAMPOLEROSE.PDF"
             }
           ],
-          "_totale_file": 3944
+          "_totale_file": 3945
         }
       ],
       "file": []
