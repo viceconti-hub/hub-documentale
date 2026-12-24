@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-24T01:47:27Z",
-  "totale_file": 29410,
+  "generato": "2026-12-24T03:49:25Z",
+  "totale_file": 29411,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -166162,7 +166162,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4514,
+      "totale_file": 4515,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -199071,9 +199071,25 @@
                   "link": "https://www.dropbox.com/scl/fi/3thsgbbbsx1elzq1wg5qo/MODULAR-Listino_Lavaggio_052022.pdf?rlkey=mivx7xm3un1mq68x52bgc8wv5&dl=0?raw=1",
                   "dimensione_kb": 780,
                   "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/ARCHIVIO/MODULAR Listino_Lavaggio_052022.pdf"
+                },
+                {
+                  "nome": "MODULAR listino-prezzi-modular-26-it.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/rmqu3u017v3cmzbpfvuap/MODULAR-listino-prezzi-modular-26-it.pdf?rlkey=f69z1t4tfm2of9l1wfv5iowjp&dl=0?raw=1",
+                  "dimensione_kb": 25872,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/ARCHIVIO/MODULAR listino-prezzi-modular-26-it.pdf"
+                },
+                {
+                  "nome": "listino-nevo SCARICATO IL 14_01_2025.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/nem1qgxjdznm1tifzzlvq/listino-nevo-SCARICATO-IL-14_01_2025.pdf?rlkey=ciazoiyj4jtfa6w7x6n4ee4bn&dl=0?raw=1",
+                  "dimensione_kb": 24640,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/ARCHIVIO/listino-nevo SCARICATO IL 14_01_2025.pdf"
                 }
               ],
-              "_totale_file": 4
+              "_totale_file": 6
             },
             {
               "nome": "BALANCE",
@@ -199310,12 +199326,12 @@
           ],
           "file": [
             {
-              "nome": "100.MODULAR listino-prezzi-modular-26-it.pdf",
+              "nome": "100.Listino Modular 27_ITA_LQ_OK_link.pdf",
               "tipo": "PDF",
               "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/rmqu3u017v3cmzbpfvuap/100.MODULAR-listino-prezzi-modular-26-it.pdf?rlkey=f69z1t4tfm2of9l1wfv5iowjp&dl=0?raw=1",
-              "dimensione_kb": 25872,
-              "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/100.MODULAR listino-prezzi-modular-26-it.pdf"
+              "link": "https://www.dropbox.com/scl/fi/15hj5vnk3ms2jg0znd0ez/100.Listino-Modular-27_ITA_LQ_OK_link.pdf?rlkey=qj0ig4lhx83vo0s9pi2z803os&dl=0?raw=1",
+              "dimensione_kb": 160784,
+              "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/100.Listino Modular 27_ITA_LQ_OK_link.pdf"
             },
             {
               "nome": "100.NEVO_QUIBI LISTINO 2025.pdf",
@@ -199324,17 +199340,9 @@
               "link": "https://www.dropbox.com/scl/fi/c2w8e9w13gg575grehpwu/100.NEVO_QUIBI-LISTINO-2025.pdf?rlkey=91v5t7e6ookq1q48bkfhvt6im&dl=0?raw=1",
               "dimensione_kb": 8718,
               "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/100.NEVO_QUIBI LISTINO 2025.pdf"
-            },
-            {
-              "nome": "listino-nevo SCARICATO IL 14_01_2025.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/nem1qgxjdznm1tifzzlvq/listino-nevo-SCARICATO-IL-14_01_2025.pdf?rlkey=ciazoiyj4jtfa6w7x6n4ee4bn&dl=0?raw=1",
-              "dimensione_kb": 24640,
-              "path": "/HUB DOCUMENTALE/FORNITORI/MODULAR/listino-nevo SCARICATO IL 14_01_2025.pdf"
             }
           ],
-          "_totale_file": 30
+          "_totale_file": 31
         },
         {
           "nome": "MOLTENI",
