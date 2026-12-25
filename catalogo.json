@@ -1,14 +1,14 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-25T03:43:31Z",
-  "totale_file": 29469,
+  "generato": "2026-12-25T07:29:43Z",
+  "totale_file": 29470,
   "totale_sezioni": 8,
   "sezioni": [
     {
       "nome": "VENDITE",
       "descrizione": "Offerte, ordini, consegne e fatture di vendita",
       "icona": "💼",
-      "totale_file": 8305,
+      "totale_file": 8306,
       "cartelle": [
         {
           "nome": "CONSEGNE",
@@ -11890,9 +11890,17 @@
                   "link": "https://www.dropbox.com/scl/fi/fiu0gck74s3kiacmw8mpm/260466-OFFERTA-MACELLERIA-COSENTINO.pdf?rlkey=oyn2pm3brbau878gyq5g83piq&dl=0?raw=1",
                   "dimensione_kb": 60,
                   "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ANTEPRIME/260466 OFFERTA MACELLERIA COSENTINO.pdf"
+                },
+                {
+                  "nome": "260657 OFFERTA HOTEL SAN DOMENICO di CRECCA MARIANO.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/126l0njnpa9dlapomgo4r/260657-OFFERTA-HOTEL-SAN-DOMENICO-di-CRECCA-MARIANO.pdf?rlkey=0boqiif8dof0c9swtg127spw7&dl=0?raw=1",
+                  "dimensione_kb": 57,
+                  "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ANTEPRIME/260657 OFFERTA HOTEL SAN DOMENICO di CRECCA MARIANO.pdf"
                 }
               ],
-              "_totale_file": 5
+              "_totale_file": 6
             }
           ],
           "file": [
@@ -14777,7 +14785,7 @@
               "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA/ZM RIPARAZIONI DI ZACCARA MARIO Offerta di vendita_260231_20260623_162935.pdf"
             }
           ],
-          "_totale_file": 365
+          "_totale_file": 366
         },
         {
           "nome": "OFFERTE DI VENDITA WORKSPACE",
@@ -33507,7 +33515,7 @@
                           "nome": "Mercurio-Line.pdf",
                           "tipo": "PDF",
                           "icona": "📄",
-                          "link": "https://www.dropbox.com/scl/fi/5o4698wq9whjzo76edf1l/Mercurio-Line.pdf?rlkey=y5nrvih0982vgool8wjb44sxv&dl=0?raw=1",
+                          "link": null,
                           "dimensione_kb": 1169,
                           "path": "/HUB DOCUMENTALE/VENDITE/OFFERTE DI VENDITA WORKSPACE/Fino al 2025_12_31 ARCHIVIO OFFERTE/ARCHIVIO OFFERTE CLIENTI AL 2021/FITTIPALDI MARIO/Mercurio-Line.pdf"
                         },
