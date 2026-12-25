@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-25T07:29:43Z",
-  "totale_file": 29470,
+  "generato": "2026-12-25T09:43:42Z",
+  "totale_file": 29471,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -210043,7 +210043,7 @@
       "nome": "ACQUISTI",
       "descrizione": "Ordini acquisto, entrate merci e fatture fornitori",
       "icona": "🛒",
-      "totale_file": 5489,
+      "totale_file": 5490,
       "cartelle": [
         {
           "nome": "ENTRATE MERCI DA FORNITORE",
@@ -210562,6 +210562,14 @@
               "link": "https://www.dropbox.com/scl/fi/o78ulmmnwwaobsqs5fj63/COLDLINE-ENTRATA-MERCI-017957.pdf?rlkey=vuyynw5n306t84l9h8fmpz93g&dl=0?raw=1",
               "dimensione_kb": 106,
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE ENTRATA MERCI 017957.pdf"
+            },
+            {
+              "nome": "COLDLINE ENTRATA MERCI 018341.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/vkhp833a8t4ylj7mfbx1p/COLDLINE-ENTRATA-MERCI-018341.pdf?rlkey=rcpxzivt3gd9q8y6hxodscb8b&dl=0?raw=1",
+              "dimensione_kb": 106,
+              "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/COLDLINE ENTRATA MERCI 018341.pdf"
             },
             {
               "nome": "COLDLINE srl Entrata merci da fornitore_260069_20260520_212112 RIF. Basato su Ordini cliente 260139. BONIFICO DEL 12_06_2026 Bas LO RUSSO GRIGLIE PLASTIFICATE COLDLINE.pdf",
@@ -211804,7 +211812,7 @@
               "path": "/HUB DOCUMENTALE/ACQUISTI/ENTRATE MERCI DA FORNITORE/ZINCO GROUP SRL Entrata merci da fornitore_260125_20260615_171743 RIF. PASSION SUSHI TUBAZIONE Basato su Ordini d'acquisto 260130..pdf"
             }
           ],
-          "_totale_file": 217
+          "_totale_file": 218
         },
         {
           "nome": "FATTURE DA FORNITORE PDF",
