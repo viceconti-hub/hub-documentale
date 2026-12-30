@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-30T01:52:10Z",
-  "totale_file": 29479,
+  "generato": "2026-12-30T03:56:11Z",
+  "totale_file": 29480,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -166378,7 +166378,7 @@
       "nome": "FORNITORI",
       "descrizione": "Listini, cataloghi e schede tecniche fornitori",
       "icona": "🏭",
-      "totale_file": 4515,
+      "totale_file": 4516,
       "cartelle": [
         {
           "nome": "3W SISTEMI SRLS - Z3 ENGINEERING SRL",
@@ -205599,18 +205599,35 @@
         {
           "nome": "SPAGNOLI",
           "path": "/HUB DOCUMENTALE/FORNITORI/SPAGNOLI",
-          "cartelle": [],
-          "file": [
+          "cartelle": [
             {
-              "nome": "SPAGNOLI SNC Listino 09 A4.pdf",
-              "tipo": "PDF",
-              "icona": "📄",
-              "link": "https://www.dropbox.com/scl/fi/hq31s1rhx72ldxskjcd81/SPAGNOLI-SNC-Listino-09-A4.pdf?rlkey=k6drye6x3tgasetut0ufsiyge&dl=0?raw=1",
-              "dimensione_kb": 2478,
-              "path": "/HUB DOCUMENTALE/FORNITORI/SPAGNOLI/SPAGNOLI SNC Listino 09 A4.pdf"
+              "nome": "ARCHIVIO",
+              "path": "/HUB DOCUMENTALE/FORNITORI/SPAGNOLI/ARCHIVIO",
+              "cartelle": [],
+              "file": [
+                {
+                  "nome": "SPAGNOLI SNC Listino 09 A4.pdf",
+                  "tipo": "PDF",
+                  "icona": "📄",
+                  "link": "https://www.dropbox.com/scl/fi/hq31s1rhx72ldxskjcd81/SPAGNOLI-SNC-Listino-09-A4.pdf?rlkey=k6drye6x3tgasetut0ufsiyge&dl=0?raw=1",
+                  "dimensione_kb": 2478,
+                  "path": "/HUB DOCUMENTALE/FORNITORI/SPAGNOLI/ARCHIVIO/SPAGNOLI SNC Listino 09 A4.pdf"
+                }
+              ],
+              "_totale_file": 1
             }
           ],
-          "_totale_file": 1
+          "file": [
+            {
+              "nome": "100. SPGNOLI LISTINO 2027 Listino clienti.pdf",
+              "tipo": "PDF",
+              "icona": "📄",
+              "link": "https://www.dropbox.com/scl/fi/bx5pw41lx119g345usdxy/100.-SPGNOLI-LISTINO-2027-Listino-clienti.pdf?rlkey=5z5j4tbkzeutehfx62jyzr9rg&dl=0?raw=1",
+              "dimensione_kb": 957,
+              "path": "/HUB DOCUMENTALE/FORNITORI/SPAGNOLI/100. SPGNOLI LISTINO 2027 Listino clienti.pdf"
+            }
+          ],
+          "_totale_file": 2
         },
         {
           "nome": "SPIDOCOOK",
