@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2026-12-30T11:35:50Z",
-  "totale_file": 29525,
+  "generato": "2026-12-31T01:53:31Z",
+  "totale_file": 29529,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -86553,7 +86553,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8092,
+      "totale_file": 8096,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -110257,6 +110257,46 @@
                     }
                   ],
                   "_totale_file": 10
+                },
+                {
+                  "nome": "SITUAZIONE CONTABILE AL 2026_12_30",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/SITUAZIONE CONTABILE AL 2026_12_30",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "FATTURA 2600440 DEL 2026_08_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/dh9bj4s9bu67x3fwokl94/FATTURA-2600440-DEL-2026_08_30.pdf?rlkey=ng2aau845ccjy7nmvfqsm2o1v&dl=0?raw=1",
+                      "dimensione_kb": 67,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/SITUAZIONE CONTABILE AL 2026_12_30/FATTURA 2600440 DEL 2026_08_30.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600646 DEL 2026_12_23.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/hi3zaif08g2qvzel0eqkv/FATTURA-2600646-DEL-2026_12_23.pdf?rlkey=gej8ha6562mtyjcjigtz8fr66&dl=0?raw=1",
+                      "dimensione_kb": 71,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/SITUAZIONE CONTABILE AL 2026_12_30/FATTURA 2600646 DEL 2026_12_23.pdf"
+                    },
+                    {
+                      "nome": "FATTURA 2600660 DEL 2026_12_30.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/fbn46ig8c7bbkaie69aqc/FATTURA-2600660-DEL-2026_12_30.pdf?rlkey=e9dionkvidzbaldpxelrfq7x0&dl=0?raw=1",
+                      "dimensione_kb": 70,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/SITUAZIONE CONTABILE AL 2026_12_30/FATTURA 2600660 DEL 2026_12_30.pdf"
+                    },
+                    {
+                      "nome": "SITUAZIONE CONTABILE CO52001.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/kofe1org8edh0nd1ru9m1/SITUAZIONE-CONTABILE-CO52001.pdf?rlkey=xyntgnsf23glehoqc80r7xz9a&dl=0?raw=1",
+                      "dimensione_kb": 57,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/SITUAZIONE CONTABILE AL 2026_12_30/SITUAZIONE CONTABILE CO52001.pdf"
+                    }
+                  ],
+                  "_totale_file": 4
                 }
               ],
               "file": [
@@ -110301,7 +110341,7 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/JOEL/_CLIENTE CO52001 JOEL.txt"
                 }
               ],
-              "_totale_file": 16
+              "_totale_file": 20
             },
             {
               "nome": "LA BUFALA DI CHIARELLI GIACOMO",
@@ -117597,7 +117637,7 @@
               "path": "/HUB DOCUMENTALE/CLIENTI/LAURIA/PRODOTTI per CLIENTE.pdf"
             }
           ],
-          "_totale_file": 1425
+          "_totale_file": 1429
         },
         {
           "nome": "LAVELLO",
@@ -141177,7 +141217,7 @@
                   "nome": "WhatsApp Image 2023-03-21 at 12.15.06 (5).jpeg",
                   "tipo": "Immagine",
                   "icona": "🖼️",
-                  "link": "https://www.dropbox.com/scl/fi/sl0wc4a9oed2gmaf92kzx/WhatsApp-Image-2023-03-21-at-12.15.06-5.jpeg?rlkey=dml4ljn7sru1ijpkorttbz8cc&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 104,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/SEVEN BAR DI LAGIOIA DOMENICA/WhatsApp Image 2023-03-21 at 12.15.06 (5).jpeg"
                 },
@@ -141185,7 +141225,7 @@
                   "nome": "_CLIENTE CO52337 SEVEN BAR DI LAGIOIA DOMENICA.txt",
                   "tipo": "Testo",
                   "icona": "📃",
-                  "link": "https://www.dropbox.com/scl/fi/y6ryyuqdo562gebib39rb/_CLIENTE-CO52337-SEVEN-BAR-DI-LAGIOIA-DOMENICA.txt?rlkey=dj2iq1116av6eiyhh1wt8vbxp&dl=0?raw=1",
+                  "link": null,
                   "dimensione_kb": 0,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/SEVEN BAR DI LAGIOIA DOMENICA/_CLIENTE CO52337 SEVEN BAR DI LAGIOIA DOMENICA.txt"
                 }
