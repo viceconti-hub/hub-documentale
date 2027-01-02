@@ -1,7 +1,7 @@
 {
   "versione": "3.0",
-  "generato": "2027-01-01T11:32:12Z",
-  "totale_file": 29542,
+  "generato": "2027-01-02T01:53:09Z",
+  "totale_file": 29545,
   "totale_sezioni": 8,
   "sezioni": [
     {
@@ -86649,7 +86649,7 @@
       "nome": "CLIENTI",
       "descrizione": "Documentazione tecnica per cliente",
       "icona": "👥",
-      "totale_file": 8093,
+      "totale_file": 8096,
       "cartelle": [
         {
           "nome": "AIETA",
@@ -141823,7 +141823,7 @@
                       "nome": "Praia a Mare - Hotel Rex Laboratorio.pdf",
                       "tipo": "PDF",
                       "icona": "📄",
-                      "link": null,
+                      "link": "https://www.dropbox.com/scl/fi/xva3yc30hgtaf5b7bu683/Praia-a-Mare-Hotel-Rex-Laboratorio.pdf?rlkey=6wzjr3ytp9muhezcx1295s5qr&dl=0?raw=1",
                       "dimensione_kb": 269,
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/FORNITURA GENNAIO 2024/Praia a Mare - Hotel Rex Laboratorio.pdf"
                     },
@@ -141845,6 +141845,30 @@
                     }
                   ],
                   "_totale_file": 12
+                },
+                {
+                  "nome": "TOURISM 2022",
+                  "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM 2022",
+                  "cartelle": [],
+                  "file": [
+                    {
+                      "nome": "TOURISM Fattura di vendita_220079_20220301_184933.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/7p85nardwc0e9ao6jcl94/TOURISM-Fattura-di-vendita_220079_20220301_184933.pdf?rlkey=qifl0g74c0w2p2pc1hwphl7cs&dl=0?raw=1",
+                      "dimensione_kb": 72,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM 2022/TOURISM Fattura di vendita_220079_20220301_184933.pdf"
+                    },
+                    {
+                      "nome": "TOURISM RICEVUTA DI CONSEGNA FATTURA ELETTRONICA.pdf",
+                      "tipo": "PDF",
+                      "icona": "📄",
+                      "link": "https://www.dropbox.com/scl/fi/1p52ec5f3p3y0vjqkl2gi/TOURISM-RICEVUTA-DI-CONSEGNA-FATTURA-ELETTRONICA.pdf?rlkey=107ylcp74zr51327jxh2raott&dl=0?raw=1",
+                      "dimensione_kb": 63,
+                      "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM 2022/TOURISM RICEVUTA DI CONSEGNA FATTURA ELETTRONICA.pdf"
+                    }
+                  ],
+                  "_totale_file": 2
                 },
                 {
                   "nome": "TOURISM HOTEL REX",
@@ -141899,6 +141923,22 @@
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM HOTEL REX AREA TECNICA",
                   "cartelle": [
                     {
+                      "nome": "CUCINE TECNOINOX",
+                      "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM HOTEL REX AREA TECNICA/CUCINE TECNOINOX",
+                      "cartelle": [],
+                      "file": [
+                        {
+                          "nome": "CUCINE TECNOINOX DATI MACCHINA 1-Bolla cliente.PDF",
+                          "tipo": "PDF",
+                          "icona": "📄",
+                          "link": "https://www.dropbox.com/scl/fi/h06x2x2u0g4164bid38nl/CUCINE-TECNOINOX-DATI-MACCHINA-1-Bolla-cliente.PDF?rlkey=kf42hkkbvy1xilsxnna4zzfnb&dl=0?raw=1",
+                          "dimensione_kb": 93,
+                          "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM HOTEL REX AREA TECNICA/CUCINE TECNOINOX/CUCINE TECNOINOX DATI MACCHINA 1-Bolla cliente.PDF"
+                        }
+                      ],
+                      "_totale_file": 1
+                    },
+                    {
                       "nome": "FORNO QUBI MODULAR",
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM HOTEL REX AREA TECNICA/FORNO QUBI MODULAR",
                       "cartelle": [],
@@ -141941,7 +141981,7 @@
                       "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/TOURISM HOTEL REX AREA TECNICA/stampaRicambi.pdf"
                     }
                   ],
-                  "_totale_file": 4
+                  "_totale_file": 5
                 },
                 {
                   "nome": "TOURISM SITUAZIONE CONTABILE AL 18_06_2024",
@@ -142005,12 +142045,12 @@
                   "nome": "Fattura di vendita_2300867_20240127_131228.pdf",
                   "tipo": "PDF",
                   "icona": "📄",
-                  "link": null,
+                  "link": "https://www.dropbox.com/scl/fi/y6dlpjjvei6g5n4a3z9ds/Fattura-di-vendita_2300867_20240127_131228.pdf?rlkey=q6ft0rbf9l5ig1wmmu5r64nl4&dl=0?raw=1",
                   "dimensione_kb": 84,
                   "path": "/HUB DOCUMENTALE/CLIENTI/PRAIA/TOURISM HOTEL REX/Fattura di vendita_2300867_20240127_131228.pdf"
                 }
               ],
-              "_totale_file": 28
+              "_totale_file": 31
             },
             {
               "nome": "TRATTORIA TICCIABACA",
@@ -142597,7 +142637,7 @@
             }
           ],
           "file": [],
-          "_totale_file": 763
+          "_totale_file": 766
         },
         {
           "nome": "RIMINI",
